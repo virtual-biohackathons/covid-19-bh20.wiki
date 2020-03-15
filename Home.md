@@ -17,3 +17,7 @@ Note: when logged in to github you should be able to edit these pages
 # Resources
 
 Visit the [Resources page](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Resources)
+
+# Participants
+
+The following people have [signed up](https://docs.google.com/spreadsheets/d/1auS0C58W0KHuqPg7-qKzgO4QjvcXpRg2NxhPu9EcWfI/edit#gid=0). You can add your name too!
