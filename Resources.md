@@ -21,4 +21,6 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 ## Software resources
 
+* Erik Garrison on [assembly of nanopore](https://github.com/ekg/viral-assembly).
+
 ## Workflows and pipelines
