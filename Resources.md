@@ -2,6 +2,7 @@
 
 ## General
 
+* Popular article on [COVID-19](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca) and its spread
 * The Economist has an interesting article on COVID-19 [drug development](https://www.economist.com/briefing/2020/03/12/understanding-sars-cov-2-and-the-drugs-that-might-lessen-its-power) - unfortunately it is paywalled.
 
 ## Data 
