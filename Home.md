@@ -1,1 +1,13 @@
 # Welcome to the covid-19-bh20 wiki!
+
+![COVID-19-BH20](https://github.com/virtual-biohackathons/covid-19-bh20/blob/master/covid19biohackathon.png)
+
+# Topics/Groups
+
+* [FAIR Data](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/FairData)
+* [Ontology](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Ontology)
+* [Pangenome](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Pangenome)
+* [Work flows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows)
+* [Machine Learning](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/MachineLearning)
+* [Knowledge Graph](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/KnowledgeGraph)
+* [Text Mining](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/TextMining)
