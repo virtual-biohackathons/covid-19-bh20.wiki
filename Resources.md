@@ -7,6 +7,18 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * Popular article 'Act today or people will die' on [COVID-19](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca) and its spread 
 * The Economist has an interesting article on COVID-19 [drug development](https://www.economist.com/briefing/2020/03/12/understanding-sars-cov-2-and-the-drugs-that-might-lessen-its-power) - unfortunately it is paywalled.
 
-## Data 
+## Pandemic & science
+
+* WHO pandemic phase [descriptions and actions](https://www.who.int/influenza/resources/documents/pandemic_phase_descriptions_and_actions.pdf)
+* Fighting COVID-19 with AI: efforts and lessons from [China](https://www.globaltimes.cn/content/1181846.shtml)
+* COVID-19 resource center from [The Lancet](https://www.thelancet.com/coronavirus?utm_campaign=tlcoronavirus20&utm_content=118739559&utm_medium=social&utm_source=twitter&hss_channel=tw-27013292)                                                                                                 
+* A human monoclonal antibody blocking SARS-CoV-2 infection [PDF](https://www.biorxiv.org/content/10.1101/2020.03.11.987958v1.full.pdf)
+
+
+## Data resources
 
 * [GISAID](https://www.gisaid.org/) has the most complete sequence data collection of COVID-19. But GISAID has lots of restrictions on releasing data.
+
+## Software resources
+
+## Workflows and pipelines
