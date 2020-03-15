@@ -1,5 +1,7 @@
 # Resources
 
+This page lists relevant links for the COVID-19 Biohackathon 2020. See https://github.com/virtual-biohackathons/covid-19-bh20
+
 ## General
 
 * Popular article 'Act today or people will die' on [COVID-19](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca) and its spread 
