@@ -2,6 +2,8 @@
 
 ![COVID-19-BH20](https://github.com/virtual-biohackathons/covid-19-bh20/blob/master/covid19biohackathon.png)
 
+Note: when logged in to github you should be able to edit these pages
+
 # Topics/Groups
 
 * [FAIR Data](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/FairData)
