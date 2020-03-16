@@ -27,6 +27,9 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 * [SRP250294](https://github.com/katarinabraun/SARS-CoV-2_sequencing) This is a set of Illumina and Oxford Nanopore data depleted of host sequences and other contaminating sequences. 
 
+* sequencing data and structures from EMBL-EBI https://www.ebi.ac.uk/ena/pathogens/covid-19
+
+
 ## Software resources
 
 * Erik Garrison on [assembly of nanopore](https://github.com/ekg/viral-assembly).
