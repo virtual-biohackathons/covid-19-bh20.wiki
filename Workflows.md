@@ -9,3 +9,4 @@ Proposal: Cloud-based bioinformatics analysis (WDL + GCP) + accelerated pangenom
 
 - Eric Dawson
 - Rutger Vos (maybe, if using [nextstrain](https://nextstrain.org/ncov/))
+- Stian Soiland-Reyes
