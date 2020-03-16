@@ -5,8 +5,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 ## General
 
 * [News category](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/News)
-* Wikipedia/wikidata is tracking the [pandemic] both internationally and locally (https://en.wikipedia.org/wiki/2019%E2%80%9320_coronavirus_pandemic)
-(https://en.wikipedia.org/wiki/2020_coronavirus_pandemic_in_Tennessee)
+* Wikipedia/wikidata is tracking the pandemic both [internationally](https://en.wikipedia.org/wiki/2019%E2%80%9320_coronavirus_pandemic) and [locally](https://en.wikipedia.org/wiki/2020_coronavirus_pandemic_in_Tennessee)
 
 * What does a pandemic mean for the USA and others following the Italian 'model' https://observablehq.com/@yurivish/dont-be-italy
 * Popular article 'Act today or people will die' on [COVID-19](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca) and its spread 
