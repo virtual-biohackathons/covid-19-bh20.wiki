@@ -29,7 +29,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * [Other SARS-CoV-2 sequence data from NCBI](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
 * [SRP250294](https://github.com/katarinabraun/SARS-CoV-2_sequencing) This is a set of Illumina and Oxford Nanopore data depleted of host sequences and other contaminating sequences. 
 * sequencing data and structures from EMBL-EBI https://www.ebi.ac.uk/ena/pathogens/covid-19
-* [COVID-19 Open Research Dataset Literature Corpus (CORD-19)](https://www.whitehouse.gov/briefings-statements/call-action-tech-community-new-machine-readable-covid-19-dataset/)
+* COVID-19 Open Research Dataset [Literature Corpus (CORD-19)](https://www.whitehouse.gov/briefings-statements/call-action-tech-community-new-machine-readable-covid-19-dataset/)
 
 ## Related Efforts
 
@@ -50,3 +50,5 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * [Initial analysis of SARS-CoV-2 data using Galaxy and BioConda](https://github.com/galaxyproject/SARS-CoV-2)
 * [nextstrain](https://nextstrain.org/ncov) phylogeny analysis using data from [GISAID](https://www.gisaid.org/)
 * [Artic Nanopore workflow](https://artic.network/ncov-2019/ncov2019-bioinformatics-sop.html)
+
+
