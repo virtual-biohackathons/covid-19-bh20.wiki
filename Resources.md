@@ -33,6 +33,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 ## Literature resources
 
 [https://pages.semanticscholar.org/coronavirus-research](https://pages.semanticscholar.org/coronavirus-research)
+[LitCovid](https://www.ncbi.nlm.nih.gov/research/coronavirus/)
 
 ## Software resources
 
