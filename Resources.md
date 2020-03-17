@@ -22,6 +22,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 
 ## Data resources
+
 * [GISAID](https://www.gisaid.org/) has the most complete sequence data collection of SARS-CoV-2. But GISAID has lots of restrictions on releasing data.
 * [NCBI Reference sequence](https://www.ncbi.nlm.nih.gov/nuccore/NC_045512) Severe acute respiratory syndrome coronavirus 2 isolate Wuhan-Hu-1, complete genome
 * [NCBI SRA](https://www.ncbi.nlm.nih.gov/sra/?term=covid-19) has a growing amount of public *raw* data for science - but note the usage licenses! We may be able to redistribute with appropriate metadata.
@@ -29,6 +30,9 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * [SRP250294](https://github.com/katarinabraun/SARS-CoV-2_sequencing) This is a set of Illumina and Oxford Nanopore data depleted of host sequences and other contaminating sequences. 
 * sequencing data and structures from EMBL-EBI https://www.ebi.ac.uk/ena/pathogens/covid-19
 
+## Literature resources
+
+[https://pages.semanticscholar.org/coronavirus-research](https://pages.semanticscholar.org/coronavirus-research)
 
 ## Software resources
 
