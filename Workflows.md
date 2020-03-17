@@ -6,6 +6,7 @@
 
 ### Proposal: Cloud-based bioinformatics analysis (WDL + GCP) + accelerated pangenomic workflows (@edawson)
 
+(links?)
 
 ### Proposal: Convert Galaxy's COVID-19 workflows to Nextflow and CWL
 
