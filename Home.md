@@ -20,6 +20,9 @@ Note: when logged in to github you should be able to edit these pages
 
 Visit the [Resources page](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Resources)
 
+# Open questions
+* [From the kaggle challenge](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/tasks)
+
 # Participants
 
 The following people have [signed up](https://docs.google.com/spreadsheets/d/1auS0C58W0KHuqPg7-qKzgO4QjvcXpRg2NxhPu9EcWfI/edit#gid=0). You can add your name too!
