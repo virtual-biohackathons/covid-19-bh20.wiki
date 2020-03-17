@@ -14,7 +14,8 @@
 
 Resources:
 
-* https://github.com/galaxyproject/SARS-CoV-2 [10.1101/2020.02.21.959973](https://doi.org/10.1101/2020.02.21.959973)
+* https://github.com/galaxyproject/SARS-CoV-2 
+* [10.1101/2020.02.21.959973](https://doi.org/10.1101/2020.02.21.959973)
 * https://github.com/nf-core/covid19 (@heuermh et al)
 
 
