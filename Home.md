@@ -13,6 +13,7 @@ Note: when logged in to github you should be able to edit these pages
 * [Machine Learning](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/MachineLearning)
 * [Knowledge Graph](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/KnowledgeGraph)
 * [Text Mining](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/TextMining)
+* [Wikidata et al.](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Wikidata)
 
 # Resources
 
