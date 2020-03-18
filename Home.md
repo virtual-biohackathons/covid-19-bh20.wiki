@@ -15,7 +15,7 @@ Note: when logged in to github you should be able to edit these pages
 * [Text Mining](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/TextMining)
 * [Wikidata et al.](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Wikidata)
 * [Bio statistics](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/BioStatistics)
-* [Policy] (https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Policy)
+* [Policy](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Policy)
 
 # Resources
 
