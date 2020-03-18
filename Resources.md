@@ -30,6 +30,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * [SRP250294](https://github.com/katarinabraun/SARS-CoV-2_sequencing) This is a set of Illumina and Oxford Nanopore data depleted of host sequences and other contaminating sequences. 
 * sequencing data and structures from EMBL-EBI https://www.ebi.ac.uk/ena/pathogens/covid-19
 * COVID-19 Open Research Dataset [Literature Corpus (CORD-19)](https://www.whitehouse.gov/briefings-statements/call-action-tech-community-new-machine-readable-covid-19-dataset/)
+* [CNCB](https://bigd.big.ac.cn/ncov/?lang=en) has raw data of corona viridae: ftp://download.big.ac.cn/Genome/Viruses/Wuhan_seafood_market_pneumonia_virus/ and ftp://download.big.ac.cn/Genome/Viruses/Coronaviridae/genome/.
 
 ## Ontologies and Metadata standardization
 
