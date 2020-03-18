@@ -13,3 +13,4 @@ Coming.
 
 ## Participants
 * Susanna-Assunta Sansone
+* Lynn Schriml
