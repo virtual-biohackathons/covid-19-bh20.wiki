@@ -48,7 +48,7 @@ INSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-
 >
 > Borges V, Pinheiro M et al.
 >
-> Genome Medicine (2018) 10:46s; doi: [10.1186/s13073-018-0555-0](https://doi.org/10.1186/s13073-018-0555-0)
+> *Genome Medicine* (2018) 10:46s; doi: [10.1186/s13073-018-0555-0](https://doi.org/10.1186/s13073-018-0555-0)
 
 
 ## Resources:
