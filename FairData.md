@@ -12,3 +12,4 @@ Coming.
 * Stian Soiland-Reyes
 * Philippe Rocca-Serra
 * Susanna-Assunta Sansone
+* Lynn Schriml
