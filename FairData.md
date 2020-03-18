@@ -10,3 +10,5 @@ Coming.
 
 * Mark Wilkinson
 * Stian Soiland-Reyes
+* Philippe Rocca-Serra
+* Susanna-Assunta Sansone
