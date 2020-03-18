@@ -8,19 +8,43 @@
 
 (links?)
 
-### Proposal: Convert Galaxy's COVID-19 workflows to Nextflow and CWL
+## Workflows:
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">If anyone has interest in adapting some or all of the galaxyproject COVID-19 workflows to Nextflow, I may be pursuing that next week for considering alternate representations for GFA format graph assemblies</p>&mdash; Michael L Heuer (@michael_l_heuer) <a href="https://twitter.com/michael_l_heuer/status/1239038153043767296?ref_src=twsrc%5Etfw">March 15, 2020</a></blockquote>
+### connor-lab/ncov2019-artic-nf
 
-Resources:
+https://github.com/connor-lab/ncov2019-artic-nf
 
-* https://github.com/galaxyproject/SARS-CoV-2 
-* [10.1101/2020.02.21.959973](https://doi.org/10.1101/2020.02.21.959973)
-* https://github.com/nf-core/covid19 (@heuermh et al)
+A Nextflow pipeline that automates the ARTIC network [nCoV-2019 novel coronavirus bioinformatics protocol](https://artic.network/ncov-2019/ncov2019-bioinformatics-sop.html). Supports barcoded and non-barcoded Nanopore data. Uses Nextflow DSLv2.
+
+(todo: citation?)
+
+### galaxyproject/SARS-CoV-2
+
+https://github.com/galaxyproject/SARS-CoV-2
+
+Initial analysis of COVID-19 data using Galaxy, BioConda and public research infrastructure (XSEDE, de.NBI-cloud, ARDC cloud). Supports Illumina and Nanopore data.
+
+> **No more business as usual: agile and effective responses to emerging pathogen threats require open data and open analytics**
+>
+> usegalaxy.org, usegalaxy.eu, usegalaxy.org.au, usegalaxy.be and hyphy.org development teams, Anton Nekrutenko, Sergei L Kosakovsky Pond.
+>
+> *bioRxiv* 2020.02.21.959973; doi: [10.1101/2020.02.21.959973](https://doi.org/10.1101/2020.02.21.959973)
+
+### nf-core/covid19
+
+https://github.com/nf-core/covid19
+
+In discussion whether to adapt the ARTIC network or Galaxy workflows or some or all of both to a new workflow. Aspires to become part of [nf-core](http://nf-co.re), a community effort to collect a curated set of analysis pipelines built using [Nextflow](https://www.nextflow.io).
+
+Project communication for nf-core/covid19 is currently focused on [Slack](https://nfcore.slack.com/channels/covid19) (you can join with [this invite](https://nf-co.re/join/slack)).
+
+
+## Resources:
 
 
 ## Participants:
 
 - Eric Dawson
+- [Michael Heuer](https://github.com/heuermh)
 - Rutger Vos (maybe, if using [nextstrain](https://nextstrain.org/ncov/))
 - Stian Soiland-Reyes
