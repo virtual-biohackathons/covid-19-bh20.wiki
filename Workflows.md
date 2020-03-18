@@ -42,7 +42,7 @@ Project communication for nf-core/covid19 is currently focused on [Slack](https:
 
 https://github.com/INSaFLU/INSaFLU
 
-NSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-based platform for an effective and timely whole-genome-sequencing-based influenza laboratory surveillance.  Author states this online platform can also run for COVID-19.
+INSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-based platform for an effective and timely whole-genome-sequencing-based influenza laboratory surveillance.  Author states this online platform can also run for COVID-19.
 
 > **INSaFLU: an automated open web-based bioinformatics suite “from-reads” for influenza whole-genome-sequencing-based surveillance**
 >
