@@ -54,6 +54,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 * [Initial analysis of SARS-CoV-2 data using Galaxy and BioConda](https://github.com/galaxyproject/SARS-CoV-2)
 * [nextstrain](https://nextstrain.org/ncov) phylogeny analysis using data from [GISAID](https://www.gisaid.org/)
+* [ViReport](https://github.com/niemasd/ViReport-COVID-19) analysis using data from [GISAID](https://www.gisaid.org/)
 * [Artic Nanopore workflow](https://artic.network/ncov-2019/ncov2019-bioinformatics-sop.html)
 
 
