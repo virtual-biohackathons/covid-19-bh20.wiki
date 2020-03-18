@@ -31,6 +31,11 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * sequencing data and structures from EMBL-EBI https://www.ebi.ac.uk/ena/pathogens/covid-19
 * COVID-19 Open Research Dataset [Literature Corpus (CORD-19)](https://www.whitehouse.gov/briefings-statements/call-action-tech-community-new-machine-readable-covid-19-dataset/)
 
+## Ontologies and Metadata standardization
+
+* [MIDAS COVID-19 modeling data](https://midasnetwork.us/covid-19/) CSV data downloads with structured metadata
+* [schema.org CovidTestingFacility type](http://blog.schema.org/2020/03/schema-for-coronavirus-special.html)
+
 ## Related Efforts
 
 * [The OpenCovid19 Initiative](https://app.jogl.io/project/118)
