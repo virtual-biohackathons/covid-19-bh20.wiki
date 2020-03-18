@@ -38,6 +38,18 @@ In discussion whether to adapt the ARTIC network or Galaxy workflows or some or 
 
 Project communication for nf-core/covid19 is currently focused on [Slack](https://nfcore.slack.com/channels/covid19) (you can join with [this invite](https://nf-co.re/join/slack)).
 
+### INSaFLU/INSaFLU
+
+https://github.com/INSaFLU/INSaFLU
+
+NSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-based platform for an effective and timely whole-genome-sequencing-based influenza laboratory surveillance.  Author states this online platform can also run for COVID-19.
+
+> INSaFLU: an automated open web-based bioinformatics suite “from-reads” for influenza whole-genome-sequencing-based surveillance
+>
+> Borges V, Pinheiro M et al.
+>
+> Genome Medicine (2018) 10:46s; doi: [10.1186/s13073-018-0555-0](https://doi.org/10.1186/s13073-018-0555-0)
+
 
 ## Resources:
 
