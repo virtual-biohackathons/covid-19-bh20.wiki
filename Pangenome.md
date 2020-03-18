@@ -11,3 +11,4 @@ Coming.
 * Christian Fischer
 * Rutger Vos (maybe, especially if using [PanTools](https://www.ncbi.nlm.nih.gov/pubmed/27587666))
 * Ben W. (maybe)
+* Simon Heumos
