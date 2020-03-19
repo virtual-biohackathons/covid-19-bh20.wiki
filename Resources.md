@@ -31,6 +31,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * sequencing data and structures from EMBL-EBI https://www.ebi.ac.uk/ena/pathogens/covid-19
 * COVID-19 Open Research Dataset [Literature Corpus (CORD-19)](https://www.whitehouse.gov/briefings-statements/call-action-tech-community-new-machine-readable-covid-19-dataset/)
 * [CNCB](https://bigd.big.ac.cn/ncov/?lang=en) has raw data of corona viridae: ftp://download.big.ac.cn/Genome/Viruses/Wuhan_seafood_market_pneumonia_virus/ and ftp://download.big.ac.cn/Genome/Viruses/Coronaviridae/genome/.
+* [ZB MED COVID Hub](https://covid-19.zbmed.de/), genome browser and links to related information
 
 ## Ontologies and Metadata standardization
 
@@ -41,11 +42,14 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 * [The OpenCovid19 Initiative](https://app.jogl.io/project/118)
 * [COVID-19 Open Research Dataset Challenge (CORD-19)](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
+* [HackSeq](https://www.hackseq.com/rna), now to May 21
+* [We vs virus / Wir vs Virus](https://wirvsvirushackathon.org/), in German only, 20-22 March
 
 ## Literature resources
 
-*  [https://pages.semanticscholar.org/coronavirus-research](https://pages.semanticscholar.org/coronavirus-research)
-*  [LitCovid](https://www.ncbi.nlm.nih.gov/research/coronavirus/)
+* [https://pages.semanticscholar.org/coronavirus-research](https://pages.semanticscholar.org/coronavirus-research)
+* [LitCovid](https://www.ncbi.nlm.nih.gov/research/coronavirus/)
+* [Compilation of resources by librarians around the world](https://tinyurl.com/vendorsupportedaccess)
 
 ## Software resources
 
