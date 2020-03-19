@@ -9,6 +9,7 @@ Coming.
 * Erik Garrison
 * [Michael Heuer](https://github.com/heuermh)
 * Pjotr Prins
+* Josiah Seaman ([Graph Genome Browser Consortium](http://graphgenome.org/))
 * Christian Fischer
 * Rutger Vos (maybe, especially if using [PanTools](https://www.ncbi.nlm.nih.gov/pubmed/27587666))
 * Ben W. (maybe)
