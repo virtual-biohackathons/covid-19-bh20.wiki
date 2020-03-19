@@ -2,7 +2,7 @@
 
 ## Communication
 
-Coming.
+Josiah: I'm debating whether variation graph construction and a variation graph browser are two separate projects.  One depends on the other, but it's certainly a different set of tasks that can be carried out independently. In order for a browser to be effective, we must have annotations aggregated/curated as a third task. I'm going to create a second project for browsing, but I'd like us to coordinate closely.
 
 ## Participants
 
