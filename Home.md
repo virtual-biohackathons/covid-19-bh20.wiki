@@ -10,6 +10,7 @@ Note: when logged in to github you should be able to edit these pages
 * [FAIR Data](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/FairData)
 * [Ontology](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Ontology)
 * [Pangenome](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Pangenome)
+* [Pangenome Browser](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/PangenomeBrowser)
 * [Workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows)
 * [Machine Learning](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/MachineLearning)
 * [Knowledge Graph](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/KnowledgeGraph)
