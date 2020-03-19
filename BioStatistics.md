@@ -1,0 +1,7 @@
+Creating SEIR, infection, deducing the impact of policies (or lack thereof) on infection data, prediction of future states, statistical inference from published data...
+
+A possible source of data can be the [Johns Hopkins repo](https://github.com/CSSEGISandData/COVID-19)
+
+## Participants
+
+* [JJ Merelo](https://github.com/JJ)
