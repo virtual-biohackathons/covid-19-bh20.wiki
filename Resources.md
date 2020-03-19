@@ -20,6 +20,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * COVID-19 resource center from [The Lancet](https://www.thelancet.com/coronavirus?utm_campaign=tlcoronavirus20&utm_content=118739559&utm_medium=social&utm_source=twitter&hss_channel=tw-27013292)                                                                                                 
 * A human monoclonal antibody blocking SARS-CoV-2 infection [PDF](https://www.biorxiv.org/content/10.1101/2020.03.11.987958v1.full.pdf)
 * March 16: models on hospital bed use and deaths in UK and USA, see [Imperial College study](https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf?smid=nytcore-ios-share)
+* [ZB MED COVID Hub](https://covid-19.zbmed.de/)
 
 ## Data resources
 
@@ -41,11 +42,14 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 * [The OpenCovid19 Initiative](https://app.jogl.io/project/118)
 * [COVID-19 Open Research Dataset Challenge (CORD-19)](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
+* [HackSeq, now to May 21](https://www.hackseq.com/rna)
+* [We vs virus / Wir vs Virus, in German only, 20-22 March](https://wirvsvirushackathon.org/)
 
 ## Literature resources
 
 *  [https://pages.semanticscholar.org/coronavirus-research](https://pages.semanticscholar.org/coronavirus-research)
 *  [LitCovid](https://www.ncbi.nlm.nih.gov/research/coronavirus/)
+* [Compilation of resources by librarians around the world](https://tinyurl.com/vendorsupportedaccess)
 
 ## Software resources
 
