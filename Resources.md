@@ -9,7 +9,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * What does a pandemic mean for the USA and others following the Italian [model](https://observablehq.com/@yurivish/dont-be-italy)
 * Popular article 'Act today or people will die' on [COVID-19](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca) and its spread 
 * Live maps from [Bing](https://bing.com/covid)
-* The Economist has an interesting article on COVID-19 [drug development](https://www.economist.com/briefing/2020/03/12/understanding-sars-cov-2-and-the-drugs-that-might-lessen-its-power) - unfortunately it is paywalled.
+* The Economist has an interesting article on COVID-19 [drug development](https://www.economist.com/briefing/2020/03/12/understanding-sars-cov-2-and-the-drugs-that-might-lessen-its-power) - unfortunately it is paywalled but a copy resides [here](https://www.medicalschool.tv/anatomy/understanding-sars-cov-2-and-the-drugs-that-might-lessen-its-power-the-economist/)
 * [Wikidata](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Wikidata): [SARS-CoV-2](https://tools.wmflabs.org/scholia/topic/Q82069695), [COVID-19](https://tools.wmflabs.org/scholia/disease/Q84263196) (and [this book with a growing list of queries](https://egonw.github.io/SARS-CoV-2-Queries/))
 * WikiPathways: https://www.wikipathways.org/index.php/Pathway:WP4846
 
