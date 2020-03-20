@@ -5,3 +5,4 @@ A possible source of data can be the [Johns Hopkins repo](https://github.com/CSS
 ## Participants
 
 * [JJ Merelo](https://github.com/JJ)
+* [Fotis Psomopoulos](https://github.com/fpsom)
