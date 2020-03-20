@@ -6,6 +6,9 @@ Sources of data:
 
 _(Side Note: There seems to be some overlap between this Task and the [BioStatistics](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/BioStatistics) Task. It may be worth considering merging these two.)_
 
+Machine learing requires much computing resources, in many cases GPUs. [Kubeflow](https://www.kubeflow.org/), as a highly portable and cloud native platform, is designed for machine learning. Containerised workloads can easily be ported onto it.
+
 ## Participants
 
 * [Fotis Psomopoulos](https://github.com/fpsom)
+* David Yuan
