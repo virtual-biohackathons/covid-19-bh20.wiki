@@ -2,6 +2,7 @@ Investigating Multi-Layer Perceptrons, Convolutional Neural Networks, Regression
 
 Sources of data:
 - [Johns Hopkins repo](https://github.com/CSSEGISandData/COVID-19/tree/master/who_covid_19_situation_reports)
+- [European Centre for Disease Prevention and Control](https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide)
 
 _(Side Note: There seems to be some overlap between this Task and the [BioStatistics](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/BioStatistics) Task. It may be worth considering merging these two.)_
 
