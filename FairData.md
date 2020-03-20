@@ -13,3 +13,16 @@ Coming.
 * Philippe Rocca-Serra
 * Susanna-Assunta Sansone
 * Lynn Schriml
+
+## Ideas
+
+### Repackage SARS-CoV-2 sequences
+
+* https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/
+
+### FAIRify (add metadata, identifiers, etc) reproducible research
+
+For instance describe/package as an [RO-Crate](w3id.org/ro/crate/):
+
+* https://doi.org/10.26434/chemrxiv.11871402.v4
+* https://github.com/galaxyproject/SARS-CoV-2
