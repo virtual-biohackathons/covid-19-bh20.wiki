@@ -29,7 +29,7 @@ Visit the [Resources page](https://github.com/virtual-biohackathons/covid-19-bh2
 
 # Participants
 
-The following people have [signed up](https://docs.google.com/spreadsheets/d/1auS0C58W0KHuqPg7-qKzgO4QjvcXpRg2NxhPu9EcWfI/edit#gid=0). You can no longer add your name, but you can still participate! Use the [mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon)and join a group/topic.
+The following people have [signed up](https://docs.google.com/spreadsheets/d/1auS0C58W0KHuqPg7-qKzgO4QjvcXpRg2NxhPu9EcWfI/edit#gid=0). You can no longer add your name, but you can still participate! Use the [mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon) and join a group/topic next week. To scale we have to split up in groups.
 
 # Other
 
