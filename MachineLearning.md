@@ -14,3 +14,4 @@ Machine learing requires much computing resources, in many cases GPUs. [Kubeflow
 * David Yuan
 * [Elizabeth Pereira](https://github.com/ejp4gf)
 * [Lukas Heumos](https://github.com/zethson/)
+* [Yachee Gupta](https://github.com/yacheegupta/)
