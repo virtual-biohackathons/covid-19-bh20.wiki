@@ -32,6 +32,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * COVID-19 Open Research Dataset [Literature Corpus (CORD-19)](https://www.whitehouse.gov/briefings-statements/call-action-tech-community-new-machine-readable-covid-19-dataset/)
 * [CNCB](https://bigd.big.ac.cn/ncov/?lang=en) has raw data of corona viridae: ftp://download.big.ac.cn/Genome/Viruses/Wuhan_seafood_market_pneumonia_virus/ and ftp://download.big.ac.cn/Genome/Viruses/Coronaviridae/genome/.
 * [ZB MED COVID Hub](https://covid-19.zbmed.de/), genome browser and links to related information
+* [CORD-19](https://github.com/fhircat/CORD-19-on-FHIR), CORD-19-on-FHIR -- Semantics for COVID-19 Discovery.
 
 ## Ontologies and Metadata standardization
 
