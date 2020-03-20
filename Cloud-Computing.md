@@ -1,3 +1,3 @@
 # OpenStack
 
-# Kubernetes
+# Google Cloud Platform
