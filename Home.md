@@ -18,7 +18,8 @@ Note: when logged in to github you should be able to edit these pages
 * [Wikidata et al.](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Wikidata)
 * [Bio statistics](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/BioStatistics)
 * [Policy](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Policy)
-* [Virtual Screening](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/VirtualScreening) and tracking
+* [Virtual Screening](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/VirtualScreening) 
+* [Tracking](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Tracking)
 
 # Resources
 
