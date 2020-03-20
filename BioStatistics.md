@@ -2,6 +2,9 @@ Creating SEIR, infection, deducing the impact of policies (or lack thereof) on i
 
 A possible source of data can be the [Johns Hopkins repo](https://github.com/CSSEGISandData/COVID-19)
 
+Possible initial projects:
+* Create reference libraries that read this repository and put data in the format of a particular language.
+
 ## Participants
 
 * [JJ Merelo](https://github.com/JJ)
