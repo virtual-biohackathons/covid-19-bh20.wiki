@@ -8,8 +8,7 @@ Tony is in contact with Google to get see if we can get cloud credit or license 
 
 ## Cloud resource sign-up sheet
 
-
-
+TBD
 
 ## Participants
 
