@@ -7,7 +7,7 @@ Github repo:
 - https://github.com/Knowledge-Graph-Hub/kg-covid-19
 
 Sources of data:
-- [issue tracker](https://github.com/Knowledge-Graph-Hub/kg-covid-19/issues) contains a list of data to be extracted and transformed 
+- [issue tracker](https://github.com/Knowledge-Graph-Hub/kg-covid-19/issues?q=is%3Aopen+is%3Aissue+label%3A%22new+data+source%22) contains a list of data to be extracted and transformed 
 
 ## Participants
 
