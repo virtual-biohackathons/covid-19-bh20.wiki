@@ -8,6 +8,7 @@ Before this Hackathon, the [Graph Genome Browser Consortium](http://graphgenome.
 * Simon Heumos
 * Joerg Hagmann
 * Ben Busby
+* Pierre Marijon
 
 ## Specification and Documentation
 Documentation will be fleshed out over the next few days.  A good place to start is the original [Graph Genome Browser Specification](https://docs.google.com/document/d/1NEYkRS6Ux1w_v0Soe74FeOAMOxGHOzDun00LdjMi-74/edit?usp=sharing) document.  There is also a technical paper with results in progress, but I need to get permission from all the other authors before sharing it.  
