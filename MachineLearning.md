@@ -3,6 +3,11 @@ Investigating Multi-Layer Perceptrons, Convolutional Neural Networks, Regression
 Sources of data:
 - [Johns Hopkins repo](https://github.com/CSSEGISandData/COVID-19/tree/master/who_covid_19_situation_reports)
 - [European Centre for Disease Prevention and Control](https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide)
+- [Automated Data Collection: COVID-19/SARS-COV-2 Cases in EU by Country, State/Province/Local Authorities, and Date](https://github.com/covid19-eu-zh/covid19-eu-data)
+
+Potential tools:
+- [Coronavirus Tracker API](https://github.com/ExpDev07/coronavirus-tracker-api)
+
 
 _(Side Note: There seems to be some overlap between this Task and the [BioStatistics](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/BioStatistics) Task. It may be worth considering merging these two.)_
 
