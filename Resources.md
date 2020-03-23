@@ -2,6 +2,8 @@
 
 This page lists relevant links for the COVID-19 Biohackathon 2020. See https://github.com/virtual-biohackathons/covid-19-bh20 or [we are putting the band back together](https://www.youtube.com/watch?v=24hB9Phwnnw)
 
+* slack: https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-cuur40oj-wdrVz50NocwVrH7vgKTdPg
+
 ## General
 
 * [News category](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/News)
