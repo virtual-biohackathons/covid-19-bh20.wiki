@@ -79,3 +79,6 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * OpenStack(?)
 * Google Cloud Platform(?)
 
+## HPC and supercomputing
+
+* COVID-19 HPC offers resources for research. See [COVID-19 HPC](https://covid19-hpc.mybluemix.net/)
