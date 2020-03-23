@@ -33,6 +33,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * [CNCB](https://bigd.big.ac.cn/ncov/?lang=en) has raw data of corona viridae: ftp://download.big.ac.cn/Genome/Viruses/Wuhan_seafood_market_pneumonia_virus/ and ftp://download.big.ac.cn/Genome/Viruses/Coronaviridae/genome/.
 * [ZB MED COVID Hub](https://covid-19.zbmed.de/), genome browser and links to related information
 * [CORD-19](https://github.com/fhircat/CORD-19-on-FHIR), CORD-19-on-FHIR -- Semantics for COVID-19 Discovery.
+* Global coronavirus (COVID-19) data tracking the number of confirmed cases, deaths, and recoveries, by location, updated daily https://aws.amazon.com/marketplace/pp/Global-Coronavirus-COVID-19-Data-Johns-Hopkins/prodview-rmk3gahdzo3tg#overview
 
 ## Ontologies and Metadata standardization
 
