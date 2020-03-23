@@ -61,6 +61,8 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 * Erik Garrison on [assembly of nanopore](https://github.com/ekg/viral-assembly).
 * [Galaxy efforts](https://github.com/galaxyproject/SARS-CoV-2)
+* Rami Krispin's [coronavirus](https://github.com/RamiKrispin/coronavirus) package in R -- also dataset
+* [PyCOVID](https://github.com/sudharshan-ashok/pycovid) Python library by Sudharshan Ashok -- also dataset
 
 ## Workflows and pipelines
 
