@@ -16,3 +16,4 @@ Josiah: After some debate, I decided to create a second project for a [[Pangenom
 * [Simon Heumos](https://github.com/subwaystation)
 * Noah Legall (maybe, I am interested in learning on what biological questions pangenomics can answer for viruses. Would be a night time endeavor for me)
 * [Ali Ghaffaari](https://github.com/cartoonist) (maybe)
+* Hao Chen 
