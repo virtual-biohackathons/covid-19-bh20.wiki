@@ -60,3 +60,4 @@ INSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-
 - [Michael Heuer](https://github.com/heuermh)
 - Rutger Vos (maybe, if using [nextstrain](https://nextstrain.org/ncov/))
 - Stian Soiland-Reyes
+- Tazro Ohta
