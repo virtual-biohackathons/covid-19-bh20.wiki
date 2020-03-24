@@ -16,3 +16,4 @@ SARS-CoV-2 and COVID-19.
 * Sabah Ul-Hasan
 * Hilmar Lapp
 * Jose Emilio Labra Gayo
+* Chris Mungall
