@@ -14,3 +14,4 @@ SARS-CoV-2 and COVID-19.
 
 * Egon Willighagen
 * Sabah Ul-Hasan
+* Hilmar Lapp
