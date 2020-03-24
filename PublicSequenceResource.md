@@ -26,21 +26,20 @@ We can discuss subtasks here and ask for group coordinators for each
 subtask to work out what needs to be done? Subtasks we identify:
 
  1. Uploader with authentication, uploading fastq or BAM, add known (clinical) phenotypes
- 2. Create workflow for traditional analysis
- 3. Create workflow for vgtools
- 4. Run workflows in cloud/HPC
- 5. Store results in persistent storage
+ 2. Create [workflow](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) for traditional analysis (coordinator [Michael R. Crusoe](https://github.com/mr-c))
+ 3. Create [workflow](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) for vgtools (coordinator [Michael R. Crusoe](https://github.com/mr-c))
+ 4. Run [workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) in cloud/HPC (coordinator [Michael R. Crusoe](https://github.com/mr-c))
+ 5. Store results in persistent storage (coordinator [Michael R. Crusoe](https://github.com/mr-c))
  6. Define and query linked data (wikidata)
  7. Create visualisation
  8. Create output website
 
 Does that sound reasonable? Other tasks may be
 
- 9. Deploy graph store, database, IPFS
-10. Deploy cloud/HPC workflow runner
-11. Deploy web interfaces
+ 9. Deploy graph store, database, IPFS (coordinator [Pjotr Prins](https://github.com/pjotrp))
+10. Deploy cloud/HPC workflow runner (coordinator [Pjotr Prins](https://github.com/pjotrp))
+11. Deploy web interfaces (coordinator [Pjotr Prins](https://github.com/pjotrp))
 
 The Galaxy team already has put some things in place and we may be
 able to collaborate on this. Galaxy team, wdyt?
 
-The organisers.
