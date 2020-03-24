@@ -13,3 +13,4 @@ SARS-CoV-2 and COVID-19.
 ## Participants
 
 * Egon Willighagen
+* Sabah Ul-Hasan
