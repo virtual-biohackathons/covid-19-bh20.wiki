@@ -10,6 +10,7 @@ Note: when logged in to github you should be able to edit these pages
 # Organisation
 
 1. Setting the [agenda](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Agenda)
+2. Choosing [topics for the BioHackathon](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/ChoosingTopics)
 
 # Topics/Groups
 
