@@ -17,3 +17,4 @@ SARS-CoV-2 and COVID-19.
 * Hilmar Lapp
 * Jose Emilio Labra Gayo
 * Chris Mungall
+* Yasunori Yamamoto
