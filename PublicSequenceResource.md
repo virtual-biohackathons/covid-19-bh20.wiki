@@ -31,7 +31,7 @@ subtask to work out what needs to be done? Subtasks we identify:
 1. Run [workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) in cloud/HPC (coordinator [Michael R. Crusoe](https://github.com/mr-c))
 1. Store results in persistent storage (coordinator [Michael R. Crusoe](https://github.com/mr-c))
 1. Metadata and ontologies (interim? coordinator [lltommy](https://github.com/lltommy))
-1. Define and query linked data (wikidata) (interim? coordinator [lltommy](https://github.com/lltommy))
+1. Define and query linked data ([wikidata](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Wikidata)) (interim? coordinator [lltommy](https://github.com/lltommy))
 1. Create visualisation
 1. Create output website
 
