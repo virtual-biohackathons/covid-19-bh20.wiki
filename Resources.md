@@ -45,6 +45,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 ## Drug development and test assays
 
+* Tracking test results in [USA](https://covidtracking.com/)
 * List of available test [assays](https://www.finddx.org/covid-19/pipeline/)
 * Why not to get excited about chloroquine just [yet](https://blogs.sciencemag.org/pipeline/archives/2020/03/20/chloroquine-past-and-present)
 
