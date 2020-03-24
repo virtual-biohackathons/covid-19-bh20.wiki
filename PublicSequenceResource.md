@@ -30,8 +30,8 @@ subtask to work out what needs to be done? Subtasks we identify:
 1. Create [workflow](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) for vgtools (coordinator [Michael R. Crusoe](https://github.com/mr-c))
 1. Run [workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) in cloud/HPC (coordinator [Michael R. Crusoe](https://github.com/mr-c))
 1. Store results in persistent storage (coordinator [Michael R. Crusoe](https://github.com/mr-c))
-1. Metadata and ontologies
-1. Define and query linked data (wikidata)
+1. Metadata and ontologies (interim? coordinator [lltommy](https://github.com/lltommy))
+1. Define and query linked data (wikidata) (interim? coordinator [lltommy](https://github.com/lltommy))
 1. Create visualisation
 1. Create output website
 
