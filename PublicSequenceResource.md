@@ -25,7 +25,7 @@ out of such a project though that is not the primary goal.
 We can discuss subtasks here and ask for group coordinators for each
 subtask to work out what needs to be done? Subtasks we identify:
 
-1. Uploader with authentication, uploading fastq or BAM, add known (clinical) phenotypes
+1. Uploader with authentication, uploading fastq or BAM, add known (clinical) phenotypes. Study usage of [Phenopackets](http://phenopackets.org/) as standard for phenotypic data submission.
 1. Create [workflow](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) for traditional analysis (coordinator [Michael R. Crusoe](https://github.com/mr-c))
 1. Create [workflow](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) for vgtools (coordinator [Michael R. Crusoe](https://github.com/mr-c))
 1. Run [workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) in cloud/HPC (coordinator [Michael R. Crusoe](https://github.com/mr-c))
