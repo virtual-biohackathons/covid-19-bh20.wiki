@@ -10,3 +10,4 @@ Possible initial projects:
 * [JJ Merelo](https://github.com/JJ)
 * [Fotis Psomopoulos](https://github.com/fpsom)
 * [Bonface Munyoki](https://github.com/BonfaceKilz/)
+* [Felizitas Eichner](https://github.com/Feli-Anna)
