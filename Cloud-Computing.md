@@ -12,5 +12,5 @@ TBD
 
 ## Participants
 
-* Tony Wildish
+* [Tony Wildish](https://gitlab.ebi.ac.uk/TSI)
 * David Yuan
