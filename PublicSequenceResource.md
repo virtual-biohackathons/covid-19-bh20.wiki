@@ -25,20 +25,21 @@ out of such a project though that is not the primary goal.
 We can discuss subtasks here and ask for group coordinators for each
 subtask to work out what needs to be done? Subtasks we identify:
 
- 1. Uploader with authentication, uploading fastq or BAM, add known (clinical) phenotypes
- 2. Create [workflow](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) for traditional analysis (coordinator [Michael R. Crusoe](https://github.com/mr-c))
- 3. Create [workflow](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) for vgtools (coordinator [Michael R. Crusoe](https://github.com/mr-c))
- 4. Run [workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) in cloud/HPC (coordinator [Michael R. Crusoe](https://github.com/mr-c))
- 5. Store results in persistent storage (coordinator [Michael R. Crusoe](https://github.com/mr-c))
- 6. Define and query linked data (wikidata)
- 7. Create visualisation
- 8. Create output website
+1. Uploader with authentication, uploading fastq or BAM, add known (clinical) phenotypes
+1. Create [workflow](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) for traditional analysis (coordinator [Michael R. Crusoe](https://github.com/mr-c))
+1. Create [workflow](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) for vgtools (coordinator [Michael R. Crusoe](https://github.com/mr-c))
+1. Run [workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) in cloud/HPC (coordinator [Michael R. Crusoe](https://github.com/mr-c))
+1. Store results in persistent storage (coordinator [Michael R. Crusoe](https://github.com/mr-c))
+1. Metadata and ontologies
+1. Define and query linked data (wikidata)
+1. Create visualisation
+1. Create output website
 
 Does that sound reasonable? Other tasks may be
 
- 9. Deploy graph store, database, IPFS (coordinator [Pjotr Prins](https://github.com/pjotrp))
-10. Deploy cloud/HPC workflow runner (coordinator [Pjotr Prins](https://github.com/pjotrp))
-11. Deploy web interfaces (coordinator [Pjotr Prins](https://github.com/pjotrp))
+1. Deploy graph store, database, IPFS (coordinator [Pjotr Prins](https://github.com/pjotrp))
+1. Deploy cloud/HPC workflow runner (coordinator [Pjotr Prins](https://github.com/pjotrp))
+1. Deploy web interfaces (coordinator [Pjotr Prins](https://github.com/pjotrp))
 
 The Galaxy team already has put some things in place and we may be
 able to collaborate on this. Galaxy team, wdyt?
