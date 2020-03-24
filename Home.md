@@ -11,6 +11,7 @@ Note: when logged in to github you should be able to edit these pages
 
 1. Setting the [agenda](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Agenda)
 2. Choosing [topics for the BioHackathon](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/ChoosingTopics)
+3. Example of a [deliverable](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/PublicSequenceResource)
 
 # Topics/Groups
 
