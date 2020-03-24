@@ -1,11 +1,15 @@
 # Welcome to the covid-19-bh20 wiki!
 
-So far, over 150 people have signed up for the
+So far, over 200 people have signed up for the
 
 ![COVID-19-BH20](https://github.com/virtual-biohackathons/covid-19-bh20/blob/master/covid19biohackathon.png)
 *Join remotely - April 5-11 2020!*
 
 Note: when logged in to github you should be able to edit these pages
+
+# Organisation
+
+1. Setting the [agenda](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Agenda)
 
 # Topics/Groups
 
