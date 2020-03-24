@@ -29,6 +29,10 @@ Note: when logged in to github you should be able to edit these pages
 * [Virtual Screening](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/VirtualScreening) 
 * [Tracking](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Tracking)
 
+# Major deliverables
+
+* [Public sequence resource](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/PublicSequenceResource)
+
 # Resources
 
 Visit the [Resources page](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Resources)
