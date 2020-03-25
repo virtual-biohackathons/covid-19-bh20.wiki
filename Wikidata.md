@@ -18,3 +18,4 @@ SARS-CoV-2 and COVID-19.
 * Jose Emilio Labra Gayo
 * Chris Mungall
 * Yasunori Yamamoto
+* Thomas Liener
