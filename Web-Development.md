@@ -14,3 +14,4 @@ Provide tools to set up both backend and frontend server for web applications.
 ## Participants
 
 * [Kenzo-Hugo Hillion](https://github.com/khillion)
+* [Xavier Garnier](https://github.com/xgaia)
