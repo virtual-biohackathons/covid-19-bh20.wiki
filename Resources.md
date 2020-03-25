@@ -26,18 +26,26 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 ## Data resources
 
+### Sequencing/molecular data
+
 * [GISAID](https://www.gisaid.org/) has the most complete sequence data collection of SARS-CoV-2. But GISAID has lots of restrictions on releasing data.
 * [NCBI Reference sequence](https://www.ncbi.nlm.nih.gov/nuccore/NC_045512) Severe acute respiratory syndrome coronavirus 2 isolate Wuhan-Hu-1, complete genome
 * [NCBI SRA](https://www.ncbi.nlm.nih.gov/sra/?term=covid-19) has a growing amount of public *raw* data for science - but note the usage licenses! We may be able to redistribute with appropriate metadata.
 * [Other SARS-CoV-2 sequence data from NCBI](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
 * [SRP250294](https://github.com/katarinabraun/SARS-CoV-2_sequencing) This is a set of Illumina and Oxford Nanopore data depleted of host sequences and other contaminating sequences. 
 * sequencing data and structures from EMBL-EBI https://www.ebi.ac.uk/ena/pathogens/covid-19
-* COVID-19 Open Research Dataset [Literature Corpus (CORD-19)](https://www.whitehouse.gov/briefings-statements/call-action-tech-community-new-machine-readable-covid-19-dataset/) and also [additional resources](https://pages.semanticscholar.org/coronavirus-research)
 * [CNCB](https://bigd.big.ac.cn/ncov/?lang=en) has raw data of corona viridae: ftp://download.big.ac.cn/Genome/Viruses/Wuhan_seafood_market_pneumonia_virus/ and ftp://download.big.ac.cn/Genome/Viruses/Coronaviridae/genome/.
+
+### Epidemiological data
+
+* Global coronavirus (COVID-19) data tracking the number of confirmed cases, deaths, and recoveries, by location, updated daily https://aws.amazon.com/marketplace/pp/Global-Coronavirus-COVID-19-Data-Johns-Hopkins/prodview-rmk3gahdzo3tg#overview
+
+### Literature data
+
+* COVID-19 Open Research Dataset [Literature Corpus (CORD-19)](https://www.whitehouse.gov/briefings-statements/call-action-tech-community-new-machine-readable-covid-19-dataset/) and also [additional resources](https://pages.semanticscholar.org/coronavirus-research)
 * [ZB MED COVID Hub](https://covid-19.zbmed.de/), genome browser and links to related information
 * [CORD-19](https://github.com/fhircat/CORD-19-on-FHIR), CORD-19-on-FHIR -- Semantics for COVID-19 Discovery.
 * [Annotated CORD-19 data set, sentence co-occurrences and Coronavirus vocabs](https://github.com/SciBiteLabs/CORD19)
-* Global coronavirus (COVID-19) data tracking the number of confirmed cases, deaths, and recoveries, by location, updated daily https://aws.amazon.com/marketplace/pp/Global-Coronavirus-COVID-19-Data-Johns-Hopkins/prodview-rmk3gahdzo3tg#overview
 * [SciBite Literature resources](https://github.com/SciBiteLabs/CORD19)
 
 ## Ontologies and Metadata standardization
