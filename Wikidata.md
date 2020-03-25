@@ -6,6 +6,17 @@ around it, such as [Scholia](https://tools.wmflabs.org/scholia/).
 Wikidata is a node in the Linked Open Data cloud. It has a rich model of statements, which are not unlike nanopublications. A key interoperability layer is the RDF export, allowing SPARQL queries. The data is licenced/waived under CCZero, and trivial to integrate. It already is has a lot of information about
 SARS-CoV-2 and COVID-19.
 
+## Goals
+
+Here's a number of possible ideas:
+
+* better Scholia visualization of relevant data
+* better Wikidata model for clinical trials
+* work on properties of clinical trials databases outside clinicaltrials.gov
+* model for antibodies
+* tools for faster, more efficient annotation with research papers with "main subject"
+*
+
 ## Communication
 
 - [Wikidata:WikiProject COVID-19](https://www.wikidata.org/wiki/Wikidata_talk:WikiProject_COVID-19)
