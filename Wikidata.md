@@ -19,3 +19,4 @@ SARS-CoV-2 and COVID-19.
 * Chris Mungall
 * Yasunori Yamamoto
 * Thomas Liener
+* Girish Srinivas
