@@ -7,5 +7,5 @@ There are plenty of useful resources written in English and to translate them in
 * Blog posts
 * (add anything)
 
-## Members
-* [Yasunori Yamamoto](https://github.com/yayamamo)
+## Participants
+* [Yasunori Yamamoto](https://github.com/yayamamo) (translating to Japanese)
