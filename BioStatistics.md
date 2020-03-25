@@ -26,3 +26,4 @@ Data
 * [Felizitas Eichner](https://github.com/Feli-Anna)
 * [Noushin Nabavi](https://github.com/NoushinN)
 * [Maciej Bak](https://github.com/angrymaciek)
+* [Ceci Valenzuela](https://github.com/cecivale)
