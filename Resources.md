@@ -38,6 +38,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * [CORD-19](https://github.com/fhircat/CORD-19-on-FHIR), CORD-19-on-FHIR -- Semantics for COVID-19 Discovery.
 * [Annotated CORD-19 data set, sentence co-occurrences and Coronavirus vocabs](https://github.com/SciBiteLabs/CORD19)
 * Global coronavirus (COVID-19) data tracking the number of confirmed cases, deaths, and recoveries, by location, updated daily https://aws.amazon.com/marketplace/pp/Global-Coronavirus-COVID-19-Data-Johns-Hopkins/prodview-rmk3gahdzo3tg#overview
+* [SciBite Literature resources](https://github.com/SciBiteLabs/CORD19)
 
 ## Ontologies and Metadata standardization
 
