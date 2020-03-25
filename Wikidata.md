@@ -8,7 +8,7 @@ SARS-CoV-2 and COVID-19.
 
 ## Goals
 
-Here's a number of possible ideas:
+Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-19](https://www.wikidata.org/wiki/Wikidata:WikiProject_COVID-19) page):
 
 * better Scholia visualization of relevant data
 * better Wikidata model for clinical trials
