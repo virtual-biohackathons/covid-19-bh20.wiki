@@ -9,3 +9,4 @@ There are plenty of useful resources written in English and to translate them in
 
 ## Participants
 * [Yasunori Yamamoto](https://github.com/yayamamo) (translating to Japanese)
+* [Felizitas Eichner](https://github.com/Feli-Anna) (translating to German and/or Dutch)
