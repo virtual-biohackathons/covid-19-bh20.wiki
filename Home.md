@@ -32,6 +32,7 @@ Note: when logged in to github you should be able to edit these pages
 * [Annotations on Structures](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Annotations-on-Structures)
 * [Translation](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Translation)
 * [Web Development](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Web-Development)
+* [Knoweldge Graphs for COVID-19] (https://github.com/virtual-biohackathons/covid-19-bh20/wiki/kgs4covid-19)
 
 # Major deliverables
 
