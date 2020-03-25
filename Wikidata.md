@@ -19,7 +19,7 @@ Here's a number of possible ideas:
 
 ## Communication
 
-- [Wikidata:WikiProject COVID-19](https://www.wikidata.org/wiki/Wikidata_talk:WikiProject_COVID-19)
+- [Wikidata:WikiProject COVID-19](https://www.wikidata.org/wiki/Wikidata:WikiProject_COVID-19) and its [Discussion Page](https://www.wikidata.org/wiki/Wikidata_talk:WikiProject_COVID-19)
 
 ## Participants
 
