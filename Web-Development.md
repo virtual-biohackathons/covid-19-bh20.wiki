@@ -12,8 +12,10 @@ Provide tools to set up both backend and frontend server for web applications.
 * [Vue.js](https://vuejs.org/)
 * [React](https://reactjs.org)
 * [Docker Compose](https://docs.docker.com/compose/)
+* [NodeJS](https://nodejs.org/en/)
 
 ## Participants
 
 * [Kenzo-Hugo Hillion](https://github.com/khillion)
 * [Xavier Garnier](https://github.com/xgaia)
+* [BonfaceKilz](https://github.com/BonfaceKilz)
