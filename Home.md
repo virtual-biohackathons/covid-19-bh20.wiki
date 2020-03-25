@@ -31,7 +31,7 @@ Note: when logged in to github you should be able to edit these pages
 * [Covid 19 Feeds](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Covid-19-Feeds)
 * [Annotations on Structures](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Annotations-on-Structures)
 * [Translation](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Translation)
-* [Web Development](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/WebDevelopment)
+* [Web Development](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Web-Development)
 
 # Major deliverables
 
