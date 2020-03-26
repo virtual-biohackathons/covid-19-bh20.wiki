@@ -19,3 +19,5 @@ Josiah: After some debate, I decided to create a second project for a [[Pangenom
 * [Fawaz Dabbaghie](https://github.molgen.mpg.de/fdabbagh) (maybe)
 * Hao Chen 
 * Jouni Sirén
+* Simone Ciccolella
+* Luca Denti
