@@ -15,7 +15,7 @@ Data
 
 - Working on the phylogeny of COVID 19 (similar to [this analysis](https://dna-explained.com/2020/03/12/phylogenetic-tree-of-novel-coronavirus-hcov-19-covid-19/), and more connected to [this article](https://www.sciencedirect.com/science/article/pii/S0896841120300469) in terms of receptors and conserved sites).
 
-The current list of [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/) can be used for this purpose, and, if developed as a workflow, it can connect to the "main" public sequence resource deliverable/task - possibly also to the biostatistics and the ML ones.
+The current list of [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/) can be used for this purpose, and, if developed as a workflow, it can connect to the ["main" public sequence resource deliverable/task](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/PublicSequenceResource) - possibly also to the [biostatistics](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/BioStatistics) and the [Machine Learning](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/MachineLearning) ones.
 
 
 ## Participants
