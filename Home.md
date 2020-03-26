@@ -33,6 +33,7 @@ Note: when logged in to github you should be able to edit these pages
 * [Translation](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Translation)
 * [Web Development](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Web-Development)
 * [Knoweldge Graphs for COVID-19](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/kgs4covid-19)
+* [Serratus: Deep homology search for Coronaviridae](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/serratus)
 
 # Major deliverables
 
