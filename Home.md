@@ -13,6 +13,15 @@ Note: when logged in to github you should be able to edit these pages
 2. Choosing [topics for the BioHackathon](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/ChoosingTopics)
 3. Example of a [deliverable](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/PublicSequenceResource)
 
+# Code of Conduct
+
+We want to state that we want to be inclusive. We also abide by a code of conduct:
+
+Please be helpful, considerate, friendly, and respectful towards all other participants and respect the environment. We don't condone harassment or offensive behaviour at our conference. We consider it against our values as human beings. We're voicing our strong, unequivocal support of exemplary behaviour by all participants.
+
+It may sound like stating the obvious, but anyone who has concerns should contact the organizers.
+
+
 # Topics/Groups
 
 * [FAIR Data](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/FairData)
