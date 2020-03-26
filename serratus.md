@@ -10,6 +10,14 @@ COVID-19 came out of seemingly nowhere. We will search all SRA sequence data to 
 3) Assemble putative coronaviruse genomes and return to step 1)
 
 
-[Github page](https://github.com/ababaian/serratus)
+### [Github page](https://github.com/ababaian/serratus)
 
 We're currently building the framework for very high-efficiency (cost) skimming/alignment of data off of SRA. Since February, SRA has been mirrored to AWS S3, as such we can access all the data for almost no cost using AWS services.
+
+### Communication
+
+Email me ababaian {at} bccrc {dot} ca if you'd like to contribute. We will set-up a slack in the BH20 slack closer to the hackathon date.
+
+### Participants
+- [Artem Babaian](https://github.com/ababaian)
+- [Jeff Taylor](https://github.com/jefftaylor42)
