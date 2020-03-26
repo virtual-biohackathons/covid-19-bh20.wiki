@@ -1,4 +1,3 @@
-# Serratus
 ![Serratus Mountain, Squamish, BC. Canada](https://raw.githubusercontent.com/ababaian/serratus/master/img/serratus_logo.png)
 
 COVID-19 came out of seemingly nowhere. We will search all SRA sequence data to identify new members of the family Coronaviridae to trace the lineage of SARS-CoV-2.
