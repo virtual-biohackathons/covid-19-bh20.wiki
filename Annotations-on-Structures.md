@@ -10,7 +10,7 @@ Within this hackathon, the goals are to:
 
 We expect that point 1 can have many parallel developments and that point 2 can be reused for different sequence data sources.
 
-We will provide an interface to display annotations in a similar fashion as done in our SWISS-MODEL repository (as in [this example](https://swissmodel.expasy.org/repository/uniprot/B8XC04)). Also we will be extending the structural coverage of the SARS-CoV-2 proteome by using protein predictions from colleagues participating in CASP.
+We will provide an interface to display annotations in a similar fashion as done in our SWISS-MODEL repository (as in [this example](https://swissmodel.expasy.org/repository/uniprot/B8XC04)). That being said, if anyone wants to work on alternative ways to visualize the protein structures, we are happy to provide the structures. Also we will be extending the structural coverage of the SARS-CoV-2 proteome by using protein predictions from colleagues participating in CASP.
 
 ## Participants
 
