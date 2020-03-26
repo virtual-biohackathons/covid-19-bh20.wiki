@@ -18,7 +18,10 @@ Data
 Tools:
 - [Coronavirus Tracker API](https://github.com/ExpDev07/coronavirus-tracker-api)
 - [R package for the data colated by Johns Hopkins](https://github.com/rOpenStats/COVID19)
-
+- [Penn Medicine - COVID19 Hospital Impact Model for Epidemics](https://penn-chime.phl.io/)
+- [Epidemic Calculator by Gabriel Goh](https://gabgoh.github.io/COVID/)
+- [Pandemic Preparedness Planning for COVID-19](http://covidsim.de/), by Markus Schwehm and Martin Eichner together with the Landesgesundheitsamt Baden-Württemberg/Germany
+- [Models repo by Pedro Mendes of University of Connecticut](https://github.com/pmendes/COVID19)
 
 ## Ideas
 
