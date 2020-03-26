@@ -19,12 +19,15 @@ Tools
 - [Pandemic Preparedness Planning for COVID-19](http://covidsim.de/), by Markus Schwehm and Martin Eichner together with the Landesgesundheitsamt Baden-Württemberg/Germany
 - [Models repo by Pedro Mendes of University of Connecticut](https://github.com/pmendes/COVID19)
 
+Models
+- [Potential Long-Term Intervention Strategies for COVID-19](https://covid-measures.github.io/)
+
 ## Ideas for projects
 
 * Create reference libraries that read the Johns Hopkins repository and put data in the format of a particular language.
- - There is now an [R package for the data colated by Johns Hopkins](https://github.com/rOpenStats/COVID19)
+    - There is now an [R package for the data colated by Johns Hopkins](https://github.com/rOpenStats/COVID19)
 
-* 
+* Implement a SEIR model (similar to here https://gabgoh.github.io/COVID/) as a function, and tested against the various data points we have (e.g. vs country or other geographical split). This can be consequently tested against the different policies in place (of which we know at least), trying to identify "interesting" cases. An interesting case could be characterized as the case of two geographical locations that implemented similar measures/policies across time, but have significantly different outcome (i.e. the SEIR model parameters do not align). For these cases, the corresponding entries of the COVID-19 phylogeny can be tested for molecular markers, as they could be of potential value.
 
 
 ## Participants
