@@ -21,3 +21,4 @@ Josiah: After some debate, I decided to create a second project for a [[Pangenom
 * Jouni Sirén
 * Simone Ciccolella
 * Luca Denti
+* [Glenn Hickey](https://github.com/glennhickey)
