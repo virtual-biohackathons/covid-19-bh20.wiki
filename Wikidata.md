@@ -31,3 +31,4 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 * Yasunori Yamamoto
 * Thomas Liener
 * Girish Srinivas
+* Andra Waagmeester
