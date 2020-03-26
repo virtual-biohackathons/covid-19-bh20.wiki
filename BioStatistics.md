@@ -36,4 +36,4 @@ Tools
 * [Noushin Nabavi](https://github.com/NoushinN)
 * [Maciej Bak](https://github.com/angrymaciek)
 * [Ceci Valenzuela](https://github.com/cecivale)
-* [Arvon Clemons II] (https://github.com/clemonsa)
+* [Arvon Clemons II](https://github.com/clemonsa)
