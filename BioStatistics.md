@@ -37,3 +37,4 @@ Tools
 * [Maciej Bak](https://github.com/angrymaciek)
 * [Ceci Valenzuela](https://github.com/cecivale)
 * [Arvon Clemons II](https://github.com/clemonsa)
+* [Saeed Omidi](https://github.com/omidi)
