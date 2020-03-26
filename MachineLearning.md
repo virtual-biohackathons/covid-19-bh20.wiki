@@ -17,6 +17,7 @@ Data
 
 Tools:
 - [Coronavirus Tracker API](https://github.com/ExpDev07/coronavirus-tracker-api)
+- [R package for the data colated by Johns Hopkins](https://github.com/rOpenStats/COVID19)
 
 
 ## Ideas
