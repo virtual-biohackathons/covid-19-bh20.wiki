@@ -35,6 +35,8 @@ subtask to work out what needs to be done? Subtasks we identify:
 1. Create [visualization](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Pangenome-Browser) (interim? coordinators [Simon Heumos](https://github.com/subwaystation) and [Josiah Seaman](https://github.com/josiahseaman) - We are two PhD students familiar with Javascript, React and Mobx-State-Tree. But far from Javascript Champions. Any help and tips highly appreciated!)
 1. Create output website
 
+All items (1-9) [Vanessasaurus](https://github.com/vsoch)
+
 Does that sound reasonable? Other tasks may be
 
 1. Deploy graph store, database, IPFS (coordinator [Pjotr Prins](https://github.com/pjotrp))
