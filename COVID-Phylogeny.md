@@ -15,9 +15,10 @@ Data
 - [nCoV sequences GISAID](https://www.gisaid.org/epiflu-applications/next-hcov-19-app/)
 
 Tools (brainstorm section)
-- multiple sequence alignment tools, e.g. muscle, mafft
-- phylogenetic inference tools, e.g. RAxML
-- sequence rate evolution analysis tools, e.g. PAML, HyPhy
+- multiple sequence alignment tools, e.g. clustal omega, muscle, mafft
+- phylogenetic inference tools, e.g. PhyML, RAxML, IQ-TREE, MrBayes (Bayesian), BEAST or BEAST2 (Bayesian)
+- sequence rate evolution analysis tools, e.g. PAML, HyPhy (Phyphy: Python wrapper for Hyphy)
+- Visualization of trees, e.g. ETE toolkit (Python API; has a wrapper for PAML)
 
 ## Ideas for projects
 
@@ -35,3 +36,4 @@ As for technical implementation, it would make sense to implement this as a reru
 
 * [Fotis Psomopoulos](https://github.com/fpsom)
 * [Rutger Vos](https://github.com/rvosa)
+* [Tomas Masson](https://github.com/tomasMasson)
