@@ -22,4 +22,4 @@ The [deNBI Cloud](https://www.denbi.de/cloud) currently provides one VM of 28 co
 
 This small VM will help us to create pangenome graphs and test our software. It is not meant for permanent data storage or permanent server hosting.
 
-Simon Heumos will act as an admin for the cloud instance.
+Simon Heumos will act as an admin for the cloud instance. He will also come up with documentation about how to access the VM and use its resources.
