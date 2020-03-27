@@ -14,6 +14,7 @@ Data
 - [European Centre for Disease Prevention and Control](https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide)
 - [Automated Data Collection: COVID-19/SARS-COV-2 Cases in EU by Country, State/Province/Local Authorities, and Date](https://github.com/covid19-eu-zh/covid19-eu-data)
 - [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
+- [Kaggle](https://www.kaggle.com/covid19)
 
 Tools:
 - [Coronavirus Tracker API](https://github.com/ExpDev07/coronavirus-tracker-api)
