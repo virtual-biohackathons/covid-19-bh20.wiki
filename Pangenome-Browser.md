@@ -14,4 +14,9 @@ Before this Hackathon, the [Graph Genome Browser Consortium](http://graphgenome.
 Documentation will be fleshed out over the next few days.  A good place to start is the original [Graph Genome Browser Specification](https://docs.google.com/document/d/1NEYkRS6Ux1w_v0Soe74FeOAMOxGHOzDun00LdjMi-74/edit?usp=sharing) document.  There is also a technical paper with results in progress, but I need to get permission from all the other authors before sharing it.  
 * Issues can be found on our [GitHub repositories](https://github.com/graph-genome) which has [Projects](https://github.com/orgs/graph-genome/projects) for tracking cross-repo features.
     * Most issues are on the [Schematize browser](https://github.com/graph-genome/Schematize/issues)
-* Deploy and local installation: Toshiyuki has created a [pipeline](https://github.com/graph-genome/pipeline) which checkout the latest versions of our repo. This is the best option to start with. User friendly installation is one of our development goals.
+* Deploy and local installation: Toshiyuki has created a [pipeline](https://github.com/graph-genome/pipeline) which checkout the latest versions of our repo. This is the best option to start with. User-friendly installation is one of our development goals.
+
+## Computational Resources
+[Sven Nahnsen](https://uni-tuebingen.de/forschung/forschungsinfrastruktur/zentrum-fuer-quantitative-biologie-qbic/team0/dr-sven-nahnsen/) and Simon Heumos from the [Quantitative Biology Center](https://uni-tuebingen.de/en/research/research-infrastructure/quantitative-biology-center-qbic/) were able to acquire [deNBI Cloud](https://www.denbi.de/cloud) resources for our project and hackathon.
+The [deNBI Cloud](https://www.denbi.de/cloud) currently provides one VM of 28 cores, 64GB RAM and 1TB storage for our `COVID19 Pangenome Visualization`. The deNBI cloud [covid-19-resources](https://cloud.denbi.de/covid-19-resources/) lists us as one of the available resources to fight COVID19.
+Simon Heumos will act as an admin for the cloud instance.
