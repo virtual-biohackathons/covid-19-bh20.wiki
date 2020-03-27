@@ -19,4 +19,5 @@ Documentation will be fleshed out over the next few days.  A good place to start
 ## Computational Resources
 [Sven Nahnsen](https://uni-tuebingen.de/forschung/forschungsinfrastruktur/zentrum-fuer-quantitative-biologie-qbic/team0/dr-sven-nahnsen/) and Simon Heumos from the [Quantitative Biology Center](https://uni-tuebingen.de/en/research/research-infrastructure/quantitative-biology-center-qbic/) were able to acquire [deNBI Cloud](https://www.denbi.de/cloud) resources for our project and hackathon.
 The [deNBI Cloud](https://www.denbi.de/cloud) currently provides one VM of 28 cores, 64GB RAM and 1TB storage for our `COVID19 Pangenome Visualization`. The deNBI cloud [covid-19-resources](https://cloud.denbi.de/covid-19-resources/) lists us as one of the available resources to fight COVID19.
+
 Simon Heumos will act as an admin for the cloud instance.
