@@ -9,6 +9,7 @@ Coming.
 ## Participants
 
 * Mark Wilkinson
+* Michel Dumontier
 * Stian Soiland-Reyes
 * Philippe Rocca-Serra
 * Susanna-Assunta Sansone
