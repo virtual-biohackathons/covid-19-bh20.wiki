@@ -7,7 +7,11 @@ There are plenty of useful resources written in English and to translate them in
 * Blog posts
 * (add anything)
 
+## Communication Channel
+* https://virtualbiohac-xt62674.slack.com/ (#translation)
+
 ## Participants
+(Feel free to add your name)
 * [Yasunori Yamamoto](https://github.com/yayamamo) (translating to Japanese)
 * [Felizitas Eichner](https://github.com/Feli-Anna) (translating to German and/or Dutch)
 * [Christophe Vanderaa](https://github.com/cvanderaa) (translating to French)
