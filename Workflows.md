@@ -76,3 +76,4 @@ https://github.com/BU-ISCIII/SARS_Cov2_assembly-nf
 - Tazro Ohta
 - René Xavier (PhD candidate in Applied Genomics & Bioinformatics, limited skill set but eager to be of assistance!)
 - [Sara Monzón](https://github.com/BU-ISCIII)
+- [Harshil Patel](https://github.com/drpatelh)
