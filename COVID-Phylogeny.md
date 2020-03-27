@@ -7,7 +7,7 @@ For the time being, there is a #phylogeny channel on the Slack group (check out 
 ## Resources
 
 Workflows
-- [Galaxy workflows. A lot is here already! Check for overlap)](https://covid19.galaxyproject.org/genomics/)
+- [Galaxy workflows. A lot is here already! Check for overlap.](https://covid19.galaxyproject.org/genomics/)
 - [Nexstrain workflows. Here too: look for gaps, no reinventing wheels](https://github.com/nextstrain/ncov/blob/master/DEV_DOCS.md)
 
 Data
