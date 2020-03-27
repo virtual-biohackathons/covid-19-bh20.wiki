@@ -23,6 +23,7 @@ Tools:
 - [Epidemic Calculator by Gabriel Goh](https://gabgoh.github.io/COVID/)
 - [Pandemic Preparedness Planning for COVID-19](http://covidsim.de/), by Markus Schwehm and Martin Eichner together with the Landesgesundheitsamt Baden-Württemberg/Germany
 - [Models repo by Pedro Mendes of University of Connecticut](https://github.com/pmendes/COVID19)
+- [Worldometers COVID19 real-time stats](https://www.worldometers.info/coronavirus/)
 
 ## Ideas
 
