@@ -41,4 +41,4 @@ Models
 * [Ceci Valenzuela](https://github.com/cecivale)
 * [Arvon Clemons II](https://github.com/clemonsa)
 * [Saeed Omidi](https://github.com/omidi)
-* [Paul Lassmann-Klee] (https://github.com/goliatl)
+* [Paul Lassmann-Klee](https://github.com/goliatl)
