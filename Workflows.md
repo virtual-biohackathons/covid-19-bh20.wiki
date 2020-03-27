@@ -52,7 +52,7 @@ INSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-
 
 
 ## BU-ISCIII
-Workflows for analyzing Illumina data both using amplicons and metagenomics approach. Viral genome reconstruction and low frequency variants and annotation of both SNPs and INDELs. Uses Nextflow as DSL. Two different approaches using de novo assembly and mapping.
+Workflows for analyzing Illumina data both using amplicons and metagenomics approaches. Viral genome reconstruction and low frequency variants and annotation of both SNPs and INDELs. Uses Nextflow as DSL. Two different approaches using de novo assembly and mapping.
 
 https://github.com/BU-ISCIII/SARS_Cov2_consensus-nf
 https://github.com/BU-ISCIII/SARS_Cov2_assembly-nf
