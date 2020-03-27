@@ -44,6 +44,11 @@ https://github.com/INSaFLU/INSaFLU
 
 INSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-based platform for an effective and timely whole-genome-sequencing-based influenza laboratory surveillance.  Author states this online platform can also run for COVID-19.
 
+## BU-ISCIII/SARS_Cov2_consensus-nf and BU-ISCIII/SARS_Cov2_assembly-nf
+Workflows for analyzing Illumina data both using amplicons and metagenomics approach. Viral genome reconstruction and low frequency variants and annotation of both SNPs and INDELs. Uses Nextflow as DSL.
+https://github.com/BU-ISCIII/SARS_Cov2_consensus-nf
+https://github.com/BU-ISCIII/SARS_Cov2_assembly-nf
+
 > **INSaFLU: an automated open web-based bioinformatics suite “from-reads” for influenza whole-genome-sequencing-based surveillance**
 >
 > Borges V, Pinheiro M et al.
@@ -62,3 +67,4 @@ INSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-
 - Stian Soiland-Reyes
 - Tazro Ohta
 - René Xavier (PhD candidate in Applied Genomics & Bioinformatics, limited skill set but eager to be of assistance!)
+- [Sara Monzón](https://github.com/BU-ISCIII)
