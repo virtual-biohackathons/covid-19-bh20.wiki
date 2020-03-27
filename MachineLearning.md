@@ -25,7 +25,7 @@ Tools:
 
 ## Ideas
 
-Machine learing requires much computing resources, in many cases GPUs. [Kubeflow](https://www.kubeflow.org/), as a highly portable and cloud native platform, is designed for machine learning. Containerised workloads can easily be ported onto it.
+Machine learing requires much computing resources, in many cases GPUs. [Kubeflow](https://www.kubeflow.org/), as a highly portable and cloud native platform for workflows, is highly optimised for machine learning. Containerised workloads can easily be ported onto it.
 
 - Apply Markovian Clustering (MCL) on the currently available SARS-CoV-2 sequences GenBank sequences in order to identify potential groupings beyond the traditional phylogenetic ones. Apply both at the NT and the AA level, based on a number of distance metrics (aka e-value, string distance, etc).
 
