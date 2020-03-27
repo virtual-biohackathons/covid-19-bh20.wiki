@@ -13,6 +13,7 @@ Workflows
 Data
 - [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
 - [nCoV sequences GISAID](https://www.gisaid.org/epiflu-applications/next-hcov-19-app/)
+- [EBI Data](https://www.ebi.ac.uk/ena/pathogens/covid-19)
 
 Tools (brainstorm section)
 - multiple sequence alignment tools, e.g. clustal omega, muscle, mafft
