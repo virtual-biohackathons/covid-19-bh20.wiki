@@ -9,6 +9,8 @@ For the time being, there is a #phylogeny channel on the Slack group (check out 
 Workflows
 - [Galaxy workflows. A lot is here already! Check for overlap.](https://covid19.galaxyproject.org/genomics/)
 - [Nexstrain workflows. Here too: look for gaps, no reinventing wheels](https://github.com/nextstrain/ncov/blob/master/DEV_DOCS.md)
+   - [Nexstrain narrative](https://nextstrain.org/ncov)
+
 
 Data
 - [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
