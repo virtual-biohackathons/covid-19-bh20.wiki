@@ -1,6 +1,6 @@
 ## Communication:
 
-Project communication for (nf-core)[https://nf-co.re/]-based workflows is currently focused on [Slack](https://nfcore.slack.com/channels/covid19) (you can join with [this invite](https://nf-co.re/join/slack)).
+Project communication for [nf-core](https://nf-co.re/)-based workflows is currently focused on [Slack](https://nfcore.slack.com/channels/covid19) (you can join with [this invite](https://nf-co.re/join/slack)).
 
 (@edawson says: I can host Zoom meetings and am happy to communicate by Telegram or Slack)
 
