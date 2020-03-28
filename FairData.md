@@ -12,6 +12,7 @@ Coming.
 * Michel Dumontier
 * Stian Soiland-Reyes
 * Philippe Rocca-Serra
+* Evangelos Pafilis
 * Susanna-Assunta Sansone
 * Lynn Schriml
 
