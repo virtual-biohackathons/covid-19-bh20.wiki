@@ -42,8 +42,9 @@ It may sound like stating the obvious, but anyone who has concerns should contac
 * [Annotations on Structures](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Annotations-on-Structures)
 * [Translation](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Translation)
 * [Web Development](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Web-Development)
-* [Knoweldge Graphs for COVID-19](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/kgs4covid-19)
+* [Knowledge Graphs for COVID-19](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/kgs4covid-19)
 * [Serratus: Deep homology search for Coronaviridae](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/serratus)
+* [Scientific software packaging using Debian](https://salsa.debian.org/med-team/community/2020-covid19-hackathon)
 
 # Major deliverables
 
