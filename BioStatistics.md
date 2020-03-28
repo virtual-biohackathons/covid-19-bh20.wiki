@@ -19,7 +19,7 @@ Tools
 - [Epidemic Calculator by Gabriel Goh](https://gabgoh.github.io/COVID/)
 - [Pandemic Preparedness Planning for COVID-19](http://covidsim.de/), by Markus Schwehm and Martin Eichner together with the Landesgesundheitsamt Baden-Württemberg/Germany
 - [Models repo by Pedro Mendes of University of Connecticut](https://github.com/pmendes/COVID19) 
-- [Kaggle competition data](- https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge#019ede0c6f1c02b64dea8e05e3bc8c7cb5811fae.json)  
+- [Kaggle competition data](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge#019ede0c6f1c02b64dea8e05e3bc8c7cb5811fae.json)  
 
 Models
 - [Potential Long-Term Intervention Strategies for COVID-19](https://covid-measures.github.io/)
