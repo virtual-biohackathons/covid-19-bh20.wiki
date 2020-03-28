@@ -13,11 +13,13 @@ Data
 - [Automated Data Collection: COVID-19/SARS-COV-2 Cases in EU by Country, State/Province/Local Authorities, and Date](https://github.com/covid19-eu-zh/covid19-eu-data)
 - [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
 
+
 Tools
 - [Penn Medicine - COVID19 Hospital Impact Model for Epidemics](https://penn-chime.phl.io/)
 - [Epidemic Calculator by Gabriel Goh](https://gabgoh.github.io/COVID/)
 - [Pandemic Preparedness Planning for COVID-19](http://covidsim.de/), by Markus Schwehm and Martin Eichner together with the Landesgesundheitsamt Baden-Württemberg/Germany
-- [Models repo by Pedro Mendes of University of Connecticut](https://github.com/pmendes/COVID19)
+- [Models repo by Pedro Mendes of University of Connecticut](https://github.com/pmendes/COVID19) 
+- [Kaggle competition data](- https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge#019ede0c6f1c02b64dea8e05e3bc8c7cb5811fae.json)  
 
 Models
 - [Potential Long-Term Intervention Strategies for COVID-19](https://covid-measures.github.io/)
