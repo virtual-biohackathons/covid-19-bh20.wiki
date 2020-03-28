@@ -68,7 +68,7 @@ In discussion whether to adapt the ARTIC network, Galaxy, or BU-ISCIII workflows
 
 We are also hoping to bridge these workflows into graph assembly/pangenome workflows, to support the work of other biohackathon working groups.
 
-Project communication for (nf-core)[https://nf-co.re/]-based workflows is currently focused on [Slack](https://nfcore.slack.com/channels/covid19) (you can join with [this invite](https://nf-co.re/join/slack)).
+Project communication for [nf-core](https://nf-co.re/)-based workflows is currently focused on [Slack](https://nfcore.slack.com/channels/covid19) (you can join with [this invite](https://nf-co.re/join/slack)).
 
 
 ## Resources:
