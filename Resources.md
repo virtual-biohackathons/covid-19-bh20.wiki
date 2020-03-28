@@ -17,6 +17,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 ## Pandemic & science
 
+* COVID-19 Research in Brief: 20 March to 27 March, 2020 in [Nature Medicine](https://www.nature.com/articles/d41591-020-00006-0)
 * WHO pandemic phase [descriptions and actions](https://www.who.int/influenza/resources/documents/pandemic_phase_descriptions_and_actions.pdf)
 * Fighting COVID-19 with AI: efforts and lessons from [China](https://www.globaltimes.cn/content/1181846.shtml)
 * COVID-19 resource center from [The Lancet](https://www.thelancet.com/coronavirus?utm_campaign=tlcoronavirus20&utm_content=118739559&utm_medium=social&utm_source=twitter&hss_channel=tw-27013292)                                                                                                 
