@@ -13,14 +13,14 @@ Note: when logged in to github you should be able to edit these pages
 2. Choosing [topics for the BioHackathon](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/ChoosingTopics)
 3. Example of a [deliverable](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/PublicSequenceResource)
 
-# Code of Conduct
+# Code of Conduct (CoC)
 
 We want to state that we want to be inclusive; we do not condone improper behaviour.  We abide by a code of conduct:
 
-Please be helpful, considerate, friendly, and respectful towards all other participants and respect the environment. We don't condone harassment or offensive behaviour at our conference. We consider it against our values as human beings. We're voicing our strong, unequivocal support of exemplary behaviour by all participants. More specific details for our CoC can be found at https://hackcodeofconduct.org/
+Please be helpful, considerate, friendly, and respectful towards all other participants and respect the environment. We don't condone harassment or offensive behaviour at our conference. We consider it against our values as human beings. We're voicing our strong, unequivocal support of exemplary behaviour by all participants. More specific details for our [CoC can be found on our repository](https://github.com/virtual-biohackathons/covid-19-bh20/CODE_OF_CONDUCT.md)
 
-It may sound like stating the obvious, but anyone who has concerns should contact the organizers.
-
+To report any issue or concern, please contact the organizers: Leyla Garcia (email: ljgarciaco@gmail.com), Pjotr Prins (email: pjotr.public708@thebird.nl) and Tazro Ohta (email: t.ohta@dbcls.rois.ac.jp).
+To report an issue involving one of the members, please email other members individually.
 
 # Topics/Groups
 
