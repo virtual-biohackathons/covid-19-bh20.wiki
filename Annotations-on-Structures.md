@@ -15,6 +15,7 @@ We will provide an interface to display annotations in a similar fashion as done
 ## Participants
 
 - [Gerardo Tauriello](https://github.com/gtauriello) (on behalf of the SWISS-MODEL team)
+- [Tomas Masson](https://github.com/tomasMasson) (Some Python programming, but I would like to contribute)
 
 ## Context
 
