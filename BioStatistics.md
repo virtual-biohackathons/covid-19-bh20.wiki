@@ -45,3 +45,4 @@ Models
 * [Arvon Clemons II](https://github.com/clemonsa)
 * [Saeed Omidi](https://github.com/omidi)
 * [Paul Lassmann-Klee](https://github.com/goliatl)
+* [Janne Solanpää](https://github.com/solanpaa)
