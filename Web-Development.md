@@ -23,4 +23,3 @@ Provide tools to set up both backend and frontend server for web applications.
 * [Xavier Garnier](https://github.com/xgaia)
 * [BonfaceKilz](https://github.com/BonfaceKilz)
 * [vsoch](https://github.com/vsoch)
-* [Mario Rubio](https://github.com/mrubio-chavarria)
