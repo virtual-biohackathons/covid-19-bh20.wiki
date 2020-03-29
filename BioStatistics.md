@@ -15,6 +15,7 @@ Data
 - [Kaggle competition](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge#019ede0c6f1c02b64dea8e05e3bc8c7cb5811fae.json)
 - [COVID Epidemiology](https://covid19.fyi/#/)  
 - [NY Times data](https://github.com/nytimes/covid-19-data)
+- [NHS Covid19 symptom tracker](https://covid.joinzoe.com/)
 
 Tools
 - [Penn Medicine - COVID19 Hospital Impact Model for Epidemics](https://penn-chime.phl.io/)
