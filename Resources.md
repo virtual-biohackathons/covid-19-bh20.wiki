@@ -24,6 +24,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * A human monoclonal antibody blocking SARS-CoV-2 infection [PDF](https://www.biorxiv.org/content/10.1101/2020.03.11.987958v1.full.pdf)
 * March 16: models on hospital bed use and deaths in UK and USA, see [Imperial College study](https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf?smid=nytcore-ios-share)
 * March 23: UK announces a research project to track and map COVID-19 using next generation sequencing ([Announcement](https://www.cam.ac.uk/research/news/cambridge-to-spearhead-ps20million-alliance-to-map-spread-of-covid-19-coronavirus))
+* Elsevier's Coronavirus Information center [Website](https://www.elsevier.com/connect/coronavirus-information-center#clinical-information)
 
 ## Data resources
 
