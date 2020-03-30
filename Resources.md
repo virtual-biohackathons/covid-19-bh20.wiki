@@ -45,7 +45,9 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 ### Literature data
 
-* COVID-19 Open Research Dataset [Literature Corpus (CORD-19)](https://www.whitehouse.gov/briefings-statements/call-action-tech-community-new-machine-readable-covid-19-dataset/) and also [additional resources](https://pages.semanticscholar.org/coronavirus-research)
+* COVID-19 [Open Research Dataset (CORD-19)](https://pages.semanticscholar.org/coronavirus-research) description and landing page.
+  * [CORD-19 Explorer](https://cord-19.apps.allenai.org/) is a quick and easy way to search the CORD-19 corpus.
+  * COVID-19 Open Research Dataset [Literature Corpus (CORD-19)](https://www.whitehouse.gov/briefings-statements/call-action-tech-community-new-machine-readable-covid-19-dataset/) and also [additional resources](https://pages.semanticscholar.org/coronavirus-research)
 * [ZB MED COVID Hub](https://covid-19.zbmed.de/), genome browser and links to related information
 * [CORD-19](https://github.com/fhircat/CORD-19-on-FHIR), CORD-19-on-FHIR -- Semantics for COVID-19 Discovery.
 * [Annotated CORD-19 data set, sentence co-occurrences and Coronavirus vocabs](https://github.com/SciBiteLabs/CORD19)
