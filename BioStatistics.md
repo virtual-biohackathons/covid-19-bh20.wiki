@@ -4,30 +4,12 @@ Creating SEIR, infection, deducing the impact of policies (or lack thereof) on i
 
 For the time being, there is a #biostats channel on the Slack group (check out the virtual-biohackathon@googlegroups.com group for the invitation link). During the BioHackathon, we'll update this section.
 
-
 ## Resources
 
-Data
-- [Johns Hopkins repo](https://github.com/CSSEGISandData/COVID-19/tree/master/who_covid_19_situation_reports)
-- [European Centre for Disease Prevention and Control](https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide)
-- [Automated Data Collection: COVID-19/SARS-COV-2 Cases in EU by Country, State/Province/Local Authorities, and Date](https://github.com/covid19-eu-zh/covid19-eu-data)
-- [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
-- [Kaggle competition](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge#019ede0c6f1c02b64dea8e05e3bc8c7cb5811fae.json)
-- [COVID Epidemiology](https://covid19.fyi/#/)  
-- [NY Times data](https://github.com/nytimes/covid-19-data)
-- [NHS Covid19 symptom tracker](https://covid.joinzoe.com/)
+Please check out the [Datasets and Tools page](https://github.com/virtual-biohackathons/covid-19-bh20/blob/master/datasets_and_tools.md).
 
-Tools
-- [Penn Medicine - COVID19 Hospital Impact Model for Epidemics](https://penn-chime.phl.io/)
-- [Epidemic Calculator by Gabriel Goh](https://gabgoh.github.io/COVID/)
-- [Pandemic Preparedness Planning for COVID-19](http://covidsim.de/), by Markus Schwehm and Martin Eichner together with the Landesgesundheitsamt Baden-Württemberg/Germany
-- [Models repo by Pedro Mendes of University of Connecticut](https://github.com/pmendes/COVID19) 
-  
-Models
-- [Potential Long-Term Intervention Strategies for COVID-19](https://covid-measures.github.io/)
+Any new resources you might have in mind, please add them there directly.
 
-R packages
-- [covid19us (R wrapper around the COVID Tracking Project API)](https://github.com/aedobbyn/covid19us)
 
 ## Ideas for projects
 
