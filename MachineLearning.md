@@ -9,21 +9,9 @@ For the time being, there is a #machinelearning channel on the Slack group (chec
 
 ## Resources
 
-Data
-- [Johns Hopkins repo](https://github.com/CSSEGISandData/COVID-19/tree/master/who_covid_19_situation_reports)
-- [European Centre for Disease Prevention and Control](https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide)
-- [Automated Data Collection: COVID-19/SARS-COV-2 Cases in EU by Country, State/Province/Local Authorities, and Date](https://github.com/covid19-eu-zh/covid19-eu-data)
-- [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
-- [Kaggle](https://www.kaggle.com/covid19)
+Please check out the [Datasets and Tools page](https://github.com/virtual-biohackathons/covid-19-bh20/blob/master/datasets_and_tools.md).
 
-Tools:
-- [Coronavirus Tracker API](https://github.com/ExpDev07/coronavirus-tracker-api)
-- [R package for the data colated by Johns Hopkins](https://github.com/rOpenStats/COVID19)
-- [Penn Medicine - COVID19 Hospital Impact Model for Epidemics](https://penn-chime.phl.io/)
-- [Epidemic Calculator by Gabriel Goh](https://gabgoh.github.io/COVID/)
-- [Pandemic Preparedness Planning for COVID-19](http://covidsim.de/), by Markus Schwehm and Martin Eichner together with the Landesgesundheitsamt Baden-Württemberg/Germany
-- [Models repo by Pedro Mendes of University of Connecticut](https://github.com/pmendes/COVID19)
-- [Worldometers COVID19 real-time stats](https://www.worldometers.info/coronavirus/)
+Any new resources you might have in mind, please add them there directly.
 
 ## Ideas
 
