@@ -1,6 +1,6 @@
 ## Communication:
 
-Project communication for [nf-core](https://nf-co.re/)-based workflows is currently focused on [Slack](https://nfcore.slack.com/channels/covid19) (you can join with [this invite](https://nf-co.re/join/slack)).
+Project communication for [nf-core](https://nf-co.re/)-based workflows is currently focused on [Slack](https://nfcore.slack.com/channels/viralrecon) (you can join with [this invite](https://nf-co.re/join/slack)).
 
 (@edawson says: I can host Zoom meetings and am happy to communicate by Telegram or Slack)
 
@@ -50,6 +50,7 @@ INSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-
 >
 > *Genome Medicine* (2018) 10:46s; doi: [10.1186/s13073-018-0555-0](https://doi.org/10.1186/s13073-018-0555-0)
 
+
 ### nf-core/viralrecon
 
 https://github.com/nf-core/viralrecon
@@ -60,7 +61,7 @@ The following pipelines from BU-ISCIII that perform de novo assembly and mapping
 https://github.com/BU-ISCIII/SARS_Cov2_consensus-nf  
 https://github.com/BU-ISCIII/SARS_Cov2_assembly-nf
 
-[nf-core](http://nf-co.re), a community effort to collect a curated set of analysis pipelines built using [Nextflow](https://www.nextflow.io).
+[nf-core](http://nf-co.re) is community effort to collect a curated set of analysis pipelines built using [Nextflow](https://www.nextflow.io).
 
 We are also hoping to bridge these workflows into graph assembly/pangenome workflows, to support the work of other biohackathon working groups.
 
