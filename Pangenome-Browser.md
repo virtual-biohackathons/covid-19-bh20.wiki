@@ -11,6 +11,7 @@ Before this Hackathon, the [Graph Genome Browser Consortium](http://graphgenome.
 * Pierre Marijon
 
 ## Specification and Documentation
+Join our Slack Channel: [#pangenome_browser standard](https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-cuur40oj-wdrVz50NocwVrH7vgKTdPg) or [from any Workspace](https://join.slack.com/share/I010JP8UMFT/nDnNhHyFXEHsPm9upxXSENub/enQtMTAxODc5MDk3MzUzNy1kNzY2MDU4NWVmMjdmNjI1NGM3NTc3ZTE2ZTNiNjU2MTA4MzExOTNmNzgyZTdlMzlkNjdmNWNlODZhNWRhZjlj)  
 Documentation will be fleshed out over the next few days.  A good place to start is the original [Graph Genome Browser Specification](https://docs.google.com/document/d/1NEYkRS6Ux1w_v0Soe74FeOAMOxGHOzDun00LdjMi-74/edit?usp=sharing) document.  There is also a technical paper with results in progress, but I need to get permission from all the other authors before sharing it.  
 * Issues can be found on our [GitHub repositories](https://github.com/graph-genome) which has [Projects](https://github.com/orgs/graph-genome/projects) for tracking cross-repo features.
     * Most issues are on the [Schematize browser](https://github.com/graph-genome/Schematize/issues)
