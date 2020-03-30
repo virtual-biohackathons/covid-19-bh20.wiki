@@ -5,6 +5,7 @@ There are plenty of useful resources written in English and to translate them in
 ## Assuming contents to be translated
 * Wikidata items
 * Blog posts
+* Publications at China National Center for Bioinformation: https://bigd.big.ac.cn/ncov/publication/
 * (add anything)
 
 ## Communication Channel
