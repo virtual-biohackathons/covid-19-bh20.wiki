@@ -79,7 +79,7 @@ Project communication for [nf-core](https://nf-co.re/)-based workflows is curren
 - Eric Dawson
 - [Michael Heuer](https://github.com/heuermh)
 - Rutger Vos (maybe, if using [nextstrain](https://nextstrain.org/ncov/))
-- Stian Soiland-Reyes
+- [Stian Soiland-Reyes](https://orcid.org/0000-0001-9842-9718)
 - Tazro Ohta
 - René Xavier (PhD candidate in Applied Genomics & Bioinformatics, limited skill set but eager to be of assistance!)
 - [Sara Monzón](https://github.com/BU-ISCIII)
