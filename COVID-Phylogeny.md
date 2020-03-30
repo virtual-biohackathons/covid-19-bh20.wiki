@@ -6,18 +6,11 @@ For the time being, there is a #phylogeny channel on the Slack group (check out 
 
 ## Resources
 
-Workflows
-- [Galaxy workflows. A lot is here already! Check for overlap.](https://covid19.galaxyproject.org/genomics/)
-- [Nexstrain workflows. Here too: look for gaps, no reinventing wheels](https://github.com/nextstrain/ncov/blob/master/DEV_DOCS.md)
-   - [Nexstrain narrative](https://nextstrain.org/ncov)
+Please check out the [Datasets and Tools page](https://github.com/virtual-biohackathons/covid-19-bh20/blob/master/datasets_and_tools.md).
 
+Any new resources you might have in mind, please add them there directly.
 
-Data
-- [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
-- [nCoV sequences GISAID](https://www.gisaid.org/epiflu-applications/next-hcov-19-app/)
-- [EBI Data](https://www.ebi.ac.uk/ena/pathogens/covid-19)
-
-Tools (brainstorm section)
+Tools (brainstorm section) - particular tools can be added in the Resources page
 - multiple sequence alignment tools, e.g. clustal omega, muscle, mafft
 - phylogenetic inference tools, e.g. PhyML, RAxML, IQ-TREE, MrBayes (Bayesian), BEAST or BEAST2 (Bayesian)
 - sequence rate evolution analysis tools, e.g. PAML, HyPhy (Phyphy: Python wrapper for Hyphy)
