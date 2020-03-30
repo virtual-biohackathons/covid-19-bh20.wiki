@@ -84,9 +84,10 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * Rami Krispin's [coronavirus](https://github.com/RamiKrispin/coronavirus) package in R -- also dataset
 * [PyCOVID](https://github.com/sudharshan-ashok/pycovid) Python library by Sudharshan Ashok -- also dataset
 
-## Workflows and pipelines
+### Workflows and pipelines
 
 * [Initial analysis of SARS-CoV-2 data using Galaxy and BioConda](https://github.com/galaxyproject/SARS-CoV-2)
+  * [Best practices for the analysis of SARS-CoV-2 data: Genomics and Cheminformatics ](https://covid19.galaxyproject.org/)
 * [nextstrain](https://nextstrain.org/ncov) phylogeny analysis using data from [GISAID](https://www.gisaid.org/)
 * [ViReport](https://github.com/niemasd/ViReport-COVID-19) analysis using data from [GISAID](https://www.gisaid.org/)
 * [Artic Nanopore workflow](https://artic.network/ncov-2019/ncov2019-bioinformatics-sop.html)
