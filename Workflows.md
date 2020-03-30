@@ -50,26 +50,21 @@ INSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-
 >
 > *Genome Medicine* (2018) 10:46s; doi: [10.1186/s13073-018-0555-0](https://doi.org/10.1186/s13073-018-0555-0)
 
+### nf-core/viralrecon
 
-### BU-ISCIII
+https://github.com/nf-core/viralrecon
 
+The following pipelines from BU-ISCIII will be ported to nf-core over the coming days:
 https://github.com/BU-ISCIII/SARS_Cov2_consensus-nf
-
 https://github.com/BU-ISCIII/SARS_Cov2_assembly-nf
 
-Workflows for analyzing Illumina data both using amplicons and metagenomics approaches. Viral genome reconstruction and low frequency variants and annotation of both SNPs and INDELs. Uses Nextflow as DSL. Two different approaches using de novo assembly and mapping.
+Workflow for analyzing Illumina data both using amplicons and metagenomics approaches. Viral genome reconstruction and low frequency variants and annotation of both SNPs and INDELs. Uses Nextflow as DSL. Two different approaches using de novo assembly and mapping.
 
-
-### nf-core/covid19
-
-https://github.com/nf-core/covid19
-
-In discussion whether to adapt the ARTIC network, Galaxy, or BU-ISCIII workflows or some or all of them to one or more new workflows. Aspires to become part of [nf-core](http://nf-co.re), a community effort to collect a curated set of analysis pipelines built using [Nextflow](https://www.nextflow.io).
+[nf-core](http://nf-co.re), a community effort to collect a curated set of analysis pipelines built using [Nextflow](https://www.nextflow.io).
 
 We are also hoping to bridge these workflows into graph assembly/pangenome workflows, to support the work of other biohackathon working groups.
 
-Project communication for [nf-core](https://nf-co.re/)-based workflows is currently focused on [Slack](https://nfcore.slack.com/channels/covid19) (you can join with [this invite](https://nf-co.re/join/slack)).
-
+Project communication for [nf-core](https://nf-co.re/)-based workflows is currently focused on [Slack](https://nfcore.slack.com/channels/viralrecon) (you can join with [this invite](https://nf-co.re/join/slack)).
 
 ## Resources:
 
