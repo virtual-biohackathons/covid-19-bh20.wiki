@@ -54,8 +54,8 @@ INSaFLU (“INSide the FLU”) is an influenza-oriented bioinformatics free web-
 
 https://github.com/nf-core/viralrecon
 
-The following pipelines from BU-ISCIII will be ported to nf-core over the coming days:
-https://github.com/BU-ISCIII/SARS_Cov2_consensus-nf
+The following pipelines from BU-ISCIII will be ported to nf-core over the coming days:  
+https://github.com/BU-ISCIII/SARS_Cov2_consensus-nf  
 https://github.com/BU-ISCIII/SARS_Cov2_assembly-nf
 
 Workflow for analyzing Illumina data both using amplicons and metagenomics approaches. Viral genome reconstruction and low frequency variants and annotation of both SNPs and INDELs. Uses Nextflow as DSL. Two different approaches using de novo assembly and mapping.
