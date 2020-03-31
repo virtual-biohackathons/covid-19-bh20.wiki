@@ -21,8 +21,9 @@ SARS-CoV and SARS-CoV-2 bind to the human targt cells through angiotensin-conver
 
 ### Literature
 * [Are patients with hypertension and diabetes mellitus at increased risk for COVID-19 infection? (Lancet)](https://www.thelancet.com/action/showPdf?pii=S2213-2600%2820%2930116-8) Discusses the importance of ACE polymorphisms and COVID-19
-* https://www.biorxiv.org/content/10.1101/2020.03.25.009084v2: (bioRxiv 28 March 2020) Non-neural expression of SARS-CoV-2 entry genes in the olfactory epithelium suggests mechanisms underlying anosmia in COVID-19 patients. Analyzes enrichment of ACE2 in olfactory epithelium, same RNA-seq data could be inclued for variant calling
-* https://www.medrxiv.org/content/10.1101/2020.03.21.20040261v1: (medRxiv 27 March 2020) ACE2 Expression is Increased in the Lungs of Patients with Comorbidities Associated with Severe COVID-19. Transcriptomes gathered from patients with COVID-19 comorbidites and ACE2 found to be enriched. Same data could be analyzed for polymorphisms in ACE2 associated with these comorbidites.
+* [Non-neural expression of SARS-CoV-2 entry genes in the olfactory epithelium suggests mechanisms underlying anosmia in COVID-19 patients (bioRxiv 28 March 2020)](https://www.biorxiv.org/content/10.1101/2020.03.25.009084v2) Analyzes enrichment of ACE2 in olfactory epithelium, same RNA-seq data could be inclued for finding polymorphisms
+* [ACE2 Expression is Increased in the Lungs of Patients with Comorbidities Associated with Severe COVID-19. Transcriptomes gathered from patients with COVID-19 comorbidites and ACE2 found to be enriched (medRxiv 27 March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.21.20040261v1) Same data could be analyzed for polymorphisms in ACE2 associated with these comorbidites.
+*[Dangers of ACE inhibitor and ARB usage in COVID-19: evaluating the evidence](https://www.medrxiv.org/content/10.1101/2020.03.25.20043927v1). Lists studies that have studied ACE expression. Data could be used for 
 
 ## Communication channel 
 
