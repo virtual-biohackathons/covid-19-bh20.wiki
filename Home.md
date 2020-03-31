@@ -46,7 +46,7 @@ To report an issue involving one of the members, please email other members indi
 * [Serratus: Deep homology search for Coronaviridae](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/serratus)
 * [Scientific software packaging using Debian](https://salsa.debian.org/med-team/community/2020-covid19-hackathon)
 * [Gene Expression](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/GeneExpression)
-* [Home Leaning](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Home-Learning)
+* [Home Learning](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Home-Learning)
 
 # Major deliverables
 
