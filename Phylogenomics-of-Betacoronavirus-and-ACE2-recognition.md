@@ -3,16 +3,25 @@
 ## Project specs
 ### Participants
 [Jakke Neiro](https://github.com/jakke-neiro) 
+
 Add your name here if you are interested :)
 
 ### Communication
 TBD
 
-### 1. Introduction
+## 1. Introduction
 Sars-CoV-2 binds to ACE2. 
 
 
 ## Literature
+### Human Sars-CoV-2 and ACE2
+* [Structural basis for the recognition of SARS-CoV-2 by full-length human ACE2](https://science.sciencemag.org/content/367/6485/1444)
 * [Functional assessment of cell entry and receptor usage for SARS-CoV-2 and other lineage B betacoronaviruses](https://www.nature.com/articles/s41564-020-0688-y)
 * [Receptor recognition by novel coronavirus from Wuhan: An analysis based on decade-long structural studies of SARS](https://jvi.asm.org/content/jvi/early/2020/01/23/JVI.00127-20.full.pdf)
+
+### Phylogenomics of Sars-CoV-2 and animal origin
+* [A pneumonia outbreak associated with a new coronavirus of probable bat origin](https://www.nature.com/articles/s41586-020-2012-7)
+* [Pangolin homology associated with 2019-nCoV](https://www.biorxiv.org/content/10.1101/2020.02.19.950253v1)
+
+### ACE2 in putative animal origins
 * [Angiotensin-converting enzyme 2 (ACE2) proteins of different bat species confer variable susceptibility to SARS-CoV entry](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7086629/)
