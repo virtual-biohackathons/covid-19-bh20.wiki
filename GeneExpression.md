@@ -23,7 +23,10 @@ SARS-CoV and SARS-CoV-2 bind to the human targt cells through angiotensin-conver
 * [Are patients with hypertension and diabetes mellitus at increased risk for COVID-19 infection? (Lancet)](https://www.thelancet.com/action/showPdf?pii=S2213-2600%2820%2930116-8) Discusses the importance of ACE polymorphisms and COVID-19
 * [Non-neural expression of SARS-CoV-2 entry genes in the olfactory epithelium suggests mechanisms underlying anosmia in COVID-19 patients (bioRxiv 28 March 2020)](https://www.biorxiv.org/content/10.1101/2020.03.25.009084v2) Analyzes enrichment of ACE2 in olfactory epithelium, same RNA-seq data could be inclued for finding polymorphisms
 * [ACE2 Expression is Increased in the Lungs of Patients with Comorbidities Associated with Severe COVID-19. Transcriptomes gathered from patients with COVID-19 comorbidites and ACE2 found to be enriched (medRxiv 27 March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.21.20040261v1) Same data could be analyzed for polymorphisms in ACE2 associated with these comorbidites.
-*[Dangers of ACE inhibitor and ARB usage in COVID-19: evaluating the evidence](https://www.medrxiv.org/content/10.1101/2020.03.25.20043927v1). Lists studies that have studied ACE expression. Data could be used for 
+* [Dangers of ACE inhibitor and ARB usage in COVID-19: evaluating the evidence](https://www.medrxiv.org/content/10.1101/2020.03.25.20043927v1). Lists studies that have studied ACE expression.
+* [Transcriptional response of human lung epithelial cells to SARS-CoV-2 infection (GEO 25 March 2020)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507). Human cells infected with the virus.  
+* [Bulk and single-cell transcriptomics identify tobacco-use disparity in lung gene expression of ACE2, the receptor of 2019-nCov (medRxiv 28 February 2020)](https://www.medrxiv.org/content/10.1101/2020.02.05.20020107v3). Studies expression levels of ACE2 in different patient groups. Could be re-analyzed to find polymorphisms and to see if they correlate with expression level or are enriched in specific patient groups.
+
 
 ## Communication channel 
 
