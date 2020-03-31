@@ -16,6 +16,7 @@ Provide tools to set up both backend and frontend server for web applications.
 * [Jekyll](https://jekyllrb.com/) (e.g., GitHub pages, static sites)
 * [Singularity](https://sylabs.io/guides/latest/user-guide/)
 * [NodeJS](https://nodejs.org/en/)
+* [Apache JMeter](https://jmeter.apache.org/)
 
 ### Potential projects
 
@@ -28,3 +29,4 @@ Provide tools to set up both backend and frontend server for web applications.
 * [BonfaceKilz](https://github.com/BonfaceKilz)
 * [vsoch](https://github.com/vsoch)
 * [Mario Rubio](https://github.com/mrubio-chavarria)
+* [Joël Krähemann](https://github.com/joelkraehemann)
