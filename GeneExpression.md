@@ -32,7 +32,7 @@ SARS-CoV and SARS-CoV-2 bind to the human targt cells through angiotensin-conver
 * [ACE-2 Expression in the Small Airway Epithelia of Smokers and COPD Patients: Implications for COVID-19](https://www.medrxiv.org/content/10.1101/2020.03.18.20038455v1). ACE2 expression in lungs.
 * [Blood single cell immune profiling reveals the interferon-MAPK pathway mediated adaptive immune response for COVID-19 (medRxiv 17 March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.15.20033472v1). scRNA-seq from immune cells.
 * [The sequence of human ACE2 is suboptimal for binding the S spike protein of SARS coronavirus 2 (bioRxiv 17 March 2020)](https://www.biorxiv.org/content/10.1101/2020.03.16.994236v1). ACE2 binding mutants.
-* []
+* [SARS-CoV-2 receptor ACE2 and TMPRSS2 are predominantly expressed in a transient secretory cell type in subsegmental bronchial branches](https://www.biorxiv.org/content/10.1101/2020.03.13.991455v3) ACE2 expression in lungs. 
 * [Bulk and single-cell transcriptomics identify tobacco-use disparity in lung gene expression of ACE2, the receptor of 2019-nCov (medRxiv 28 February 2020)](https://www.medrxiv.org/content/10.1101/2020.02.05.20020107v3). Studies expression levels of ACE2 in different patient groups. Could be re-analyzed to find polymorphisms and to see if they correlate with expression level or are enriched in specific patient groups.
 * 
 
