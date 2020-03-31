@@ -17,6 +17,10 @@ Provide tools to set up both backend and frontend server for web applications.
 * [Singularity](https://sylabs.io/guides/latest/user-guide/)
 * [NodeJS](https://nodejs.org/en/)
 
+### Potential projects
+
+* **Development of [outbreak.info](https://outbreak.info)** ([Github](https://github.com/SuLab/outbreak.info)): Outbreak.info is currently focused on visualizing longitudinal epidemiological trends based on the JHU data.  Soon, it will be expanded to defining metadata schema for many COVID resource types (datasets, analyses, publications, reagents, etc.), curating available resources, and disseminating that via an online portal. It's a Vue web app with a Python/Elasticsearch back end, and we have many [open issues](https://github.com/SuLab/outbreak.info/issues) that could use developer resources. Contacts: @flaneuse, @gkarthik, @andrewsu
+
 ## Participants
 
 * [Kenzo-Hugo Hillion](https://github.com/khillion)
