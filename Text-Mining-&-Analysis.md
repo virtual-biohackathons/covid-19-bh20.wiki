@@ -15,3 +15,5 @@ Rich analyses shall be done, explanatory visualizations & dashboard shall be mad
 
 #### [Paul Mooney](https://www.kaggle.com/paultimothymooney)'s elaborative schema, breaking down the 'tasks' of [COVID-19 Open Research Dataset Challenge (CORD-19): An AI challenge with AI2, CZI, MSR, Georgetown, NIH & The White House](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/tasks) to the minute significant details will guide you further. 
 
+# Communication
+### Join [the Slack workspace](https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-cuur40oj-wdrVz50NocwVrH7vgKTdPg) & head on to to 'text-mining-and-analysis' channel. _It shall be fun._
