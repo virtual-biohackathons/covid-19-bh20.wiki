@@ -28,8 +28,13 @@ SARS-CoV and SARS-CoV-2 bind to the human targt cells through angiotensin-conver
 * [Immune Cell Profiling of COVID-19 Patients in the Recovery Stage by Single-Cell Sequencing (medRxiv 27 March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.23.20039362v1). scRNA-seq from infected patients, could look for ACE2 transcripts.
 * [Transcriptional response of human lung epithelial cells to SARS-CoV-2 infection (GEO 25 March 2020)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507). Human cells infected with the virus. 
 * [scRNA-seq reveals ACE2 and TMPRSS2 expression in TROP2+ Liver Progenitor Cells: Implications in COVID-19 associated Liver Dysfunction](https://www.biorxiv.org/content/10.1101/2020.03.23.002832v1). ACE2 expression in the liver.
-* 
+* [SARS-CoV-2 launches a unique transcriptional signature from in vitro, ex vivo, and in vivo systems](https://www.biorxiv.org/content/10.1101/2020.03.24.004655v1). Gene expression in infected cells. 
+* [ACE-2 Expression in the Small Airway Epithelia of Smokers and COPD Patients: Implications for COVID-19](https://www.medrxiv.org/content/10.1101/2020.03.18.20038455v1). ACE2 expression in lungs.
+* [Blood single cell immune profiling reveals the interferon-MAPK pathway mediated adaptive immune response for COVID-19 (medRxiv 17 March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.15.20033472v1). scRNA-seq from immune cells.
+* [The sequence of human ACE2 is suboptimal for binding the S spike protein of SARS coronavirus 2 (bioRxiv 17 March 2020)](https://www.biorxiv.org/content/10.1101/2020.03.16.994236v1). ACE2 binding mutants.
+* []
 * [Bulk and single-cell transcriptomics identify tobacco-use disparity in lung gene expression of ACE2, the receptor of 2019-nCov (medRxiv 28 February 2020)](https://www.medrxiv.org/content/10.1101/2020.02.05.20020107v3). Studies expression levels of ACE2 in different patient groups. Could be re-analyzed to find polymorphisms and to see if they correlate with expression level or are enriched in specific patient groups.
+* 
 
 
 ## Communication channel 
