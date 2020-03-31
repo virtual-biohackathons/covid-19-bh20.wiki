@@ -14,8 +14,8 @@ gets a sense of the 'state-of-the-art' and what was produced. It not only
 allows getting credit for work (attribution), it also allows people to find
 you and your work.
 
-For the Japanese Biohackathon in Fukuoka we created the following
-author instructions: https://github.com/dbcls/bh19/wiki/Author-instructions
+Author instructions can be found [here](
+https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Author-instructions)
 
 We wrote a script that converts markdown into a suitable PDF using
 pandoc. Attached are worked out examples of two working groups so you
