@@ -41,6 +41,9 @@ Web user interface.
 
 (**figure and references)** 
 
+Aboved is a very short example. There is no limit to the size. See below mini-publication for a more
+elaborate example.
+
 Make sure references are added in the bibtex format. Example of a paper and bib file with
 generated PDF output can be found [here](https://github.com/journal-of-research-objects/bhxiv-gen-pdf/tree/master/example/logic).
 
