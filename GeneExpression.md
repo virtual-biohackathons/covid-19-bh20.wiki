@@ -12,6 +12,7 @@ Available public gene expression data for COVID-19.
 
 ### ACE Related RNAseq analyses
 - [Bulk and single-cell transcriptomics identify tobacco-use disparity in lung gene expression of ACE2 - Pre-Print](https://www.medrxiv.org/content/10.1101/2020.02.05.20020107v3)
+- [SARS-CoV-2 Receptor ACE2 is an Interferon-Stimulated Gene in Human Airway Epithelial Cells and Is Enriched in Specific Cell Subsets Across Tissues](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3555145)
 - ...?
 
 ## Communication channel 
@@ -21,3 +22,4 @@ Available public gene expression data for COVID-19.
 ## Participants
 (Feel free to add your name)
 * [Mariana G. Ferrarini](https://github.com/mariferrarini) (Interested in participating, but still not sure which questions we should focus on)
+* [Christophe Vanderaa](https://github.com/cvanderaa) (Interested in participating)
