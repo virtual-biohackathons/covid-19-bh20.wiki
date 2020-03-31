@@ -17,7 +17,7 @@ We will provide an interface to display annotations in a similar fashion as done
 - [Gerardo Tauriello](https://github.com/gtauriello) (on behalf of the SWISS-MODEL team)
 - [Tomas Masson](https://github.com/tomasMasson) (Some Python programming, but I would like to contribute)
 - [Sara Vilella](https://github.com/saravilella) (Interested in protein structure. Studying master's degree in Bioinformatics. Some R and Python experience :))
-- [Laura Blum](https://github.com/lnblum) (interested undergrad; beginner-intermediate python)
+- [Laura Blum](https://github.com/lnblum) (interested undergrad; beginner-intermediate Python)
 
 ## Context
 
