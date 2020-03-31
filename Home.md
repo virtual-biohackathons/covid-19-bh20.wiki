@@ -32,7 +32,7 @@ To report an issue involving one of the members, please email other members indi
 * [Workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows)
 * [Machine Learning](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/MachineLearning)
 * [Knowledge Graph](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/KnowledgeGraph)
-* [Text Mining](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/TextMining)
+* [Text Mining & Analysis](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Text-Mining-&-Analysis)
 * [Wikidata et al.](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Wikidata)
 * [Bio statistics](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/BioStatistics)
 * [Policy](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Policy)
