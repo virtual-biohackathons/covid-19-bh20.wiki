@@ -21,12 +21,16 @@ SARS-CoV and SARS-CoV-2 bind to the human targt cells through angiotensin-conver
 
 ### Literature
 * [Are patients with hypertension and diabetes mellitus at increased risk for COVID-19 infection? (Lancet)](https://www.thelancet.com/action/showPdf?pii=S2213-2600%2820%2930116-8) Discusses the importance of ACE polymorphisms and COVID-19
+
+Datasets
+* [Transcriptional response of human lung epithelial cells to SARS-CoV-2 infection (GEO 25 March 2020)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507). Human cells infected with the virus. 
+
+Pre-prints (1021 bioRxiv and medRxiv articles screened 31st March 2020)
 * [Non-neural expression of SARS-CoV-2 entry genes in the olfactory epithelium suggests mechanisms underlying anosmia in COVID-19 patients (bioRxiv 28 March 2020)](https://www.biorxiv.org/content/10.1101/2020.03.25.009084v2) Analyzes enrichment of ACE2 in olfactory epithelium, same RNA-seq data could be inclued for finding polymorphisms
 * [ACE2 Expression is Increased in the Lungs of Patients with Comorbidities Associated with Severe COVID-19. Transcriptomes gathered from patients with COVID-19 comorbidites and ACE2 found to be enriched (medRxiv 27 March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.21.20040261v1) Same data could be analyzed for polymorphisms in ACE2 associated with these comorbidites.
 * [Dangers of ACE inhibitor and ARB usage in COVID-19: evaluating the evidence (30 March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.25.20043927v1). Lists studies that have studied ACE expression.
 * [Knowledge synthesis from 100 million biomedical documents augments the deep expression profiling of coronavirus receptors (bioRxiv 29 March 2020)](https://www.biorxiv.org/content/10.1101/2020.03.24.005702v1). Gathers ACE2 expression data fro scRNA-seq. 
 * [Immune Cell Profiling of COVID-19 Patients in the Recovery Stage by Single-Cell Sequencing (medRxiv 27 March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.23.20039362v1). scRNA-seq from infected patients, could look for ACE2 transcripts.
-* [Transcriptional response of human lung epithelial cells to SARS-CoV-2 infection (GEO 25 March 2020)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507). Human cells infected with the virus. 
 * [scRNA-seq reveals ACE2 and TMPRSS2 expression in TROP2+ Liver Progenitor Cells: Implications in COVID-19 associated Liver Dysfunction](https://www.biorxiv.org/content/10.1101/2020.03.23.002832v1). ACE2 expression in the liver.
 * [SARS-CoV-2 launches a unique transcriptional signature from in vitro, ex vivo, and in vivo systems](https://www.biorxiv.org/content/10.1101/2020.03.24.004655v1). Gene expression in infected cells. 
 * [ACE-2 Expression in the Small Airway Epithelia of Smokers and COPD Patients: Implications for COVID-19](https://www.medrxiv.org/content/10.1101/2020.03.18.20038455v1). ACE2 expression in lungs.
@@ -40,8 +44,12 @@ SARS-CoV and SARS-CoV-2 bind to the human targt cells through angiotensin-conver
 * [Increasing Host Cellular Receptor—Angiotensin-Converting Enzyme 2 (ACE2) Expression by Coronavirus may Facilitate 2019-nCoV Infection](https://www.biorxiv.org/content/10.1101/2020.02.24.963348v1) ACE2 expression
 * [Profiling ACE2 expression in colon tissue of healthy adults and colorectal cancer patients by single-cell transcriptome analysis (medRxiv 23 Feb 2020)](https://www.medrxiv.org/content/10.1101/2020.02.15.20023457v1). ACE2 expression in colon
 * [Single cell RNA sequencing of 13 human tissues identify cell types and receptors of human coronaviruses](https://www.biorxiv.org/content/10.1101/2020.02.16.951913v1) ACE2 expression in human cells.
-
-
+* [Single-cell Analysis of ACE2 Expression in Human Kidneys and Bladders Reveals a Potential Route of 2019-nCoV Infection](https://www.biorxiv.org/content/10.1101/2020.02.08.939892v1)ACE2 gene expression in kidney and bladders
+* [ACE2 Expression in Kidney and Testis May Cause Kidney and Testis Damage After 2019-nCoV Infection](https://www.medrxiv.org/content/10.1101/2020.02.12.20022418v1) ACE2 expression in kidney and testis
+* [Single-cell RNA expression profiling of ACE2, the putative receptor of Wuhan 2019-nCoV, in the nasal tissue](https://www.medrxiv.org/content/10.1101/2020.02.11.20022228v2) ACE2 expression in nasal tissue
+* [ACE2 expression by colonic epithelial cells is associated with viral infection, immunity and energy metabolism](https://www.medrxiv.org/content/10.1101/2020.02.05.20020545v1) ACE2 expression in colon.
+* [Specific ACE2 Expression in Cholangiocytes May Cause Liver Damage After 2019-nCoV Infection](https://www.biorxiv.org/content/10.1101/2020.02.03.931766v1) ACE2 expression in liver
+* [The digestive system is a potential route of 2019-nCov infection: a bioinformatics analysis based on single-cell transcriptomes](https://www.biorxiv.org/content/10.1101/2020.01.30.927806v1) ACE2 expression in human organs
 
 ## Communication channel 
 
