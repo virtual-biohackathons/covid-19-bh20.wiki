@@ -1,15 +1,19 @@
-## Overview
+## Background
 
-TBD
+* Time to learn about virus genome at home
+* Time to learn about reproducibility at home
+
+## Objectives
+
+* Create [a home learning material](https://github.com/pitagora-network/home-learning) for bioinformatics beginners
 
 ## Plan
 
 * Date: April 5-10 (6 days)
 * Time: 7-10pm Japan Time
-* Slack: pitagora-network.slack.com
+* Slack: [pitagora-network.slack.com](pitagora-network.slack.com)
 * Zoom: Announced
 
 ## Participants
 
-* Ryotas
-*
+* [Pitagora Network](https://github.com/pitagora-network)
