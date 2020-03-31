@@ -32,4 +32,4 @@ Any new resources you might have in mind, please add them there directly.
 * [Saeed Omidi](https://github.com/omidi)
 * [Paul Lassmann-Klee](https://github.com/goliatl)
 * [Janne Solanpää](https://github.com/solanpaa)
-* [Sara Vilella] (https://github.com/saravilella)
+* [Sara Vilella](https://github.com/saravilella)
