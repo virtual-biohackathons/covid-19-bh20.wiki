@@ -18,5 +18,5 @@ We're currently building the framework for very high-efficiency (cost) skimming/
 Email me ababaian {at} bccrc {dot} ca if you'd like to contribute. We will set-up a slack in the BH20 slack closer to the hackathon date. See also [Google Groups Thread](https://groups.google.com/forum/#!topic/virtual-biohackathon/iWmPqs5AtLk)
 
 ### Participants
-- [Artem Babaian](https://github.com/ababaian)
+- [Artem Babaian](https://github.com/ababaian) (coordinator)
 - [Jeff Taylor](https://github.com/jefftaylor42)
