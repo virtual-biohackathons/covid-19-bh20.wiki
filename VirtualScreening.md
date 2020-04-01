@@ -13,8 +13,8 @@ Learn more about this project here: https://covid19.galaxyproject.org/cheminform
 
 ## Communication
 
-* **Chat:** #htvs on Freenode (also possible to join via https://webchat.freenode.net/)
-* **Audio/video:** HTVS on Jitsi Meet (join via https://meet.jit.si/htvs)
+* **Slack:** [#htvs](https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-cuur40oj-wdrVz50NocwVrH7vgKTdPg)
+* **Jitsi Meet:** [HTVS](https://meet.jit.si/htvs)
 
 ## Participants
 
