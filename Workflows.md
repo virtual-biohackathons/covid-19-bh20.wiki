@@ -79,7 +79,30 @@ We are also hoping to bridge these workflows into graph assembly/pangenome workf
 
 Project communication for [nf-core](https://nf-co.re/)-based workflows is currently focused on [Slack](https://nfcore.slack.com/channels/viralrecon) (you can join with [this invite](https://nf-co.re/join/slack)).
 
+
+### fjrmoreews/cwl-workflow-SARS-CoV-2
+
+https://github.com/fjrmoreews/cwl-workflow-SARS-CoV-2
+
+CWL workflows related to virus genomics with focus on SARS-CoV-2.
+
+
+### pitagora-network/COVID-19-CWL
+
+https://github.com/pitagora-network/COVID-19-CWL
+
+Fork from https://github.com/galaxyproject/SARS-CoV-2.
+
+
 ## Resources:
+
+- Nextflow, https://www.nextflow.io
+
+- nf-core, a community effort to collect a curated set of analysis pipelines built using Nextflow, https://nf-co.re/
+
+- Common Workflow Language (CWL), https://www.commonwl.org/
+
+- Repository to collect and collaboratively maintain [CWL](https://www.commonwl.org/) `CommandLineTool` descriptions of any biology/life-sciences related applications, https://github.com/common-workflow-library/bio-cwl-tools, 
 
 
 ## Participants:
