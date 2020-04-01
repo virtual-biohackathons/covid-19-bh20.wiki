@@ -70,6 +70,11 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 
 ## Resources and existing COVID-19 workflows
 
-Please add to this list!
+_Please add to this list!_
 
-* https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows#workflows
+* See also https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows#workflows
+* https://github.com/connor-lab/ncov2019-artic-nf
+* https://github.com/galaxyproject/SARS-CoV-2
+* https://github.com/INSaFLU/INSaFLU
+* https://github.com/nf-core/viralrecon
+* ..
