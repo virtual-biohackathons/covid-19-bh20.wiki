@@ -1,5 +1,7 @@
 # Deliverable: a public sequence resource
 
+Coordinator: Thomas Liener
+
 One recurring idea is to create an uploader where raw data from a
 sequencer (long reads and short reads) is loaded onto a backend and
 mapped using traditional tools as well as the variation
@@ -45,4 +47,3 @@ Does that sound reasonable? Other tasks may be
 
 The Galaxy team already has put some things in place and we may be
 able to collaborate on this. Galaxy team, wdyt?
-
