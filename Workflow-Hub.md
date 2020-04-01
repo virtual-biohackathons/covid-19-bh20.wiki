@@ -48,3 +48,9 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 * Limited support for ad-hoc shell scripts
 * Register DOI per workflow? (probably after hackathon?)
 * Review Bioschemas Workflow Profile against experience (end of hackathon)
+
+## Resources and existing COVID-19 workflows
+
+Please add to this list!
+
+* https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows#workflows
