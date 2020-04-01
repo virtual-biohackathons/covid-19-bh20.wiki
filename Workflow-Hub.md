@@ -1,0 +1,29 @@
+# Registry of COVID-19 workflows in workflowhub.eu
+
+Several COVID-19 [Workflows](Workflows) have already been identified and are being worked on in this BioHackathon. 
+
+The [EOSC-Life Workflow Hub](https://about.workflowhub.eu/) is in development to become a registry of life science workflows from multiple underlying repositories for many workflow systems.
+
+This topic proposes to set up an early pre-production instance of the Workflow Hub, `covid19.workflowhub.eu`, to be a registry that gather the COVID-19 workflows and their metadata. Part of the tasks here is also to curate the existing workflows and help making them interoperable, reusable and reproducible. 
+
+Where possible the curated metadata will be in a FAIR format based on [RO-Crate](https://w3id.org/ro/crate/) and BioSchemas annotations.
+
+## Lead
+
+* Carole Goble
+
+## Participants
+
+* Stian Soiland-Reyes
+* ..
+
+## Communication
+
+The communication will be the same as for [Workflow Hub](https://about.workflowhub.eu/) community calls, just more frequent.
+
+* Slack: `#workflows` on [seek4science.slack.com](https://join.slack.com/t/seek4science/shared_invite/zt-csqh94qb-kf~kFbZxuHl1Hpxhbc8avw)
+* Zoom telcon details at https://s.apache.org/workflowhub-minutes (time to be decided, probably daily 10:00 BST)
+
+## Tasks
+
+* ...
