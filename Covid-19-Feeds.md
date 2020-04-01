@@ -2,4 +2,4 @@ Create a live feed for covid-19 related content from reputable sources .e.g. Twi
 
 
 ## Participants
-* [Bonface Munyoki](https://github.com/BonfaceKilz/)
+* [Bonface Munyoki](https://github.com/BonfaceKilz/) (coordinator)
