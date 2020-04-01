@@ -4,7 +4,7 @@ Before this Hackathon, the [Graph Genome Browser Consortium](http://graphgenome.
 **Vision:** Our goal is to provide a public server hosting Schematize browser loaded with an up to date COVID-19 pangenome with annotations on all our knowledge of variants and their effects aggregated across the globe.  This global view of our current knowledge of the COVID-19 pangenome will be help enable faster access to data shared around the world. Virus sequence variation is relevant to vaccine targeting, virus tests, and triage. 
 
 ## Participants
-* Josiah Seaman
+* Josiah Seaman (coordinator)
 * [Simon Heumos](https://github.com/subwaystation)
 * Joerg Hagmann
 * Ben Busby
