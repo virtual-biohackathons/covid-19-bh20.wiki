@@ -26,3 +26,4 @@ There are plenty of useful resources written in English and to translate them in
 * [Laura Zaragoza Infante](https://github.com/laurazara) (translating to Spanish)
 * [Asimina A. Tsirigka](https://github.com/AsiminaTsir) (translating to Greek)
 * [Erwin Sentausa](https://github.com/sentausa) (translating to Indonesian)
+* [Leyla Jael Castro](https://github.com/ljgarcia) (translating to Spanish)
