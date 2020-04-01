@@ -8,7 +8,7 @@ The [EOSC-Life Workflow Hub](https://about.workflowhub.eu/) is in development to
 
 This topic proposes to set up an early pre-production instance of the Workflow Hub, `covid19.workflowhub.eu`, to be a registry that gather the COVID-19 workflows and their metadata. Part of the tasks here is also to curate the existing workflows and help making them interoperable, reusable and reproducible. 
 
-Where possible the curated metadata will be in a FAIR format based on [RO-Crate](https://w3id.org/ro/crate/) and BioSchemas annotations.
+The curated metadata will be in a FAIR format based on [RO-Crate](https://w3id.org/ro/crate/) and BioSchemas annotations and maintained separate from the Workflow Hub; where possible contributed back to the workflow's origin GitHub repositories.
 
 ## Lead
 
