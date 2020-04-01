@@ -23,7 +23,7 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 
 ## Participants
 
-* Egon Willighagen
+* Egon Willighagen (coordinator)
 * Hilmar Lapp
 * Jose Emilio Labra Gayo
 * Chris Mungall
