@@ -35,7 +35,7 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
   * Shows `COVID-19` programme view of WorkflowHub
 * Prepare pre-production Workflow Hub install
   * Prepare structure, e.g. separate _Project_ for all workflows in https://github.com/galaxyproject/SARS-CoV-2
-* Setup automatic, incremenatal backup, with offline copies
+* Setup automatic, incremenatal backup, with offsite copies
 * Augment existing lists of [COVID-19 Workflows](Workflows)
 * Simple register of existing workflows (direct links)
 * Document export/deposit instructions per workflow system
