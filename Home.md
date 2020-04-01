@@ -36,7 +36,6 @@ Please be helpful, considerate, friendly, and respectful towards all other parti
 * [Policy](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Policy)
 * [Virtual Screening](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/VirtualScreening) 
 * [Tracking](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Tracking)
-* [Covid 19 Feeds](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Covid-19-Feeds)
 * [Covid 19 Phylogeny](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/COVID-Phylogeny)
 * [Annotations on Structures](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Annotations-on-Structures)
 * [Translation](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Translation)
