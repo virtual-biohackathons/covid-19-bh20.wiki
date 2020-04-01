@@ -57,5 +57,5 @@ Pre-prints (1021 bioRxiv and medRxiv articles screened 31st March 2020)
 
 ## Participants
 (Feel free to add your name)
-* [Mariana G. Ferrarini](https://github.com/mariferrarini) (Interested in participating, but still not sure which questions we should focus on)
+* [Mariana G. Ferrarini](https://github.com/mariferrarini)
 * [Christophe Vanderaa](https://github.com/cvanderaa) (Interested in participating)
