@@ -1,4 +1,4 @@
-# Phylogenomics of Betacoronavirus and ACE2 recognition
+# Phylogenomics of SARS-CoV-2 and receptor recognition
 
 ## Project specs
 ### Participants
