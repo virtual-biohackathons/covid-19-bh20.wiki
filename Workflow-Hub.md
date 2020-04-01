@@ -68,7 +68,13 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 * Register DOI per workflow? (probably after hackathon?)
 * Review Bioschemas Workflow Profile against experience (end of hackathon)
 
-## Resources and existing COVID-19 workflows
+## Resources 
+* (soon) http://covid19.workflowhub.eu/
+* https://github.com/workflowhub-eu/about/wiki
+* https://github.com/seek4science/seek/tree/workflow
+* https://github.com/ieguinoa/cwl-from-galaxy
+
+## Existing COVID-19 workflows
 
 _Please add to this list!_
 
@@ -78,3 +84,4 @@ _Please add to this list!_
 * https://github.com/INSaFLU/INSaFLU
 * https://github.com/nf-core/viralrecon
 * ..
+
