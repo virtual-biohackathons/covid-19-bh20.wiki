@@ -15,7 +15,7 @@ Working with ELIXIR effort, this project proposes to set up an early pre-product
 
 We want to register in particular the workflows being developed elsewhere in this topic, but also ad-hoc scripts that potentially could become workflows.
 
-For details, tasks and participants, see sub-topic [Workflow Hub](Workflow Hub).
+For details, tasks and participants, see sub-topic [Workflow Hub](Workflow-Hub).
 
 
 ### Proposal: Cloud-based bioinformatics analysis (WDL + GCP) + accelerated pangenomic workflows (@edawson)
