@@ -6,7 +6,7 @@
 
 Several COVID-19 [Workflows](Workflows) have already been identified and are being worked on in this BioHackathon. 
 
-The [EOSC-Life Workflow Hub](https://about.workflowhub.eu/) is in development to become a registry of life science workflows from multiple underlying repositories for many workflow systems. EOSC-Life participants include large EU-wide European Research Infrastructures like [ELIXIR](https://elixir-europe.org/).
+The [EOSC-Life Workflow Hub](https://about.workflowhub.eu/) is in development to become a registry of life science workflows from multiple underlying repositories for many workflow systems. [EOSC-Life](https://www.eosc-life.eu/) participants include large EU-wide European Research Infrastructures like [ELIXIR](https://elixir-europe.org/), but the Workflow Hub is developed as a separate open source community project.
 
 This topic proposes to set up an early pre-production instance of the Workflow Hub, `covid19.workflowhub.eu`, to be a registry that gather the COVID-19 workflows and their metadata. Part of the tasks here is also to curate the existing workflows and help making them interoperable, reusable and reproducible. 
 
