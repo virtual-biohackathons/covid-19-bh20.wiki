@@ -1,6 +1,6 @@
 # Registry of COVID-19 workflows in workflowhub.eu
 
-* Sub-topic of [Workflows](Workflows), [FAIR Data](FairData)
+* Sub-topic of [Workflows](Workflows), [FAIR Data](FairData), [Ontology](Ontology), [Web Development](Web-Development)
 
 
 
