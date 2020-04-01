@@ -17,7 +17,9 @@ The curated metadata will be in a FAIR format based on [RO-Crate](https://w3id.o
 ## Participants
 
 * Stian Soiland-Reyes
-* ..
+* Finn Bacall
+* Alan Williams
+* ...
 
 ## Communication
 
@@ -43,3 +45,4 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 * Contribute RO-Crate metadata back to existing workflow git repos
 * Limited support for ad-hoc shell scripts
 * Register DOI per workflow? (probably after hackathon?)
+* Review Bioschemas Workflow Profile against experience (end of hackathon)
