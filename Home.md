@@ -20,9 +20,6 @@ We want to state that we want to be inclusive; we do not condone improper behavi
 
 Please be helpful, considerate, friendly, and respectful towards all other participants and respect the environment. We don't condone harassment or offensive behaviour at our conference. We consider it against our values as human beings. We're voicing our strong, unequivocal support of exemplary behaviour by all participants. More specific details for our [CoC can be found on our repository](https://github.com/virtual-biohackathons/covid-19-bh20/CODE_OF_CONDUCT.md)
 
-To report any issue or concern, please contact the organizers: Leyla Garcia (email: ljgarciaco@gmail.com), Pjotr Prins (email: pjotr.public708@thebird.nl) and Tazro Ohta (email: t.ohta@dbcls.rois.ac.jp).
-To report an issue involving one of the members, please email other members individually.
-
 # Topics/Groups
 
 * [FAIR Data](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/FairData)
