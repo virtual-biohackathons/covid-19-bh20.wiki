@@ -37,6 +37,8 @@ Desired (one or more):
 * Leyla Garcia
 * ...
 
+_Anyone welcome! Add yourself above and join the [biohackathon mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon)_
+
 ## Communication
 
 The communication will be the same as for [Workflow Hub](https://about.workflowhub.eu/) community calls, just more frequent.
