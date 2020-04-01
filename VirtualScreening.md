@@ -19,7 +19,7 @@ Learn more about this project here: https://covid19.galaxyproject.org/cheminform
 
 ## Participants
 
-* [Vedran Miletić](https://vedran.miletic.net/)
+* [Vedran Miletić](https://vedran.miletic.net/) (coordinator)
 * [Patrik Nikolić](https://www.rxtx.tech/contact)
 
 ## Ideas
