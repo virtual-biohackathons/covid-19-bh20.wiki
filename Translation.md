@@ -4,9 +4,15 @@ There are plenty of useful resources written in English and to translate them in
 
 ## Assuming contents to be translated
 * Wikidata items
-* Blog posts
+* Blog posts  
+  https://www.flattenthecurve.com/
 * Publications at China National Center for Bioinformation: https://bigd.big.ac.cn/ncov/publication/
 * (add anything)
+
+## Agenda
+* Which tool we use to translate
+* How we can leverage translation works by this virtual BioHackathon
+* Anything else?
 
 ## Communication Channel
 * https://virtualbiohac-xt62674.slack.com/ (#translation)
