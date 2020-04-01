@@ -92,3 +92,4 @@ Project communication for [nf-core](https://nf-co.re/)-based workflows is curren
 - René Xavier (PhD candidate in Applied Genomics & Bioinformatics, limited skill set but eager to be of assistance!)
 - [Sara Monzón](https://github.com/BU-ISCIII)
 - [Harshil Patel](https://github.com/drpatelh)
+- Michael Crusoe (coordinator)
