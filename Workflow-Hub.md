@@ -28,4 +28,18 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 
 ## Tasks
 
-* ...
+* Register domain name
+  * Shows `COVID-19` programme view of WorkflowHub
+* Prepare pre-production Workflow Hub install
+  * Prepare structure, e.g. separate _Project_ for all workflows in https://github.com/galaxyproject/SARS-CoV-2
+* Augment existing lists of [COVID-19 Workflows](Workflows)
+* Simple register of existing workflows (direct links)
+* Document export/deposit instructions per workflow system
+* Document deposition API using Pasteur's Nextflow examples
+* Curate existing workflows with structured RO-Crate metadata
+* Plan and test how to make per-workflow-git-repository to hold metadata
+* Register new versions in Workflow Hub (preserve IDs?)
+* Display more of metadata in WorkflowHub
+* Contribute RO-Crate metadata back to existing workflow git repos
+* Limited support for ad-hoc shell scripts
+* Register DOI per workflow? (probably after hackathon?)
