@@ -31,3 +31,7 @@ https://www.theregister.co.uk/2020/03/26/singapore_tracetogether_coronavirus_enc
    Patient information is usually released by local public health
    authorities, and we’re trying to make it to be LOD, too.
 
+Participants
+* Pjotr Prins (coordinator)
+
+
