@@ -18,6 +18,7 @@ Both Sars-CoV and Sars-CoV-2 bind to ACE2. The crucial amino acids of the ACE2 e
 * [Structural basis for the recognition of SARS-CoV-2 by full-length human ACE2](https://science.sciencemag.org/content/367/6485/1444)
 * [Functional assessment of cell entry and receptor usage for SARS-CoV-2 and other lineage B betacoronaviruses](https://www.nature.com/articles/s41564-020-0688-y)
 * [Receptor recognition by novel coronavirus from Wuhan: An analysis based on decade-long structural studies of SARS](https://jvi.asm.org/content/jvi/early/2020/01/23/JVI.00127-20.full.pdf)
+*[SARS-CoV-2 Cell Entry Depends on ACE2 and TMPRSS2 and Is Blocked by a Clinically Proven Protease Inhibitor](https://www.ncbi.nlm.nih.gov/pubmed/32142651)
 
 ### Phylogenomics of Sars-CoV-2 and animal origin
 * [A pneumonia outbreak associated with a new coronavirus of probable bat origin](https://www.nature.com/articles/s41586-020-2012-7)
