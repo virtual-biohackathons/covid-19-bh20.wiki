@@ -1,6 +1,6 @@
 # Registry of COVID-19 workflows in workflowhub.eu
 
-* Sub-topic of [Workflows](Workflows), [FAIR Data](FAIR-Data)
+* Sub-topic of [Workflows](Workflows), [FAIR Data](FairData)
 
 Several COVID-19 [Workflows](Workflows) have already been identified and are being worked on in this BioHackathon. 
 
