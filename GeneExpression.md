@@ -14,7 +14,7 @@ Available public gene expression data for COVID-19.
 - [Bulk and single-cell transcriptomics identify tobacco-use disparity in lung gene expression of ACE2 - Pre-Print](https://www.medrxiv.org/content/10.1101/2020.02.05.20020107v3)
 - [SARS-CoV-2 Receptor ACE2 is an Interferon-Stimulated Gene in Human Airway Epithelial Cells and Is Enriched in Specific Cell Subsets Across Tissues](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3555145)
 - [Tissue specific expression and genetic regulation of SARS-CoV-2 receptors ACE2 and TMPRSS2](https://medium.com/@yuanhe716/tissue-specific-expression-and-genetic-regulation-of-sars-cov-2-receptors-ace2-and-tmprss2-d75d76bf45fb)
-- [High expression of ACE2 receptor of 2019-nCoV on the epithelial cells of oral mucosa] (https://www.nature.com/articles/s41368-020-0074-x)
+- [High expression of ACE2 receptor of 2019-nCoV on the epithelial cells of oral mucosa](https://www.nature.com/articles/s41368-020-0074-x)
 - ...?
 
 ## ACE polymorphisms from RNA-seq data: project idea
