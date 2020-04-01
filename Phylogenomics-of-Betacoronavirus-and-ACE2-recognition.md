@@ -10,7 +10,7 @@ Add your name here if you are interested :)
 TBD
 
 ## 1. Introduction
-Sars-CoV-2 binds to ACE2. 
+Both Sars-CoV and Sars-CoV-2 bind to ACE2. 
 
 
 ## Literature
