@@ -102,7 +102,7 @@ Fork from https://github.com/galaxyproject/SARS-CoV-2.
 
 - Common Workflow Language (CWL), https://www.commonwl.org/
 
-- Repository to collect and collaboratively maintain [CWL](https://www.commonwl.org/) `CommandLineTool` descriptions of any biology/life-sciences related applications, https://github.com/common-workflow-library/bio-cwl-tools, 
+- Repository to collect and collaboratively maintain [CWL](https://www.commonwl.org/) `CommandLineTool` descriptions of any biology/life-sciences related applications, https://github.com/common-workflow-library/bio-cwl-tools
 
 
 ## Participants:
