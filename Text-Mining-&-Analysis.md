@@ -17,3 +17,6 @@ Rich analyses shall be done, explanatory visualizations & dashboard shall be mad
 
 # Communication
 ### Join [the Slack workspace](https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-cuur40oj-wdrVz50NocwVrH7vgKTdPg) & head on to to 'text-mining-and-analysis' channel. _It shall be fun._
+
+#Participants
+* Ali Haider Bangash (coordinator)
