@@ -24,6 +24,8 @@ Provide tools to set up both backend and frontend server for web applications.
 
 * **Workflow Hub: registry of COVID-19 workflows** - Ruby on Rails-based registry with a bit of JSON-LD. See sub-topic [Workflow Hub](Workflow-Hub).
 
+* **Covid 19 [feed](https://github.com/BonfaceKilz/feedanalyser/)** - Create a live feed for covid-19 related content from reputable sources .e.g. Twitter, Reddit, Facebook etc etc. You could decide to plug this feed as part of your website, or as a way aggregating news from different sources.
+
 ## Participants
 
 * [Kenzo-Hugo Hillion](https://github.com/khillion)
