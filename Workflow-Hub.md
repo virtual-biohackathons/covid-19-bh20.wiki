@@ -70,7 +70,7 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 
 ## Resources 
 * (soon) http://covid19.workflowhub.eu/
-  * Note: Separate dev-instance https://dev.workflowhub.eu/ is occassionally wiped and can be used for testing
+  * Note: Separate dev-instance https://dev.workflowhub.eu/ is occasionally wiped but can be used for testing
 * https://github.com/workflowhub-eu/about/wiki
 * https://github.com/seek4science/seek/tree/workflow
 * https://github.com/ieguinoa/cwl-from-galaxy
