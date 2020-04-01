@@ -36,6 +36,7 @@ Desired (one or more):
 * Alan Williams
 * Leyla Garcia
 * Dan Fornika ([GitHub](https://github.com/dfornika), [Twitter](https://twitter.com/dfornika), Genomics Specialist @ [BCCDC Public Health Laboratory](http://www.bccdc.ca/our-services/service-areas/bccdc-public-health-laboratory))
+* Frederik Coppens
 
 _Anyone welcome! Add yourself above and join the [biohackathon mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon)_
 
