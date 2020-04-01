@@ -30,6 +30,7 @@ To report an issue involving one of the members, please email other members indi
 * [Pangenome](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Pangenome)
 * [Pangenome Browser](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Pangenome-Browser)
 * [Workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows)
+* [Workflow Hub](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflow-Hub)
 * [Machine Learning](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/MachineLearning)
 * [Knowledge Graph](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/KnowledgeGraph)
 * [Text Mining & Analysis](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Text-Mining-&-Analysis)
