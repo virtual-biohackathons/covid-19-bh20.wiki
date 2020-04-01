@@ -9,9 +9,11 @@ Add your name here if you are interested :)
 ### Communication
 TBD
 
-## 1. Introduction
+## Introduction
 Both Sars-CoV and Sars-CoV-2 bind to ACE2. The crucial amino acids of the ACE2 enabling the binding of Sars-CoV-2 have been recently determined. However, the structure of the ACE2 homolog at these important sites has not been systematically screened in all mammals. In this project, the idea would be to create a phylogeny of mammalian ACE2 and estimate the binding potential of Sars-CoV-2 in different species.
 
+## Mini-publication
+[Manuscript](https://github.com/jakke-neiro/covid-19-bh20/blob/master/paper.md)
 
 ## Literature
 ### Human Sars-CoV-2 and ACE2
@@ -26,3 +28,4 @@ Both Sars-CoV and Sars-CoV-2 bind to ACE2. The crucial amino acids of the ACE2 e
 
 ### ACE2 in putative animal origins
 * [Angiotensin-converting enzyme 2 (ACE2) proteins of different bat species confer variable susceptibility to SARS-CoV entry](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7086629/)
+* [Atlas of ACE2 gene expression in mammals reveals novel insights in transmission of SARS-Cov-2](https://www.biorxiv.org/content/10.1101/2020.03.30.015644v1)
