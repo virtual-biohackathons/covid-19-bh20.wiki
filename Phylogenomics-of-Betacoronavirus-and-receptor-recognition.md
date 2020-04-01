@@ -10,7 +10,7 @@ Add your name here if you are interested :)
 TBD
 
 ## 1. Introduction
-Both Sars-CoV and Sars-CoV-2 bind to ACE2. 
+Both Sars-CoV and Sars-CoV-2 bind to ACE2. The crucial amino acids of the ACE2 enabling the binding of Sars-CoV-2 have been recently determined. However, the structure of the ACE2 homolog at these important sites has not been systematically screened in all mammals. In this project, the idea would be to create a phylogeny of mammalian ACE2 and estimate the binding potential of Sars-CoV-2 in different species.
 
 
 ## Literature
