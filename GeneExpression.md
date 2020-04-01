@@ -14,10 +14,11 @@ Available public gene expression data for COVID-19.
 - [Bulk and single-cell transcriptomics identify tobacco-use disparity in lung gene expression of ACE2 - Pre-Print](https://www.medrxiv.org/content/10.1101/2020.02.05.20020107v3)
 - [SARS-CoV-2 Receptor ACE2 is an Interferon-Stimulated Gene in Human Airway Epithelial Cells and Is Enriched in Specific Cell Subsets Across Tissues](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3555145)
 - [Tissue specific expression and genetic regulation of SARS-CoV-2 receptors ACE2 and TMPRSS2](https://medium.com/@yuanhe716/tissue-specific-expression-and-genetic-regulation-of-sars-cov-2-receptors-ace2-and-tmprss2-d75d76bf45fb)
+- [High expression of ACE2 receptor of 2019-nCoV on the epithelial cells of oral mucosa] (https://www.nature.com/articles/s41368-020-0074-x)
 - ...?
 
 ## ACE polymorphisms from RNA-seq data: project idea
-SARS-CoV and SARS-CoV-2 bind to the human targt cells through angiotensin-converting enzyme 2 (ACE), which is ix expressed in e.g. the epithelial cells of the lung, intestine, kidney, and blood vessels. The genetic predisposition for an increased risk of developing severe symptoms of COVID-19 might be due to ACE2 polymorphisms, especially those that have previously been linked to COVID-19 comorbities such as diabetes mellitus and hypertension. However, since genomic data on ACE2 is limited, one approach would be to analyze exisiting ACE2 RNA-seq data from healthy individuals and indivuduals with comorbidities associated with COVID-19 and COVID-19 itself in order to find polymorphisms associated with COVID-19 severity. 
+SARS-CoV and SARS-CoV-2 bind to the human target cells through angiotensin-converting enzyme 2 (ACE), which is ix expressed in e.g. the epithelial cells of the lung, intestine, kidney, and blood vessels. The genetic predisposition for an increased risk of developing severe symptoms of COVID-19 might be due to ACE2 polymorphisms, especially those that have previously been linked to COVID-19 comorbidities such as diabetes mellitus and hypertension. However, since genomic data on ACE2 is limited, one approach would be to analyze existing ACE2 RNA-seq data from healthy individuals and individuals with comorbidities associated with COVID-19 and COVID-19 itself in order to find polymorphisms associated with COVID-19 severity. 
 
 ### Literature
 * [Are patients with hypertension and diabetes mellitus at increased risk for COVID-19 infection? (Lancet)](https://www.thelancet.com/action/showPdf?pii=S2213-2600%2820%2930116-8) Discusses the importance of ACE polymorphisms and COVID-19
@@ -60,3 +61,4 @@ Pre-prints (1021 bioRxiv and medRxiv articles screened 31st March 2020)
 * [Mariana G. Ferrarini](https://github.com/mariferrarini)
 * [Christophe Vanderaa](https://github.com/cvanderaa) (Interested in participating)
 * [Andreas Gruber](https://github.com/ajgruber)
+* [Vanessa Aguiar-Pulido] (https://vaguiarpulido.github.io/)
