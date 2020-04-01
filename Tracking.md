@@ -30,8 +30,10 @@ https://www.theregister.co.uk/2020/03/26/singapore_tracetogether_coronavirus_enc
 
    Patient information is usually released by local public health
    authorities, and we’re trying to make it to be LOD, too.
+   Our project homepage is here (under construction) https://www.plod.info/
 
 Participants
 * Pjotr Prins (coordinator)
+* Yasunori Yamamoto
 
 
