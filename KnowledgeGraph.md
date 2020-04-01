@@ -13,7 +13,7 @@ Sources of data:
 
 * [Peter Robinson](https://github.com/pnrobinson)
 * [Marcin Joachimiak](https://github.com/realmarcin)
-* [Justin Reese](https://github.com/justaddcoffee)
+* [Justin Reese](https://github.com/justaddcoffee) (coordinator)
 * [Deepak Unni](https://github.com/deepakunni3)
 * [Tiffany Callahan](https://github.com/callahantiff)
 * [Luca Cappelletti](https://github.com/LucaCappelletti94)
