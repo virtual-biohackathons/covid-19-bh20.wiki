@@ -28,3 +28,15 @@ For instance describe/package as an [RO-Crate](https://w3id.org/ro/crate/):
 
 * https://doi.org/10.26434/chemrxiv.11871402.v4
 * https://github.com/galaxyproject/SARS-CoV-2
+
+### Workflow Hub - registering COVID-19 workflows as FAIR
+
+
+* Sub-topic: [Workflow Hub](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflow-Hub)
+
+
+Working with ELIXIR effort, this project proposes to set up an early pre-production instance of the EOSC-Life Workflow Hub, `covid19.workflowhub.eu`, to be a registry that gather the COVID-19 workflows and their metadata.  Part of the tasks here is also to curate the existing workflows and help making them interoperable, reusable and reproducible.
+
+The curated metadata will be in a FAIR format based on [RO-Crate](https://w3id.org/ro/crate/) and BioSchemas annotations and where possible contributed back to the workflow's origin GitHub repositories.
+
+For details, tasks and participants, see sub-topic [Workflow Hub](Workflow-Hub).
