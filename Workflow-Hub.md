@@ -18,6 +18,7 @@ The curated metadata will be in a FAIR format based on [RO-Crate](https://w3id.o
 
 * Stian Soiland-Reyes
 * Finn Bacall
+* Stuart Owen
 * Alan Williams
 * ...
 
