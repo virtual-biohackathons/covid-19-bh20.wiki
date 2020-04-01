@@ -1,5 +1,7 @@
 # Registry of COVID-19 workflows in workflowhub.eu
 
+* Sub-topic of [Workflows](Workflows), [FAIR Data](FAIR-Data)
+
 Several COVID-19 [Workflows](Workflows) have already been identified and are being worked on in this BioHackathon. 
 
 The [EOSC-Life Workflow Hub](https://about.workflowhub.eu/) is in development to become a registry of life science workflows from multiple underlying repositories for many workflow systems.
