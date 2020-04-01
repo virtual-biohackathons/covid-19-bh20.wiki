@@ -45,10 +45,12 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 
 ## Tasks
 
-* Register domain name
+* Register domain name **Done**
   * Shows `COVID-19` programme view of WorkflowHub
 * Prepare pre-production Workflow Hub install
+  * nginx and Let's Encrypt SSL
   * Prepare structure, e.g. separate _Project_ for all workflows in https://github.com/galaxyproject/SARS-CoV-2
+  * Single-sign-on with ELIXIR
 * Setup automatic, incremental backup, with offsite copies
 * Augment existing lists of [COVID-19 Workflows](Workflows)
 * Simple register of existing workflows (direct links)
