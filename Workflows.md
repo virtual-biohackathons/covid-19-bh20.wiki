@@ -6,6 +6,18 @@ Project communication for [nf-core](https://nf-co.re/)-based workflows is curren
 
 ## Projects:
 
+### Workflow Hub: Registry of COVID-19 workflows
+
+* Sub-topic: [Workflow Hub](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflow-Hub)
+
+
+Working with ELIXIR effort, this project proposes to set up an early pre-production instance of the EOSC-Life Workflow Hub, `covid19.workflowhub.eu`, to be a registry that gather the COVID-19 workflows and their metadata. Part of the tasks here is also to curate the existing workflows and help making them interoperable, reusable and reproducible.
+
+We want to register in particular the workflows being developed elsewhere in this topic, but also ad-hoc scripts that potentially could become workflows.
+
+For details, tasks and participants, see sub-topic [Workflow Hub](Workflow Hub):
+
+
 ### Proposal: Cloud-based bioinformatics analysis (WDL + GCP) + accelerated pangenomic workflows (@edawson)
 
 The pangenomics channel is working on generating assembly-based pangenomes of SARSCov2 genomes. Since we already have a [reference genome (including a GFF file of ORF annotations)](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/), I thought it might be useful to build analysis pipeline(s) that can operate in parallel or downstream of the assembly pangenome.
