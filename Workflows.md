@@ -85,7 +85,7 @@ Project communication for [nf-core](https://nf-co.re/)-based workflows is curren
 ## Participants:
 
 - Eric Dawson
-- [Michael Heuer](https://github.com/heuermh)
+- [Michael Heuer](https://github.com/heuermh) (coordinator)
 - Rutger Vos (maybe, if using [nextstrain](https://nextstrain.org/ncov/))
 - [Stian Soiland-Reyes](https://orcid.org/0000-0001-9842-9718)
 - Tazro Ohta
