@@ -13,6 +13,8 @@ Note: when logged in to github you should be able to edit these pages
 2. Choosing [topics for the BioHackathon](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/ChoosingTopics)
 3. Example of a [deliverable](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/PublicSequenceResource)
 4. Attribution and [mini-publications](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Attribution-and-mini-publications)
+5. Getting [organised](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/GettingOrganised)
+
 
 # Code of Conduct (CoC)
 
