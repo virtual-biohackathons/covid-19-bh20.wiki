@@ -20,6 +20,8 @@ Learn more about this project here: https://covid19.galaxyproject.org/cheminform
 
 * [Vedran Miletić](https://vedran.miletic.net/) (coordinator)
 * [Patrik Nikolić](https://www.rxtx.tech/contact)
+* Ali Haider Bangash
+* Didier Barradas
 
 ## Ideas
 
