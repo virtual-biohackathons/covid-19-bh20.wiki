@@ -20,6 +20,7 @@ We will provide an interface to display annotations in a similar fashion as done
 - [Laura Blum](https://github.com/lnblum) (interested undergrad; beginner-intermediate Python)
 - [Barbara Terlouw](https://github.com/BarbaraTerlouw) (PhD student in bioinformatics; experience with structural bioinformatics, in particular protein modelling and natural product structure prediction. Advanced in Python programming.)
 - [Jan T Kim](https://github.com/jttkim) -- experience in various bioinformatics and related areas but not a molecular modeller, but a [toy project](https://github.com/jttkim/covid19) to warm myself up ended up related to the "Annotation of Structures" topic, I think; please comment
+- [Janani Durairaj](https://git.wageningenur.nl/durai001) (PhD student in structural bioinformatics; experience with protein modelling, structure alignment, and machine learning. Advanced in Python programming.)
 
 ## Context
 
