@@ -1,0 +1,12 @@
+In this group we will work on the mini-publications infrastructure for the BioHackathons. 
+
+# Coordinator: 
+
+- Pjotr Prins
+
+# Participants:
+
+
+# Communication
+
+We communicate mostly by E-mail.
