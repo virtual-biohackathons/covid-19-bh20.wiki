@@ -4,7 +4,9 @@ There are plenty of useful resources written in English and to translate them in
 
 ## Assuming contents to be translated
 * Wikidata items
-* Blog posts
+* Blog posts / News articles
+  * https://www.washingtonpost.com/graphics/2020/world/corona-simulator/
+  * https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca
   * https://www.flattenthecurve.com/
 * Publications at China National Center for Bioinformation: https://bigd.big.ac.cn/ncov/publication/
 * (add anything)
