@@ -36,3 +36,4 @@ There are plenty of useful resources written in English and to translate them in
 * [Erwin Sentausa](https://github.com/sentausa) (translating to Indonesian)
 * [Leyla Jael Castro](https://github.com/ljgarcia) (translating to Spanish)
 * [Elisa Dell'Aglio](https://github.com/ElisaDellAglio) (translating to Italian)
+* [Haruo Suzuki](https://github.com/haruosuz) (translating to Japanese)
