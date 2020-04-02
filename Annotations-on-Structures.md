@@ -1,6 +1,6 @@
 # Mapping sequence data onto structures
 
-The [SWISS-MODEL](https://swissmodel.expasy.org) team is currently involved in an [EU project to combat COVID-19](https://www.hpcwire.com/off-the-wire/exscalate4cov-awarded-e3m-eu-call-to-combat-coronavirus/).
+The [SWISS-MODEL](https://swissmodel.expasy.org) team is currently involved in an [EU project to combat COVID-19](https://www.sib.swiss/about-sib/news/10659).
 
 There we are providing protein structures as starting point for further analysis (see [here](https://swissmodel.expasy.org/repository/species/2697049)). Given the current outbreak, we would now like to accelerate our plan to map relevant annotations onto those structures. Hence, we are very much interested in tools/platforms which can automatically generate such annotations based on the latest data.
 
