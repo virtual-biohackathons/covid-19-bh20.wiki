@@ -12,6 +12,12 @@ We expect that point 1 can have many parallel developments and that point 2 can 
 
 We will provide an interface to display annotations in a similar fashion as done in our SWISS-MODEL repository (as in [this example](https://swissmodel.expasy.org/repository/uniprot/B8XC04)). That being said, if anyone wants to work on alternative ways to visualize the protein structures, we are happy to provide the structures. Also we will be extending the structural coverage of the SARS-CoV-2 proteome by using protein predictions from colleagues participating in CASP.
 
+## Participation
+
+- Add your name into list below (just edit this page)
+- Check out the [github repo for this project](https://github.com/SWISS-MODEL/covid-19-Annotations-on-Structures)
+- Join the Slack channel [#annotations-on-structures](https://join.slack.com/share/I011CJN88TS/oeetyIFkE0D7vVYMteLWX2xB/enQtMTA0NjYzNDI4MDk0NC05NGMyZDliMTc5MzBlYjBmN2FmYjkxNjU0Y2Y0MjQ4ZjJiODE2YTkxZWNiMDUxMTNhNjQ5NDcwM2YwOTYzY2Qx)
+
 ## Participants
 
 - [Gerardo Tauriello](https://github.com/gtauriello) (on behalf of the SWISS-MODEL team) (coordinator)
