@@ -8,7 +8,7 @@ Coming.
 
 ## Participants
 
-* Mark Wilkinson
+* Mark Wilkinson (coordinator)
 * Michel Dumontier
 * Stian Soiland-Reyes
 * Philippe Rocca-Serra
