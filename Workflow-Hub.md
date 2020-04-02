@@ -87,5 +87,8 @@ _Please add to this list!_
 * https://github.com/galaxyproject/SARS-CoV-2
 * https://github.com/INSaFLU/INSaFLU
 * https://github.com/nf-core/viralrecon
+* https://github.com/fjrmoreews/cwl-workflow-SARS-CoV-2
+* https://github.com/pitagora-network/COVID-19-CWL
 * ..
 
+Note that most of these are work in progress that will evolve during the [Workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) topic at this Bio Hackathon
