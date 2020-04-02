@@ -18,6 +18,7 @@ We will provide an interface to display annotations in a similar fashion as done
 - [Tomas Masson](https://github.com/tomasMasson) (Some Python programming, but I would like to contribute)
 - [Sara Vilella](https://github.com/saravilella) (Interested in protein structure. Studying master's degree in Bioinformatics. Some R and Python experience :))
 - [Laura Blum](https://github.com/lnblum) (interested undergrad; beginner-intermediate Python)
+- [Barbara Terlouw](https://github.com/BarbaraTerlouw) (PhD student in bioinformatics; experience with structural bioinformatics, in particular protein modelling and natural product structure prediction. Advanced in Python programming.)
 
 ## Context
 
