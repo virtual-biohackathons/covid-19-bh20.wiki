@@ -51,6 +51,7 @@ Pre-prints (1021 bioRxiv and medRxiv articles screened 31st March 2020)
 * [ACE2 expression by colonic epithelial cells is associated with viral infection, immunity and energy metabolism](https://www.medrxiv.org/content/10.1101/2020.02.05.20020545v1) ACE2 expression in colon.
 * [Specific ACE2 Expression in Cholangiocytes May Cause Liver Damage After 2019-nCoV Infection](https://www.biorxiv.org/content/10.1101/2020.02.03.931766v1) ACE2 expression in liver
 * [The digestive system is a potential route of 2019-nCov infection: a bioinformatics analysis based on single-cell transcriptomes](https://www.biorxiv.org/content/10.1101/2020.01.30.927806v1) ACE2 expression in human organs
+* [A SARS-CoV-2-Human Protein-Protein Interaction Map Reveals Drug Targets and Potential Drug-Repurposing](https://www.biorxiv.org/content/10.1101/2020.03.22.002386v3) Other potential virus-interacting partners besides ACE2
 
 ## Communication channel 
 
