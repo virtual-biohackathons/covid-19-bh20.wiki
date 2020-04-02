@@ -13,12 +13,14 @@ Please check out the [Datasets and Tools page](https://github.com/virtual-biohac
 
 Any new resources you might have in mind, please add them there directly.
 
-## Ideas
+## Ideas for Projects
 
-Machine learing requires much computing resources, in many cases GPUs. [Kubeflow](https://www.kubeflow.org/), as a highly portable and cloud native platform for workflows, is highly optimised for machine learning. Containerised workloads can easily be ported onto it.
+Machine learning requires much computing resources, in many cases GPUs. [Kubeflow](https://www.kubeflow.org/), as a highly portable and cloud native platform for workflows, is highly optimised for machine learning. Containerised workloads can easily be ported onto it.
 
 - Apply Markovian Clustering (MCL) on the currently available SARS-CoV-2 sequences GenBank sequences in order to identify potential groupings beyond the traditional phylogenetic ones. Apply both at the NT and the AA level, based on a number of distance metrics (aka e-value, string distance, etc).
 
+- Diagnose COVID-19 based on image data from CT scans and X-rays, using neural net models for image classification. 
+  - For example: [SMART-CT-SCAN_BASED-COVID19_VIRUS_DETECTOR](https://github.com/JordanMicahBennett/SMART-CT-SCAN_BASED-COVID19_VIRUS_DETECTOR), [COVID-Net](https://github.com/lindawangg/COVID-Net)
 
 ## Participants
 
