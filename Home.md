@@ -47,6 +47,7 @@ Please be helpful, considerate, friendly, and respectful towards all other parti
 * [Scientific software packaging using Debian](https://salsa.debian.org/med-team/community/2020-covid19-hackathon)
 * [Gene Expression](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/GeneExpression)
 * [Home Learning](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Home-Learning)
+* [BioHackrXiv](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/BioHackrXiv)
 
 # Major deliverables
 
