@@ -15,8 +15,15 @@ Rich analyses shall be done, explanatory visualizations & dashboard shall be mad
 
 #### [Paul Mooney](https://www.kaggle.com/paultimothymooney)'s elaborative schema, breaking down the 'tasks' of [COVID-19 Open Research Dataset Challenge (CORD-19): An AI challenge with AI2, CZI, MSR, Georgetown, NIH & The White House](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/tasks) to the minute significant details will guide you further. 
 
+### Twitter data analysis using (https://zenodo.org/record/3735274). 
+#### Potential tasks:
+* Identification of symptoms on Twitter users - Quantify how many users are claiming symptoms. 
+* Identification of potential persons that have recovered - We only know the number of people that recover from hospitals, what about outside of them? Are people talking about this on Twitter? 
+* Sentiment analysis towards particular regulations such as social distancing measures - How are these measures perceived over time in the Twitter space.   
+
 # Communication
 ### Join [the Slack workspace](https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-cuur40oj-wdrVz50NocwVrH7vgKTdPg) & head on to to 'text-mining-and-analysis' channel. _It shall be fun._
 
 #Participants
 * Ali Haider Bangash (coordinator)
+* [Juan M. Banda](https://github.com/jmbanda) - Twitter data analysis
