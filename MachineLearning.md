@@ -20,7 +20,7 @@ Machine learning requires much computing resources, in many cases GPUs. [Kubeflo
 - Apply Markovian Clustering (MCL) on the currently available SARS-CoV-2 sequences GenBank sequences in order to identify potential groupings beyond the traditional phylogenetic ones. Apply both at the NT and the AA level, based on a number of distance metrics (aka e-value, string distance, etc).
 
 - Diagnose COVID-19 based on image data from CT scans and X-rays, using neural net models for image classification. 
-  - For example: [SMART-CT-SCAN_BASED-COVID19_VIRUS_DETECTOR](https://github.com/JordanMicahBennett/SMART-CT-SCAN_BASED-COVID19_VIRUS_DETECTOR), [COVID-Net](https://github.com/lindawangg/COVID-Net)
+  - For example: [SMART-CT-SCAN_BASED-COVID19_VIRUS_DETECTOR](https://github.com/JordanMicahBennett/SMART-CT-SCAN_BASED-COVID19_VIRUS_DETECTOR) and [COVID-Net](https://github.com/lindawangg/COVID-Net)
 
 ## Participants
 
