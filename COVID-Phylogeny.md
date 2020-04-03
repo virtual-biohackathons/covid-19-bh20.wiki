@@ -22,6 +22,7 @@ Tools (brainstorm section) - particular tools can be added in the Resources page
 - To be implemented as a rerunnable workflow for when new sequence data come available
 - Easily deployable, runnable in public cloud
 - Connected to other COVID 19 analysis workflows and their emerging I/O standards
+- incongruence between phylogenies and compositional features (e.g. GC content, k-mer abundance, amino acid and synonymous codon usage)
 
 The current list of [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/) can be used for this purpose, and, if developed as a workflow, it can connect to the ["main" public sequence resource deliverable/task](../PublicSequenceResource) - possibly also to the [biostatistics](../BioStatistics) and the [Machine Learning](../MachineLearning) ones.
 
@@ -34,4 +35,4 @@ As for technical implementation, it would make sense to implement this as a reru
 * [Rutger Vos](https://github.com/rvosa)
 * [Tomas Masson](https://github.com/tomasMasson)
 * [Mario Rubio](https://github.com/mrubio-chavarria)
-* [Haruo Suzuki](https://github.com/haruosuz) interested in incongruence between phylogenies and compositional features, including GC content, k-mer abundance, amino acid and synonymous codon usage.
+* [Haruo Suzuki](https://github.com/haruosuz)
