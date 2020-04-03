@@ -24,3 +24,4 @@ Josiah: After some debate, I decided to create a second project for a [[Pangenom
 * [Glenn Hickey](https://github.com/glennhickey)
 * Saeed Omidi (maybe)
 * René Xavier
+* [Knut Rand](https://github.com/knutdrand)
