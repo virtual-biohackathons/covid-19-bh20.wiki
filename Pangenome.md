@@ -23,3 +23,4 @@ Josiah: After some debate, I decided to create a second project for a [[Pangenom
 * Luca Denti
 * [Glenn Hickey](https://github.com/glennhickey)
 * Saeed Omidi (maybe)
+* René Xavier
