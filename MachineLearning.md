@@ -35,3 +35,4 @@ Machine learning requires much computing resources, in many cases GPUs. [Kubeflo
 * [Aneesh Panoli](https://github.com/aneeshpanoli)
 * [Alexandros Dimopoulos](https://github.com/alex-dem)
 * [Tunca Dogan](https://github.com/tuncadogan)
+* [Thanasis Vergoulis] (https://github.com/vergoulis)
