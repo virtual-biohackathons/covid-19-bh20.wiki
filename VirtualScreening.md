@@ -22,6 +22,7 @@ Learn more about this project here: https://covid19.galaxyproject.org/cheminform
 * [Patrik Nikolić](https://www.rxtx.tech/contact)
 * Ali Haider Bangash
 * [Didier Barradas](https://github.com/D-Barradas) 
+* [Gonzalo Colmenarejo](https://github.com/gcolmenarejo/)
 
 ## Ideas
 
