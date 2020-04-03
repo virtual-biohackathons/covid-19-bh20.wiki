@@ -19,4 +19,5 @@ Sources of data:
 * [Luca Cappelletti](https://github.com/LucaCappelletti94)
 * [Vida Ravanmehr](https://github.com/vidarmehr)
 * [Keywan Hassani-Pak](https://github.com/keywanhp) 
+* [Joseph Hearnshaw](https://github.com/josephhearnshaw)
 
