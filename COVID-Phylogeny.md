@@ -34,3 +34,4 @@ As for technical implementation, it would make sense to implement this as a reru
 * [Rutger Vos](https://github.com/rvosa)
 * [Tomas Masson](https://github.com/tomasMasson)
 * [Mario Rubio](https://github.com/mrubio-chavarria)
+* [Haruo Suzuki](https://github.com/haruosuz) interested in incongruence between phylogenies and compositional features, including GC content, k-mer abundance, amino acid and synonymous codon usage.
