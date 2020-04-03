@@ -47,7 +47,7 @@ _Anyone welcome! Add yourself above and join the [biohackathon mailing list](htt
 The communication will be the same as for [Workflow Hub](https://about.workflowhub.eu/) community calls, just more frequent.
 
 * Slack: `#workflows` on [seek4science.slack.com](https://join.slack.com/t/seek4science/shared_invite/zt-csqh94qb-kf~kFbZxuHl1Hpxhbc8avw)
-* Zoom telcon details at https://s.apache.org/workflowhub-minutes (time to be decided, probably daily 10:00 BST)
+* Zoom telcon details <https://docs.google.com/document/d/140QltsC2hPjdTue6COn0w-zo7TYgb68TGW-72SQqWBA/edit#> (time provisionally daily 10:00 BST, may move to cater for Americas)
 
 ## Tasks
 
