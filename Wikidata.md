@@ -18,7 +18,7 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 *
 
 ## Communication
-
+- [https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-cuur40oj-wdrVz50NocwVrH7vgKTdPg Slack channel]
 - [Wikidata:WikiProject COVID-19](https://www.wikidata.org/wiki/Wikidata:WikiProject_COVID-19) and its [Discussion Page](https://www.wikidata.org/wiki/Wikidata_talk:WikiProject_COVID-19)
 
 ## Participants
