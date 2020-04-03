@@ -24,7 +24,7 @@ Desired (one or more):
 * Linked Data
 * Documentation writing
 
-## Lead
+## Coordinator
 
 * Carole Goble
 
