@@ -4,13 +4,15 @@ The [SWISS-MODEL](https://swissmodel.expasy.org) team is currently involved in a
 
 There we are providing protein structures as starting point for further analysis (see [here](https://swissmodel.expasy.org/repository/species/2697049)). Given the current outbreak, we would now like to accelerate our plan to map relevant annotations onto those structures. Hence, we are very much interested in tools/platforms which can automatically generate such annotations based on the latest data.
 
-Within this hackathon, the goals are to:
-1. Find/generate relevant sequence data (e.g. variations from different strains) to be mapped onto structures (this should be automatized to always fetch the latest data)
-2. Write scripts to map the sequence data onto the frame of reference of proteins (this might need translation from position on genome data to position on proteins of SARS-CoV-2 as listed [here](https://swissmodel.expasy.org/repository/species/2697049))
+Within this hackathon, the main goals are to (see [github-repo](https://github.com/SWISS-MODEL/covid-19-Annotations-on-Structures) for details):
+1. Find/generate relevant sequence data to be displayed on structures 
+2. Write reusable scripts to map the sequence data onto the frame of reference of proteins (this might need translation from position on genome data to position on proteins of SARS-CoV-2 as listed [here](https://swissmodel.expasy.org/repository/species/2697049))
 
-We expect that point 1 can have many parallel developments and that point 2 can be reused for different sequence data sources.
+Additional topics of interest:
+- Alternative ways to visualize the protein structures
+- For RDF experts: define an RDF ontology and map our json-data ([example](https://swissmodel.expasy.org/repository/uniprot/P59594.json)) to RDF to be used in other knowledge graph efforts
 
-We will provide an interface to display annotations in a similar fashion as done in our SWISS-MODEL repository (as in [this example](https://swissmodel.expasy.org/repository/uniprot/B8XC04)). That being said, if anyone wants to work on alternative ways to visualize the protein structures, we are happy to provide the structures. Also we will be extending the structural coverage of the SARS-CoV-2 proteome by using protein predictions from colleagues participating in CASP.
+We will provide an interface to display annotations in a similar fashion as done in our SWISS-MODEL repository (as in [this example](https://swissmodel.expasy.org/repository/uniprot/B8XC04)). Also we will be extending the structural coverage of the SARS-CoV-2 proteome by using protein predictions from colleagues participating in CASP.
 
 ## Participation
 
