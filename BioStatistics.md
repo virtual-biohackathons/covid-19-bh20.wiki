@@ -35,3 +35,4 @@ Any new resources you might have in mind, please add them there directly.
 * [Sara Vilella](https://github.com/saravilella)
 * [Gonzalo Colmenarejo](https://github.com/gcolmenarejo/)
 * [Thanasis Vergoulis](https://github.com/vergoulis)
+* [Kostis Zagganas] (https://github.com/zagganas)
