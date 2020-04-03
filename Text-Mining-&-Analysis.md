@@ -30,4 +30,4 @@ Rich analyses shall be done, explanatory visualizations & dashboard shall be mad
 * Ali Haider Bangash (coordinator)
 * [Juan M. Banda](https://github.com/jmbanda) - Twitter data analysis
 * [Thanasis Vergoulis](https://github.com/vergoulis)
-* [Ramya Tekumalla] (https://github.com/tramya28)
+* [Ramya Tekumalla](https://github.com/tramya28)
