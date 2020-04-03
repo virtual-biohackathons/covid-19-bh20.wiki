@@ -4,7 +4,7 @@
 * **Where:** Webinars, details updated soon
 * **How long:** From 60 to 90 minutes
 
-**Slides:** [https://docs.google.com/document/d/1fZGXMhgNKIAdVQV8RJe0vfmkASCqY0MbXwv7_A48LXI](Slides: https://docs.google.com/document/d/1fZGXMhgNKIAdVQV8RJe0vfmkASCqY0MbXwv7_A48LXI)
+**Slides:** [https://drive.google.com/drive/u/0/folders/1-ql52VMj9MuKU9N7kontCoQvwjdBbYbw](Slides: https://docs.google.com/presentation/d/1QOR3G1yK8VtdbQzb-uj9GV_Qw1xTKRSrjwdtOpB1jbQ/edit#slide=id.g7281f88bba_0_3)
 
 **Note:** Coordinators, please add your topic to the slides. We have prepared already a template slide for each topic
 
