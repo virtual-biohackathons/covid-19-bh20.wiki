@@ -25,5 +25,5 @@ Josiah: After some debate, I decided to create a second project for a [[Pangenom
 * Saeed Omidi (maybe)
 * René Xavier
 * [Knut Rand](https://github.com/knutdrand)
-* Andrea Guarracino
-* Flavia Villani
+* [Andrea Guarracino](http://bioinformationx.com/index.php/profile/?smid=1065)
+* [Flavia Villani](https://github.com/Flavia95)
