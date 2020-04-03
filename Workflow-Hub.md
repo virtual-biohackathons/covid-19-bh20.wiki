@@ -39,6 +39,7 @@ Desired (one or more):
 * Frederik Coppens-
 * Alban Gaignard 
 * Ignacio Eguinoa
+* Vahid Kiani
 
 _Anyone welcome! Add yourself above and join the [biohackathon mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon)_
 
