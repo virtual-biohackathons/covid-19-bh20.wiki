@@ -22,7 +22,7 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 - [Wikidata:WikiProject COVID-19](https://www.wikidata.org/wiki/Wikidata:WikiProject_COVID-19) and its [Discussion Page](https://www.wikidata.org/wiki/Wikidata_talk:WikiProject_COVID-19)
 
 ## Participants
-* * Andra Waagmeester (coordinator) 
+* Andra Waagmeester (coordinator) 
 * Egon Willighagen
 * Hilmar Lapp
 * Jose Emilio Labra Gayo
