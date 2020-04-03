@@ -2,7 +2,7 @@ There is a slack channel for this theme/topic, #kgs. Before the Hack we will hav
 
 # **Projects**
 
-### KG-COVID-19 Project
+## KG-COVID-19 Project
 Knowledge Graphs for Covid-19 resoruces. This topic/theme is generic; it is about developing and deploying KGs that bring together covid-19 related information. Under this there may be several projects. 
 
 Github repo:
@@ -11,7 +11,7 @@ Github repo:
 Sources of data:
 - [issue tracker](https://github.com/Knowledge-Graph-Hub/kg-covid-19/issues?q=is%3Aopen+is%3Aissue+label%3A%22new+data+source%22) contains a list of data to be extracted and transformed 
 
-## Participants
+### Participants
 
 * [Peter Robinson](https://github.com/pnrobinson)
 * [Marcin Joachimiak](https://github.com/realmarcin)
@@ -23,9 +23,11 @@ Sources of data:
 * [Keywan Hassani-Pak](https://github.com/keywanhp) 
 * [Joseph Hearnshaw](https://github.com/josephhearnshaw)
 
-### Covid Literature Faceted Browsing 
+## Covid Literature Faceted Browsing 
  
 we will use an existing data set, annotated with ontologies, and load it into neo4j. then we will build the corresponding UI. before the hacking we need to define the UX that we want to support over the UI. this means that before the hack we will host a webinar with those interested in working in this topic and plan accordingly. 
+
+### Participants
 
 - Participants/responsible: alexgarciac@gmail.com
 - Participants: [Trish Whetzel](https://github.com/twhetzel) [Ali Haider Bangash](https://github.com/hhaider15)
