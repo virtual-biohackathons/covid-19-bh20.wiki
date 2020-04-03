@@ -33,7 +33,7 @@
 * Virtual Screening # htvs
 * Tracking #tracking
 * Covid 19 Phylogeny #phylogeny
-* Annotations on Structures
+* Annotations on Structures #annotations-on-structures
 * Translation #translation
 * Web Development
 * Serratus: Deep homology search for Coronaviridae #serratus
@@ -87,7 +87,7 @@
 * Virtual Screening # htvs
 * Tracking #tracking
 * Covid 19 Phylogeny #phylogeny
-* Annotations on Structures
+* Annotations on Structures #annotations-on-structures 
 * Translation #translation
 * Web Development
 * Serratus: Deep homology search for Coronaviridae #serratus
@@ -119,7 +119,7 @@
 * Virtual Screening # htvs
 * Tracking #tracking
 * Covid 19 Phylogeny #phylogeny
-* Annotations on Structures
+* Annotations on Structures #annotations-on-structures 
 * Translation #translation
 * Web Development
 * Serratus: Deep homology search for Coronaviridae #serratus
