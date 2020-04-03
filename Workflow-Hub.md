@@ -36,7 +36,7 @@ Desired (one or more):
 * Alan Williams
 * Leyla Garcia
 * Dan Fornika ([GitHub](https://github.com/dfornika), [Twitter](https://twitter.com/dfornika), Genomics Specialist @ [BCCDC Public Health Laboratory](http://www.bccdc.ca/our-services/service-areas/bccdc-public-health-laboratory))
-* Frederik Coppens
+* Frederik Coppens-
 * Alban Gaignard 
 * Ignacio Eguinoa
 
@@ -46,10 +46,16 @@ _Anyone welcome! Add yourself above and join the [biohackathon mailing list](htt
 
 The communication will be the same as for [Workflow Hub](https://about.workflowhub.eu/) community calls, just more frequent.
 
-* Slack: `#workflows` on [seek4science.slack.com](https://join.slack.com/t/seek4science/shared_invite/zt-csqh94qb-kf~kFbZxuHl1Hpxhbc8avw)
-* Zoom telcon details <https://docs.google.com/document/d/140QltsC2hPjdTue6COn0w-zo7TYgb68TGW-72SQqWBA/edit#> (time provisionally daily 10:00 BST, may move to cater for Americas)
+* **Slack**: `#workflows` on [seek4science.slack.com](https://join.slack.com/t/seek4science/shared_invite/zt-csqh94qb-kf~kFbZxuHl1Hpxhbc8avw)
+* Daily stand-up calls:
+  * **Morning**: 09:00 BST / 10:00 CEST  _roll call, task prioritizing_
+  * **Afternoon**: 16:00 BST / 17:00 CEST  _wrap-up and next steps_
+  * **Call details and agenda**: <https://s.apache.org/workflowhub-biohackathon2020>
+  * **Kick-off: Monday 2020-04-06 09:00 BST / 10:00 CEST
+  * **Final call**: Thursday 2020-04-09 16:00 BST / 17:00 CEST
+    * (Good Friday bank holiday in many countries)
 
-## Tasks
+## Tasksroll call, task prioritizing_
 
 * Register domain name **Done**
   * Shows `COVID-19` programme view of WorkflowHub
