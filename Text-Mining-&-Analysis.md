@@ -20,8 +20,7 @@ Rich analyses shall be done, explanatory visualizations & dashboard shall be mad
 * Identification of symptoms on Twitter users - Quantify how many users are claiming symptoms. 
 * Identification of potential persons that have recovered - We only know the number of people that recover from hospitals, what about outside of them? Are people talking about this on Twitter? 
 * Sentiment analysis towards particular regulations such as social distancing measures - How are these measures perceived over time in the Twitter space.   
-
-### Characterize the information/misinformation around potential COVID-19 treatments using Twitter data
+* Characterize the information/misinformation around potential COVID-19 treatments using Twitter data
 
 # Communication
 ### Join [the Slack workspace](https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-cuur40oj-wdrVz50NocwVrH7vgKTdPg) & head on to to 'text-mining-and-analysis' channel. _It shall be fun._
