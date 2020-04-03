@@ -24,7 +24,7 @@ Coming.
 
 ### FAIRify (add metadata, identifiers, etc) reproducible research
 
-For instance describe/package as an [RO-Crate](https://w3id.org/ro/crate/):
+For instance describe/package as an [RO-Crate](https://w3id.org/ro/crate/):  (MDW: note that I have spoken with the RO Crate team, and they think the use of LDP as the container system for Crates would be a good idea.  that's what I plan to do...)
 
 * https://doi.org/10.26434/chemrxiv.11871402.v4
 * https://github.com/galaxyproject/SARS-CoV-2
