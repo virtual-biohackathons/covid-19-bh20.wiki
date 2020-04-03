@@ -16,6 +16,7 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 * model for antibodies
 
 ### Data donations/imports
+* [A FHIR RDF dataset for COVID-19 research](https://lists.w3.org/Archives/Public/public-semweb-lifesci/2020Mar/0017)
 
 ### Reuse/Visualizations and analysis
 * better Scholia visualization of relevant data
