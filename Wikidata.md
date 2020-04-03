@@ -10,16 +10,16 @@ SARS-CoV-2 and COVID-19.
 
 Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-19](https://www.wikidata.org/wiki/Wikidata:WikiProject_COVID-19) page):
 
-* Schema modelling
-** better Wikidata model for clinical trials
-** work on properties of clinical trials databases outside clinicaltrials.gov
-** model for antibodies
+### Schema modelling
+* better Wikidata model for clinical trials
+* work on properties of clinical trials databases outside clinicaltrials.gov
+* model for antibodies
 
-* Data donations/imports
+### Data donations/imports
 
-* Reuse/Visualizations and analysis
-** better Scholia visualization of relevant data
-** tools for faster, more efficient annotation with research papers with "main subject"
+### Reuse/Visualizations and analysis
+* better Scholia visualization of relevant data
+* tools for faster, more efficient annotation with research papers with "main subject"
 
 
 ## Communication
