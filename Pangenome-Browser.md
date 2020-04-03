@@ -19,6 +19,10 @@ Extensive Documentation is available through [graphgenome.org](graphgenome.org) 
     * Most issues are on the [Schematize browser](https://github.com/graph-genome/Schematize/issues)
 * Deploy and local installation: Toshiyuki has created a [pipeline](https://github.com/graph-genome/pipeline) which checkout the latest versions of our repo. This is the best option to start with. User-friendly installation is one of our development goals.
 
+## Overview
+![PangenomeBrowserOverview (1)](https://user-images.githubusercontent.com/10184961/78369620-c574e180-75c5-11ea-8e4b-3964697d0d32.png)
+If you want to add comments please go to [PangenomeBrowserOverview](https://drive.google.com/file/d/16rgcXQqVTGk0rZK0fSow-sPzgVxpE3z4/view?usp=sharing) which is more interactive, too.
+
 ## Computational Resources
 [Sven Nahnsen](https://uni-tuebingen.de/forschung/forschungsinfrastruktur/zentrum-fuer-quantitative-biologie-qbic/team0/dr-sven-nahnsen/) and Simon Heumos from the [Quantitative Biology Center](https://uni-tuebingen.de/en/research/research-infrastructure/quantitative-biology-center-qbic/) were able to acquire [deNBI Cloud](https://www.denbi.de/cloud) resources for our project and hackathon.
 The [deNBI Cloud](https://www.denbi.de/cloud) currently provides one VM of 28 cores, 64GB RAM and 1TB storage for our `COVID19 Pangenome Visualization`. The deNBI cloud [covid-19-resources](https://cloud.denbi.de/covid-19-resources/) lists us as one of the available resources to fight COVID19.
