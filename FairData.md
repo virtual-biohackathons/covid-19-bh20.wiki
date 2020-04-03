@@ -29,6 +29,11 @@ For instance describe/package as an [RO-Crate](https://w3id.org/ro/crate/):  (MD
 * https://doi.org/10.26434/chemrxiv.11871402.v4
 * https://github.com/galaxyproject/SARS-CoV-2
 
+### Accumulate missing properties
+
+Set up a Wiki page where people can deposit any properties/classes that are currently missing from existing ontologies.  We could then contact appropriate vocabulary providers and try to have these added.
+
+
 ### Workflow Hub - registering COVID-19 workflows as FAIR
 
 
