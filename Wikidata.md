@@ -1,4 +1,4 @@
-# Wikidata
+# Wikidata & Wikibase
 
 Wikidata is an umbrella term. It points to (1) the public knowledge graph aligned Wikipedia, (2) the larger community that curates this knowledge graph, (3) the underlying Wikibase, which is the infrastructure upon which the platform runs and (4) the different tools that feed on the data added to the platform. 
 
