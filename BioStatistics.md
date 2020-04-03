@@ -36,3 +36,4 @@ Any new resources you might have in mind, please add them there directly.
 * [Gonzalo Colmenarejo](https://github.com/gcolmenarejo/)
 * [Thanasis Vergoulis](https://github.com/vergoulis)
 * [Kostis Zagganas] (https://github.com/zagganas)
+* [Laura Zaragoza Infante](https://github.com/laurazara)
