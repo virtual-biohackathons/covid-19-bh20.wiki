@@ -68,4 +68,4 @@ Pre-prints (1021 bioRxiv and medRxiv articles screened 31st March 2020)
 * [Brett Pickett](https://github.com/bpickett)
 * [Zarrin Basharat](https://github.com/ZarrinBasharat)
 * [Carlos Ruiz](https://github.com/yocra3)
-* [Rita Rebollo]
+* Rita Rebollo
