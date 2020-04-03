@@ -116,3 +116,4 @@ Fork from https://github.com/galaxyproject/SARS-CoV-2.
 - [Sara Monzón](https://github.com/BU-ISCIII)
 - [Harshil Patel](https://github.com/drpatelh)
 - Michael Crusoe (coordinator)
+- Marta Pozuelo 
