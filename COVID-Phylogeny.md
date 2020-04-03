@@ -36,3 +36,4 @@ As for technical implementation, it would make sense to implement this as a reru
 * [Tomas Masson](https://github.com/tomasMasson)
 * [Mario Rubio](https://github.com/mrubio-chavarria)
 * [Haruo Suzuki](https://github.com/haruosuz)
+* [Festus Nyasimi](https://github.com/Fnyasimi)
