@@ -14,6 +14,8 @@ Note: when logged in to github you should be able to edit these pages
 3. Example of a [deliverable](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/PublicSequenceResource)
 4. Attribution and [mini-publications](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Attribution-and-mini-publications)
 5. Getting [organised](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/GettingOrganised)
+6. [Kickoff meeting, Sunday 5th of April, 2020](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/kickoff) (5:00am PDT, 6:00am MDT, 7:00am SAPST, 8:00am EDT, 9:00am BT, 12:00pm GMT, 1:00pm BST, 2:00pm CEST, 3:00pm EEST, 5:00pm PST, 5:30pm IST, 7:00pm IT, 8:00pm SST, 9:00pm JST, 11:00pm AEDT, Sat 04-04 1:00am NZDT)
+
 
 
 # Code of Conduct (CoC)
