@@ -1,10 +1,10 @@
 # Wikidata
 
-Wikidata here is short for the community, not just the database itself, but also involves all the tools
-around it, such as [Scholia](https://tools.wmflabs.org/scholia/).
+Wikidata is an umbrella term. It points to (1) the public knowledge graph aligned Wikipedia, (2) the larger community that curates this knowledge graph, (3) the underlying Wikibase, which is the infrastructure upon which the platform runs and (4) the different tools that feed on the data added to the platform. 
 
 Wikidata is a node in the Linked Open Data cloud. It has a rich model of statements, which are not unlike nanopublications. A key interoperability layer is the RDF export, allowing SPARQL queries. The data is licenced/waived under CCZero, and trivial to integrate. It already is has a lot of information about
 SARS-CoV-2 and COVID-19.
+Wikibase is the underlying platform upon which Wikidata runs. This platform is also available as a docker image or a github-like system wbstack.com
 
 ## Goals
 
