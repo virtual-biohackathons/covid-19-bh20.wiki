@@ -39,3 +39,4 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 * Noushin Nabavi
 * Alejandro González Hevia
 * Maarten Trekels
+* Jasper Koehorst
