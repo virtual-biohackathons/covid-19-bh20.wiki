@@ -30,7 +30,7 @@ We will provide an interface to display annotations in a similar fashion as done
 - [Jan T Kim](https://github.com/jttkim) -- experience in various bioinformatics and related areas but not a molecular modeller, but a [toy project](https://github.com/jttkim/covid19) to warm myself up ended up related to the "Annotation of Structures" topic, I think; please comment
 - [Janani Durairaj](https://git.wageningenur.nl/durai001) (PhD student in structural bioinformatics; experience with protein modelling, structure alignment, and machine learning. Advanced in Python programming.)
 - [Mehmet Akdel](https://gitlab.com/akdel) (PhD student in Bioinformatics; experience in algorithm development and protein structure alignment. Advanced in Python programming.)
-
+- [Didier Barradas](https://github.com/D-Barradas) (PhD in biomedicine, experienced in structural biology specially on protein-protein interactions, I know machine learning, some deep learning, python programmer )
 ## Context
 
 Protein structure predictions of SARS-CoV-2 have already proven useful to several research projects. To list a few examples which used our models:
