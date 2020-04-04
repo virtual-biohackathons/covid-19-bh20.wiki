@@ -27,6 +27,7 @@ Sources of data:
 * [Vida Ravanmehr](https://github.com/vidarmehr)
 * [Keywan Hassani-Pak](https://github.com/keywanhp) 
 * [Joseph Hearnshaw](https://github.com/josephhearnshaw)
+* [Marco Brandizi](https://github.com/marco-brandizi)
 
 ## Covid Literature Faceted Browsing 
  
