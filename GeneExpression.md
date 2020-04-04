@@ -74,3 +74,4 @@ Pre-prints (1021 bioRxiv and medRxiv articles screened 31st March 2020)
 * [Carlos Ruiz](https://github.com/yocra3)
 * Rita Rebollo
 * [Núria Queralt Rosinach](https://github.com/NuriaQueralt) (interested)
+* [Olaitan I. Awe](https://github.com/laitanawe)
