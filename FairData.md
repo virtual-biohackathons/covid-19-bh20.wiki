@@ -31,6 +31,8 @@ For instance describe/package as an [RO-Crate](https://w3id.org/ro/crate/):  (MD
 
 ### Details on the Linked Data Platform server
 
+*_NOTE: I am looking for someone who knows how to configure Virtuoso for HTTPS... thanks!_*
+
 I have created a Linked Data Platform endpoint on my institutional server in Madrid for us to use for back-end storage.  It uses [Virtuoso's LDP implementation](https://hub.docker.com/r/markw/ldp_server) (so we get SPARQL over the Linked Data submitted to that server):
 
   - https://w3id.org/FAIR_Training_LDP/DAV/coronavirus/  (note the trailing slash!)
