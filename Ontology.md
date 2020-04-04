@@ -11,7 +11,7 @@ Update ontologies with COVID-19 and CoV related concepts to make knowledge machi
 * Domain experts
 * Curation
 * Semantics: OWL, Description Logics
-* Linkeddata
+* Data modeling and Linkeddata
 
 # Collaborations
 * Text mining and analysis
