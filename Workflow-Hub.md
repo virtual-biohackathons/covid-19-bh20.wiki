@@ -40,6 +40,7 @@ Desired (one or more):
 * Alban Gaignard 
 * Ignacio Eguinoa
 * Vahid Kiani
+* Bert Droesbeke
 * Hervé Ménager
 
 _Anyone welcome! Add yourself above and join the [biohackathon mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon)_
