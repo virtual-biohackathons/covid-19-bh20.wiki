@@ -22,7 +22,7 @@
 * Ontology #ontology
 * Pangenome #pangenome
 * Pangenome Browser #pangenome_browser
-* Workflows #workflows
+* Workflows #workflows ([Michael Heuer](https://github.com/heuermh))
 * Workflow Hub
 * Machine Learning #machinelearning
 * Knowledge Graph / Knowledge Graphs for COVID-19 # kgs
