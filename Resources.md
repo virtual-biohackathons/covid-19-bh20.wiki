@@ -94,7 +94,12 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 ## Cloud computing
 
-* OpenStack(?)
+* OpenStack
+  * ELIXIR nodes offer OpenStack services for research. For access request & other queries please join  `#elixir-resources`slack [channel](https://join.slack.com/share/I0113JB2P9Q/tHQPzqdxPXJjPpAcRrNJxwt5/enQtMTAzNzYyMzA5MTMzMC1jYmI1MTkzNGQ2ZTZiMTExZjhmYTQzNGMyNDllOWYwOTAyZDllNmEyNTkwNGM1NTE5NTllNDVkMzljMmY4ZWM1)
+
+* Kubernetes/OKD
+  * ELIXIR nodes offer K8s & OKD services for research. For access request & other queries please join  `#elixir-resources`slack [channel](https://join.slack.com/share/I0113JB2P9Q/tHQPzqdxPXJjPpAcRrNJxwt5/enQtMTAzNzYyMzA5MTMzMC1jYmI1MTkzNGQ2ZTZiMTExZjhmYTQzNGMyNDllOWYwOTAyZDllNmEyNTkwNGM1NTE5NTllNDVkMzljMmY4ZWM1)
+
 * Google Cloud Platform(?)
 
 ## HPC and supercomputing
