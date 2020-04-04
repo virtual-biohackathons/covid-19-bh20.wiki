@@ -39,3 +39,4 @@ Any new resources you might have in mind, please add them there directly.
 * [Laura Zaragoza Infante](https://github.com/laurazara)
 * [Festus Nyasimi](https://github.com/Fnyasimi)
 * [Nikolaos Pechlivanis](https://github.com/nikopech)
+* [Maria Tsagiopoulou](https://github.com/MariaTsayo)
