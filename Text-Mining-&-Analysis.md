@@ -40,3 +40,4 @@ Contribution with annotation datasets is completely open, and all the contribute
 * [Thanasis Vergoulis](https://github.com/vergoulis)
 * [Ramya Tekumalla](https://github.com/tramya28)
 * [Jin-Dong Kim](https://github.com/jdkim/) - Collaborative Covid-19 literature annotation @ PubAnnotation
+* [Noushin Nabavi](https://github.com/NoushinN]
