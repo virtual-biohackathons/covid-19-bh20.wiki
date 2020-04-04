@@ -29,6 +29,43 @@ For instance describe/package as an [RO-Crate](https://w3id.org/ro/crate/):  (MD
 * https://doi.org/10.26434/chemrxiv.11871402.v4
 * https://github.com/galaxyproject/SARS-CoV-2
 
+### Details on the Linked Data Platform server
+
+I have created a Linked Data Platform endpoint on my institutional server in Madrid for us to use for back-end storage.  It uses [Virtuoso's LDP implementation](https://hub.docker.com/r/markw/ldp_server) (so we get SPARQL over the Linked Data submitted to that server):
+
+  - https://w3id.org/FAIR_Training_LDP/DAV/coronavirus/  (note the trailing slash!)
+
+  - For GET operations, you need no un/pw
+
+  - For POST and PUT operations your username is hackathon and pw is b**hac****on   
+
+  - The endpoint for PUT/POST operations is: http://ldp.cbgp.upm.es:8890/DAV/coronavirus/   
+
+There is NOTHING on that server that is in any way valuable - it is entirely used for FAIR training - so we can make as many mistakes as we need to and I can wipe the DB and start again if necessary.  Alternately, you can download the image linked above, and run it on localhost for your tests.
+
+Please be "good citizens" and start by creating a sub-container inside of the /coronavirus/ container where you can store your information.  Please remember that LDP Containers have a trailing slash!  I believe that the Virtuoso implementation of LDP can ingest both Turtle and JSON-LD for the purposes of SPARQL, but I have only ever tried Turtle so I cannot promise the latter.  The SPARQL endpoint is:  https://w3id.org/FAIR_Training_LDP/sparql
+
+Typical Interaction:
+
+To create your "home" Container:  
+Create a file "container.ttl" that contains a small piece of turtle:
+
+`
+  @prefix ldp: <http://www.w3.org/ns/ldp#> . 
+  <> a ldp:Container.
+`
+
+To upload this to the server:
+
+` curl -v -H "Accept: text/turtle" -H "Content-type: text/turtle" -u hackathon:********** --data-binary @container.ttl -H "Slug: myProjectName" http://ldp.cbgp.upm.es:8890/DAV/coronavirus/ `
+
+(note that the trailing slash is required for containers! If you miss it, you will get a 301 redirect)
+
+To create an ldp:Resource, the RDF should have the rdf:type ldp:Resource .
+
+For more complex interactions, see the options in the HTTP headers.
+
+
 ### Accumulate missing properties
 
 Set up a Wiki page where people can deposit any properties/classes that are currently missing from existing ontologies.  We could then contact appropriate vocabulary providers and try to have these added.
