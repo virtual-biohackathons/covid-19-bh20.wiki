@@ -7,11 +7,17 @@ Update ontologies with COVID-19 and CoV related concepts to make knowledge machi
 * Robert Hoehndorf
 * Núria Queralt Rosinach
 
+# Aims
+* Update relevant biomedical ontologies
+
 # Skills
 * Domain experts
 * Curation
-* Semantics: OWL, Description Logics
+* Semantics: OBO, OWL, Description Logics
 * Data modeling and Linkeddata
+
+# Outcomes
+* New explicit and formal specifications of concepts related to COVID-19
 
 # Collaborations
 * Text mining and analysis
