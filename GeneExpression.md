@@ -3,6 +3,10 @@ Available public gene expression data for COVID-19.
 
 - [Search NCBI Gene Expression Omnibus by `COVID-19`](https://www.ncbi.nlm.nih.gov/gds/?term=COVID-19)
 
+SARS-CoV-2 Genome Browser
+
+- [SARS-CoV-2 genome browser](http://genome.ucsc.edu/goldenPath/newsarch.html#040320)
+
 
 ## Interesting Bibliography to take into account (Including pre-prints, feel free to complete the list):
 
@@ -69,3 +73,4 @@ Pre-prints (1021 bioRxiv and medRxiv articles screened 31st March 2020)
 * [Zarrin Basharat](https://github.com/ZarrinBasharat)
 * [Carlos Ruiz](https://github.com/yocra3)
 * Rita Rebollo
+* [Núria Queralt Rosinach](https://github.com/NuriaQueralt) (interested)
