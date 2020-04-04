@@ -49,6 +49,7 @@ Please be helpful, considerate, friendly, and respectful towards all other parti
 * [Gene Expression](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/GeneExpression)
 * [Home Learning](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Home-Learning)
 * [BioHackrXiv](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/BioHackrXiv)
+* [Improving sharing of SARS-CoV-2 genome sequence data](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/GenomeSharing)
 
 # Major deliverables
 
