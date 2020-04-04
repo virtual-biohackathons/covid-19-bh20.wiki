@@ -7,6 +7,7 @@ Bioinformatics in general, NGS analysis (bulk, viral, sRNA, scRNA), Biostatistic
 
 # Deliverables
 _Biological:_ Perform a global RNA-Seq analysis with SARS-CoV-2 infected datasets to search for new candidate genes for testing experimentally
+
 _Methodological:_ Create a packaged reproducible pipeline in Dockers to help scientists to easily treat their RNA-Seq data and for us if any new dataset comes out
 
 # Workflow
