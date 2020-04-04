@@ -27,3 +27,4 @@ Josiah: After some debate, I decided to create a second project for a [[Pangenom
 * [Knut Rand](https://github.com/knutdrand)
 * [Andrea Guarracino](http://bioinformationx.com/index.php/profile/?smid=1065)
 * [Flavia Villani](https://github.com/Flavia95)
+* [Artem Tarasov](https://github.com/lomereiter)
