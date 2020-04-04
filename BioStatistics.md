@@ -21,8 +21,9 @@ Any new resources you might have in mind, please add them there directly.
 
 ## Participants
 
+* [Fotis Psomopoulos](https://github.com/fpsom) (coordinating, until someone else comes forward)
+* [Janne Solanpää](https://github.com/solanpaa) (co-coordinating?)
 * [JJ Merelo](https://github.com/JJ)
-* [Fotis Psomopoulos](https://github.com/fpsom)
 * [Bonface Munyoki](https://github.com/BonfaceKilz/)
 * [Felizitas Eichner](https://github.com/Feli-Anna)
 * [Noushin Nabavi](https://github.com/NoushinN)
@@ -31,7 +32,6 @@ Any new resources you might have in mind, please add them there directly.
 * [Arvon Clemons II](https://github.com/clemonsa)
 * [Saeed Omidi](https://github.com/omidi)
 * [Paul Lassmann-Klee](https://github.com/goliatl)
-* [Janne Solanpää](https://github.com/solanpaa)
 * [Sara Vilella](https://github.com/saravilella)
 * [Gonzalo Colmenarejo](https://github.com/gcolmenarejo/)
 * [Thanasis Vergoulis](https://github.com/vergoulis)
