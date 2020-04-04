@@ -14,7 +14,7 @@ Update ontologies with COVID-19 and CoV related concepts to make knowledge machi
 * Linkeddata
 
 # Collaborations
-* Text mining
+* Text mining and analysis
 * Knowledge graphs
 * Machine learning
 * FAIRDATA
@@ -39,4 +39,4 @@ Update ontologies with COVID-19 and CoV related concepts to make knowledge machi
 
 # Symptom profile for COVID-19 patients
 
-* Stanford Health Care Clinical observations: [[NOTE]](https://medium.com/@nigam/an-ehr-derived-summary-of-the-presenting-symptoms-of-patients-screened-for-sars-cov-2-910ceb1b22b9) [[DATA]](https://docs.google.com/spreadsheets/d/1iZZvbv94fpZdC6XaiPosiniMOh18etSPliAXVlLLr1w/edit?usp=sharing)
+* Stanford Health Care Clinical observations: [[BLOG POST]](https://medium.com/@nigam/an-ehr-derived-summary-of-the-presenting-symptoms-of-patients-screened-for-sars-cov-2-910ceb1b22b9) [[DATA]](https://docs.google.com/spreadsheets/d/1iZZvbv94fpZdC6XaiPosiniMOh18etSPliAXVlLLr1w/edit?usp=sharing)
