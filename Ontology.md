@@ -10,4 +10,4 @@
 
 # Symptom profile for COVID-19 patients
 
-* Stanford Health Care Clinical observations: [MEDIUM NOTE](https://medium.com/@nigam/an-ehr-derived-summary-of-the-presenting-symptoms-of-patients-screened-for-sars-cov-2-910ceb1b22b9) [DATA](https://docs.google.com/spreadsheets/d/1iZZvbv94fpZdC6XaiPosiniMOh18etSPliAXVlLLr1w/edit?usp=sharing)
+* Stanford Health Care Clinical observations: [INFO](https://medium.com/@nigam/an-ehr-derived-summary-of-the-presenting-symptoms-of-patients-screened-for-sars-cov-2-910ceb1b22b9) [DATA](https://docs.google.com/spreadsheets/d/1iZZvbv94fpZdC6XaiPosiniMOh18etSPliAXVlLLr1w/edit?usp=sharing)
