@@ -43,3 +43,5 @@ Machine learning requires much computing resources, in many cases GPUs. [Kubeflo
 * [Francesco Ballesio](http://bioinformationx.com/index.php/profile/?smid=1067) PhD student in Biology (Bioinformatics)
 * [Nikolaos Pechlivanis](https://github.com/nikopech)
 * [Festus Nyasimi](https://github.com/Fnyasimi)
+* [Tasos Papadopoulos](https://github.com/Anastpap)
+* [Odysseas Platias](https://github.com/podysseas)
