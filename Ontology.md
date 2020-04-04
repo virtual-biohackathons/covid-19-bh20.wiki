@@ -1,3 +1,32 @@
+Update ontologies with COVID-19 and CoV related concepts to make knowledge machine-readable and actionable for mining, logical reasoning, etc...
+
+# Communication
+* [slack](https://virtualbiohac-xt62674.slack.com/) (#ontology)
+
+# Participants
+* Robert Hoehndorf
+* Núria Queralt Rosinach
+
+# Skills
+* Domain experts
+* Curation
+* Semantics: OWL, Description Logics
+* Linkeddata
+
+# Collaborations
+* Text mining
+* Knowledge graphs
+* Machine learning
+* FAIRDATA
+* Translation
+
+# Ideas
+
+**Idea 1** To make sure all relevant ontologies are updated (the OBO version of NCBI Taxonomy, for example, has no SARS-hCoV-2 yet, just needs a rebuilt)
+
+**Idea 2** The modelling of the case report form using ontologies, and more complex use cases such as mining + representing the co-morbidities from the mountain of hCoV-related preprints
+
+
 # Ontologies for COVID-19
 
 * [Coronavirus Infectious Disease Ontology](https://bioportal.bioontology.org/ontologies/CIDO)
