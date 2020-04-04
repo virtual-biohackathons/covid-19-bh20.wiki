@@ -34,7 +34,7 @@
 * Tracking #tracking
 * Covid 19 Phylogeny #phylogeny
 * Annotations on Structures #annotations-on-structures
-* Translation #translation
+* Translation #translation - Leyla Garcia
 * Web Development
 * Serratus: Deep homology search for Coronaviridae #serratus
 * Scientific software packaging using Debian irc://irc.debian.org/debian-med
