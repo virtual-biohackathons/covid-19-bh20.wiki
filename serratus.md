@@ -1,13 +1,19 @@
 ![Serratus Mountain, Squamish, BC. Canada](https://raw.githubusercontent.com/ababaian/serratus/master/img/serratus_logo.png)
 
-COVID-19 came out of seemingly nowhere. We will search all SRA sequence data to identify new members of the family Coronaviridae to trace the lineage of SARS-CoV-2.
+### Background
+The SARS-CoV-2 pandemic will infect millions and has already crippled the global economy. 
+
+While there is an intense research effort to sequence SARS-CoV-2 isolates to understand the evolution of the virus in real-time, our understanding of where it originated is limited by the sparse characterization of other members of the Coronaviridae family (only 53/436 CoV sp. Genomes are available).
+ 
+We are re-analyzing all RNA-sequencing data in the NCBI Short Read Archive to discover new members of Coronaviridae. Our initial focus is mammalian RNA-sequencing libraries followed by avian/vertebrate, metagenomic, and finally all 1.12M entries (5.72 petabytes).
+
+### Architecture
+![serratus-overview](https://github.com/ababaian/serratus/raw/master/img/serratus_overview.png)
 
 ### Objectives
-
-1) Create a phylogenetic tree for coronaviridae with all available sequences.
-2) Identify libraries with novel coronaviruses by searching all public data on SRA (~100 PB)
-3) Assemble putative coronaviruse genomes and return to step 1)
-
+1) Develop a workflow to detect CoV sequences rapidly from SRA RNA-seq
+2) Calculate sensitivity / specificity for detecting defined CoV and undefined CoV species in a library
+3) Optimize system architecture to maximize performance and allow massive scaling on AWS/NextFlow
 
 ### [Github page](https://github.com/ababaian/serratus)
 
@@ -15,8 +21,8 @@ We're currently building the framework for very high-efficiency (cost) skimming/
 
 ### Communication
 
-Email me ababaian {at} bccrc {dot} ca if you'd like to contribute. We will set-up a slack in the BH20 slack closer to the hackathon date. See also [Google Groups Thread](https://groups.google.com/forum/#!topic/virtual-biohackathon/iWmPqs5AtLk)
+Join the biohackathon slack channel #serratus or reach out by email
 
 ### Participants
-- [Artem Babaian](https://github.com/ababaian) (coordinator)
+- [Artem Babaian](https://github.com/ababaian)
 - [Jeff Taylor](https://github.com/jefftaylor42)
