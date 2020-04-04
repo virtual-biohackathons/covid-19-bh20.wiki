@@ -41,7 +41,7 @@ In this section we can also communicate with #htvs (Virtual Screening) as they â
 # Participants
 (Feel free to add your name)
 * [Mariana G. Ferrarini](https://github.com/mariferrarini) (coordinator)
-* [Christophe Vanderaa](https://github.com/cvanderaa) (Interested in participating)
+* [Christophe Vanderaa](https://github.com/cvanderaa)
 * [Andreas Gruber](https://github.com/ajgruber)
 * [Vanessa Aguiar-Pulido](https://vaguiarpulido.github.io/)
 * [Avantika Lal](https://github.com/avantikalal)
