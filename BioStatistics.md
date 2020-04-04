@@ -41,3 +41,4 @@ Any new resources you might have in mind, please add them there directly.
 * [Nikolaos Pechlivanis](https://github.com/nikopech)
 * [Maria Tsagiopoulou](https://github.com/MariaTsayo)
 * [Güney Işık Tombak](https://github.com/brelgaven)
+* [İlkay Civelek](https://github.com/ilkayc)
