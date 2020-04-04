@@ -24,7 +24,8 @@ Machine learning requires much computing resources, in many cases GPUs. [Kubeflo
 
 ## Participants
 
-* [Fotis Psomopoulos](https://github.com/fpsom) (coordinating, until someone else comes forward)
+* [Fotis Psomopoulos](https://github.com/fpsom) (co-coordinator)
+* Phillip Davis (co-coordinator)
 * [David Yuan](https://gitlab.ebi.ac.uk/TSI)
 * [Elizabeth Pereira](https://github.com/ejp4gf)
 * [Yachee Gupta](https://github.com/yacheegupta/)
