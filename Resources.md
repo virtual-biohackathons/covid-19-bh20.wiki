@@ -70,7 +70,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 * [COVID-19 Open Research Dataset Challenge (CORD-19)](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
 * [HackSeq](https://www.hackseq.com/rna), now to May 21
 * [We vs virus / Wir vs Virus](https://wirvsvirushackathon.org/), in German only, 20-22 March
-* [Collection of efforts in the German Medical Informatics community](https://gitlab.gwdg.de/medinfpub/medicalinformatics-covid19/)
+* [Collection of efforts in the German Medical Informatics community](https://gitlab.gwdg.de/medinfpub/medicalinformatics-covid19/), in German language only
 
 ## Literature resources
 
