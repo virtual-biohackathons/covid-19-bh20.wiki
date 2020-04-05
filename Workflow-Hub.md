@@ -81,6 +81,7 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 * Limited support for ad-hoc shell scripts
 * Register DOI per workflow? (probably after hackathon?)
 * Review Bioschemas Workflow Profile against experience (end of hackathon)
+* Upload workflows from the Gene Expression Topic
 
 ## Resources 
 * (soon) http://covid19.workflowhub.eu/
