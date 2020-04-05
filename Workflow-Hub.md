@@ -68,29 +68,41 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 * Preparation
   * Register domain name **Done**
     * Shows `COVID-19` programme view of WorkflowHub
-* Prepare pre-production Workflow Hub install
-  * nginx and Let's Encrypt SSL
-  * Prepare structure, e.g. separate _Project_ for all workflows in https://github.com/galaxyproject/SARS-CoV-2
-  * Single-sign-on with ELIXIR
-* Setup automatic, incremental backup, with offsite copies
-* Augment existing lists of [COVID-19 Workflows](Workflows)
+  * Prepare pre-production Workflow Hub install
+    * nginx and Let's Encrypt SSL
+    * Prepare structure, e.g. separate _Project_ for all workflows in https://github.com/galaxyproject/SARS-CoV-2
+    * Single-sign-on with ELIXIR
+ * Setup automatic, incremental backup, with offsite copies
+* Workflow review
+  * Augment existing lists of [COVID-19 Workflows](Workflows)
+  * Crosswalk to monitor workflow development in the Gene Expression Topic
+* Induction
+  * Workflow-RO-Crate making
+  * Workflow metadata (Bioschemas Workflow Profile)
+  * Workflow Hub current features
 * Simple register of existing workflows (direct links)
   * Galaxy workflows
   * Nextflow workflows (nf-core)
   * others?
-* Document export/deposit instructions per workflow system
-* Document deposition API using Pasteur's Nextflow examples
-* Curate existing workflows with structured RO-Crate metadata
-* Plan and test how to make per-workflow-git-repository to hold metadata
-* Register new versions in Workflow Hub (preserve IDs?)
-* Display more of metadata in WorkflowHub
-* Contribute RO-Crate metadata back to existing workflow git repos
+* Documentation
+  * Document export/deposit instructions per workflow system
+  * Document deposition API using Pasteur's Nextflow examples
+* Curation and metadata
+  * Curate existing workflows with structured RO-Crate metadata
+  * Plan and test how to make per-workflow-git-repository to hold metadata
+  * Register new versions in Workflow Hub (preserve IDs?)
+  * Display more of metadata in WorkflowHub
+  * Contribute RO-Crate metadata back to existing workflow git repos
+  * Review Bioschemas Workflow Profile against experience (end of hackathon)
 * Limited support for ad-hoc shell scripts
   * Deposit into GitHub via simple upload 
-  * Metadata curation
-* Register DOI per workflow? (probably after hackathon?)
-* Review Bioschemas Workflow Profile against experience (end of hackathon)
-* Upload workflows from the Gene Expression Topic
+  * Metadata curation and workflowisation?
+* Contributor attribution and credit 
+  * Register DOI per workflow? (probably after hackathon?)
+  * Review credit and contribution features.
+* Collections
+  * First class collection support (not just tag based search)
+  
 
 ## Resources 
 * (soon) http://covid19.workflowhub.eu/
