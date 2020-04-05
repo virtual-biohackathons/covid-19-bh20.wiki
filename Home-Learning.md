@@ -21,5 +21,5 @@
 * [Tazro Ohta](https://github.com/inutano)
 * [Victoria Dominguez Del Angel](https://github.com/vdda)
 * [Hirotaka Suetake](https://github.com/suecharo)
-* [Makoto Ikeda](https://gitgub.com/percipere)
+* [Makoto Ikeda](https://github.com/percipere)
 * [Tomoya Tanjo](https://github.com/tom-tan)
