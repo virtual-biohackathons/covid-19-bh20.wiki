@@ -30,6 +30,7 @@ We've setup a dedicated [GitHub organization here](https://github.com/covid19-bh
 * [Alexandros Dimopoulos](https://github.com/alex-dem)
 * [Tunca Dogan](https://github.com/tuncadogan)
 * [Thanasis Vergoulis](https://github.com/vergoulis)
+* [Ali Haider Bangash](https://github.com/hhaider15) Undergraduate medical student
 * [Kostis Zagganas](https://github.com/zagganas)
 * [Marco Pietrosanto](http://bioinformationx.com/index.php/profile/?smid=1063) PhD in Biology (Bioinformatics)
 * [Andrea Guarracino](http://bioinformationx.com/index.php/profile/?smid=1065) PhD student in Biology (Bioinformatics)
