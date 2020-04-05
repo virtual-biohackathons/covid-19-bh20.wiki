@@ -104,7 +104,9 @@ The curated metadata will be in a FAIR format based on [RO-Crate](https://w3id.o
 
 For details, tasks and participants, see sub-topic [Workflow Hub](Workflow-Hub).
 
-##To Be FAIRified
+-------------------------
+
+# To Be FAIRified
 
 Mark Wilkinson  @Mark Wilkinson  http://w3id.org/DAV/coronavirus/To_Be_Fairified/sampledata.zip 
 
