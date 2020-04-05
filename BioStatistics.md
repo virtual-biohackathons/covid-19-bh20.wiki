@@ -25,8 +25,8 @@ Any new resources you might have in mind, please add them there directly.
 
 ## Participants
 
-* [Fotis Psomopoulos](https://github.com/fpsom) (coordinating, until someone else comes forward)
-* [Janne Solanpää](https://github.com/solanpaa) (co-coordinating?)
+* [Fotis Psomopoulos](https://github.com/fpsom) (coordinating)
+* [Janne Solanpää](https://github.com/solanpaa) (co-coordinating)
 * [JJ Merelo](https://github.com/JJ)
 * [Bonface Munyoki](https://github.com/BonfaceKilz/)
 * [Felizitas Eichner](https://github.com/Feli-Anna)
