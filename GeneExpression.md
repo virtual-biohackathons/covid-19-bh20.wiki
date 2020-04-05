@@ -36,6 +36,8 @@ For instance, diseases such as diabetes myelitus and hypertension; other factors
 * Are there any known drugs or other factors that might regulate the expression of these selected genes?
 In this section we can also communicate with #htvs (Virtual Screening) as they “will use target binding of the crystal structure of the viral protease with potential inhibitors”, so maybe there is room for collaborating their pipeline on human proteins as well?
 
+Initial work: https://amp.pharm.mssm.edu/covid19/
+
 ## Communication channel 
 
 * https://virtualbiohac-xt62674.slack.com/ (#geneexpression)
