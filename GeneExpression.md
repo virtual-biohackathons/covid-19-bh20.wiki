@@ -42,6 +42,13 @@ Initial work: https://amp.pharm.mssm.edu/covid19/
 
 * https://virtualbiohac-xt62674.slack.com/ (#geneexpression)
 
+## Resources that might be helpful:
+
+(Please add more here!)
+
+https://github.com/NCBI-Codeathons/ViraVate
+
+
 ## Participants
 (Feel free to add your name)
 * [Mariana G. Ferrarini](https://github.com/mariferrarini) (coordinator)
