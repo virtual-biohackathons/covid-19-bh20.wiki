@@ -24,6 +24,10 @@ odgi viz -i seqs.odgi -o seqs.png -x 4000 -y 500 -R -P 5
 
 We can do the same for sequences from GISAID, but users will need authorization, and this can't be redistributed.
 
+Note that we had to add in gene sequences to provide the annotations at the bottom.
+These are just paths like any other sequences.
+They get concatenated into the input sequences given to seqwish, and aligned against the set of genomes that we're working with in a separate minimap2 step (the PAF output of that is concatenated onto the end of the PAF given to seqwish as well).
+
 ### Assembly of direct RNA sequencing
 
 Assemble [direct RNA sequencing data of SARS-CoV-2](https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA608224) from [this paper](https://www.biorxiv.org/content/10.1101/2020.03.05.976167v2) using minimap2, seqwish, odgi, and GraphAligner.
