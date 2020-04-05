@@ -31,7 +31,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195025/
 [V3 and V2](https://www.nature.com/articles/srep24883)
 
 [And in HIV-2](https://academic.oup.com/jid/article/205/1/111/875841)
-[RNA preprint](https://www.biorxiv.org/content/10.1101/2020.03.05.976167v2)
+[SARS-CoV-2 RNA preprint](https://www.biorxiv.org/content/10.1101/2020.03.05.976167v2)
+
+Update: I just emailed corresponding author for SARS-CoV-2 RNA preprint above to see if they are willing to share RNA mod loci from their run. Will update when they respond, but just FYI they're in AUS.
 
 ## Participants
 
