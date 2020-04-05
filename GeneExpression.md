@@ -41,9 +41,9 @@ For instance, diseases such as diabetes myelitus and hypertension; other factors
 * Are there any known drugs or other factors that might modulate the expression of these selected genes?
 In this section we can also communicate with #htvs (Virtual Screening) as they “will use target binding of the crystal structure of the viral protease with potential inhibitors”, so maybe there is room for collaborating their pipeline on human proteins as well?
 
-* Comparing drug response RNAseq profiles, as well as making it possible to detect chronic diseases that may arise from CoVID-19.  
-
 Initial work: https://amp.pharm.mssm.edu/covid19/
+
+* Comparing drug response RNAseq profiles, as well as making it possible to detect chronic diseases that may arise from CoVID-19.  https://github.com/NCBI-Codeathons/ViraVate
 
 ### 5. Reporting findings to electronic medical records: 
 * How do we get RNAseq findings into the hands of clinicians in both the immediate and longer (chronic disease) term?  
