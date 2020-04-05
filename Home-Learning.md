@@ -11,6 +11,12 @@
 
 * [Presentation](https://docs.google.com/presentation/d/1o9iaRSMrCBSw1Ihw54rNC4hOsYgtfxYQE82mRcrWK_g/edit?usp=sharing)
 
+## Tutorial Titles
+
+* 01. How to calculate GC-content of COVID-19
+* 02. How to compare Poly-A lengths with other viruses
+* 03. How to make phylogenetic tree of COVID-19
+
 ## Plan
 
 * Date: April 5-10 (6 days)
