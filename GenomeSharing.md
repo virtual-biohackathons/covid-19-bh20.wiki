@@ -9,4 +9,4 @@ We will support the development of an open submission process that GISAID users 
 
 ## Participants
 
-* Konrad Förstner
+* [Konrad Förstner](https://konrad.foerstner.org/) (ZB MED, Twitter: [@konradfoerstner](https://twitter.com/konradfoerstner), GitHub: [konrad](https://github.com/konrad))
