@@ -7,6 +7,10 @@
 
 * Create [a home learning material](https://github.com/pitagora-network/home-learning) for bioinformatics beginners
 
+## Links
+
+* [Presentation](https://docs.google.com/presentation/d/1o9iaRSMrCBSw1Ihw54rNC4hOsYgtfxYQE82mRcrWK_g/edit?usp=sharing)
+
 ## Plan
 
 * Date: April 5-10 (6 days)
