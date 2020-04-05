@@ -72,7 +72,7 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
     * nginx and Let's Encrypt SSL
     * Prepare structure, e.g. separate _Project_ for all workflows in https://github.com/galaxyproject/SARS-CoV-2
     * Single-sign-on with ELIXIR
- * Setup automatic, incremental backup, with offsite copies
+  * Setup automatic, incremental backup, with offsite copies
 * Workflow review
   * Augment existing lists of [COVID-19 Workflows](Workflows)
   * Crosswalk to monitor workflow development in the Gene Expression Topic
