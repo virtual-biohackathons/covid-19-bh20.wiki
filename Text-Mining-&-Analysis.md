@@ -28,6 +28,7 @@ Breaking down the 'tasks' of [COVID-19 Open Research Dataset Challenge (CORD-19)
 Since the LitCovid (by NCBI) and the CORD-19 (by Allen Institute for AI) datasets were released, many groups are producing and releasing annotations to the data set. We have setup an environment to collect and integrate those annotation datasets at PubAnnotation, a public repository of literature annotation, and are organizing collaborative annotation to the literature datasets of Covid-19.
 Production and collection of various annotation datasets is ongoing, and we are aiming at releasing a meaning amount of rich annotations in the end of the hackathon.
 Contribution with annotation datasets is completely open, and all the contributed annotation datasets will become immediately integrated and accessible, in various ways, including search, visualization, and fine-grained access.
+* Presentation : [Google Slides](https://docs.google.com/presentation/d/12RL8zO0d5ArdGsXDGqf-L4I8yZo158fU1iHEWjOAIVc/edit?usp=sharing)
 * LivCovid : [Home](https://www.ncbi.nlm.nih.gov/research/coronavirus/) | [PubAnnotation](http://pubannotation.org/collections/LitCovid)
 * CORD-19 : [Home](https://pages.semanticscholar.org/coronavirus-research) | [PubAnnotation](http://pubannotation.org/collections/CORD-19)
 
