@@ -42,6 +42,7 @@ Desired (one or more):
 * Vahid Kiani
 * Bert Droesbeke
 * Hervé Ménager
+* José Mª Fernández
 
 _Anyone welcome! Add yourself above and join the [biohackathon mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon)_
 
