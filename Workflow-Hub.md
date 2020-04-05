@@ -65,8 +65,9 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 
 ## Tasksroll call, task prioritizing_
 
-* Register domain name **Done**
-  * Shows `COVID-19` programme view of WorkflowHub
+* Preparation
+  * Register domain name **Done**
+    * Shows `COVID-19` programme view of WorkflowHub
 * Prepare pre-production Workflow Hub install
   * nginx and Let's Encrypt SSL
   * Prepare structure, e.g. separate _Project_ for all workflows in https://github.com/galaxyproject/SARS-CoV-2
