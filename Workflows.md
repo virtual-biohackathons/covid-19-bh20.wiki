@@ -4,7 +4,7 @@ Welcome to the Workflows group!  We are seeking folks with experience in Nextflo
 
 Please first edit this Wiki page and add your contact information below.
 
-Note: in addition to the [Code of Conduct (Coc)](https://github.com/virtual-biohackathons/covid-19-bh20/wiki#code-of-conduct-coc) which applies to the Virtual BioHackathon, the [nf-core](https://nf-co.re/) community also uses a separate Contributor Covenant [Code of Conduct](https://github.com/nf-core/tools/blob/master/CODE_OF_CONDUCT.md).
+Note: in addition to the [Code of Conduct (CoC)](https://github.com/virtual-biohackathons/covid-19-bh20/wiki#code-of-conduct-coc) which applies to the Virtual BioHackathon, the [nf-core](https://nf-co.re/) community also uses a separate Contributor Covenant [Code of Conduct](https://github.com/nf-core/tools/blob/master/CODE_OF_CONDUCT.md).
 
 ## Communication:
 
