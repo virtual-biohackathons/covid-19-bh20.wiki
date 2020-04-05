@@ -17,3 +17,4 @@
 ## Participants
 
 * [Pitagora Network](https://github.com/pitagora-network)
+  * Ryota Yamanaka
