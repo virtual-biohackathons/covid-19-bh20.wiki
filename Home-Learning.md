@@ -13,7 +13,7 @@
 
 ## Tutorial Titles
 
-1. How to calculate GC-content of COVID-19
+1. [How to calculate GC-content of COVID-19](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7)
 1. How to compare Poly-A lengths with other viruses
 1. How to make phylogenetic tree of COVID-19
 
