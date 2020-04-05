@@ -1,5 +1,8 @@
 Creating SEIR, infection, deducing the impact of policies (or lack thereof) on infection data, prediction of future states, statistical inference from published data...
 
+## Project Home
+[GitHub Repo](https://github.com/orgs/covid19-bh-biostats/)
+
 ## Communication
 
 There is a #biostats channel on the Slack group (check out the virtual-biohackathon@googlegroups.com group for the invitation link). During the BioHackathon, we'll update this section.
@@ -10,7 +13,7 @@ We've setup a dedicated [GitHub organization here](https://github.com/covid19-bh
 ### Coordination calls
 
 - 1st e-meeting Sunday, April 5th @ 16:00 CEST, using zoom. Registration link [here](https://zoom.us/meeting/register/uZclfu-hqjwjenhvRFaf9JRf6UMU8_SpFQ) - in order to get the connection details. Feel free to ping Fotis or Janne on the slack channel if there are any issues connecting. For live notes/minutes, check the [HackMD link here](https://hackmd.io/@fpsom/covid-19-bh-biostats).
-- 2nd e-meeting Monday, April 6th @ 15:00 CEST, using zoom. Registration link [here]
+- 2nd e-meeting Monday, April 6th @ 15:00 CEST, using zoom. Registration link [here](https://zoom.us/meeting/register/v5ckd-urrz4pWRzNh5vlRFTFC9kRh9D_ZQ). This will be our second, brief (~30') BioStats call. The agenda will be to review the tasks and subtasks listed [here](https://github.com/orgs/covid19-bh-biostats/projects/1).
 
 ## Resources
 
