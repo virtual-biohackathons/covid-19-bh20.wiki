@@ -24,3 +24,4 @@ This will mitigate concerns about credit which have fostered the development of 
 ## Participants
 
 * [Konrad Förstner](https://konrad.foerstner.org/) (ZB MED, Twitter: [@konradfoerstner](https://twitter.com/konradfoerstner), GitHub: [konrad](https://github.com/konrad))
+* [Erik Garrison](http://hypervolu.me/~erik/erik_garrison.html) (UCSC, based in Italy, [@erikgarrison](https://twitter.com/erikgarrison), GitHub: [ekg](https://github.com/ekg)
