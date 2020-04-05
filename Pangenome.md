@@ -41,3 +41,4 @@ Being able to see these loci in the context of each other, as well as the CoVID 
 * [Flavia Villani](https://github.com/Flavia95)
 * [Artem Tarasov](https://github.com/lomereiter)
 * [Ben Busby](https://github.com/dcgenomics)
+* [Alex Gener](https://github.com/GenerGener)
