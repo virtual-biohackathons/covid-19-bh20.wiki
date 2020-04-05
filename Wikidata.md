@@ -40,4 +40,4 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 * Alejandro González Hevia
 * Maarten Trekels
 * Jasper Koehorst
-* [Konrad Förstner](https://konrad.foerstner.org/) ([@konradfoerstner](https://twitter.com/konradfoerstner), [konrad](https://github.com/konrad))
+* [Konrad Förstner](https://konrad.foerstner.org/) (ZB MED, Twitter: [@konradfoerstner](https://twitter.com/konradfoerstner), GitHub: [konrad](https://github.com/konrad))
