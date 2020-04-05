@@ -1,10 +1,32 @@
+## Welcome!
+
+Welcome to the Workflows group!  We are seeking folks with experience in Nextflow, CWL, Galaxy, Bioconda, workflows in general, and viral genome analysis; but anyone with interest at any experience level is also welcome!
+
+Please first edit this Wiki page and add your contact information below.
+
+Note: in addition to the [Code of Conduct (Coc)](https://github.com/virtual-biohackathons/covid-19-bh20/wiki#code-of-conduct-coc) which applies to the Virtual BioHackathon, the [nf-core](https://nf-co.re/) community also uses a separate Contributor Covenant [Code of Conduct](https://github.com/nf-core/tools/blob/master/CODE_OF_CONDUCT.md).
+
 ## Communication:
 
 Project communication for [nf-core](https://nf-co.re/)-based workflows is currently focused on [Slack](https://nfcore.slack.com/channels/viralrecon) (you can join with [this invite](https://nf-co.re/join/slack)).
 
-(@edawson says: I can host Zoom meetings and am happy to communicate by Telegram or Slack)
+Other Workflow group communication will happen in the [#workflows channel](https://virtualbiohac-xt62674.slack.com/archives/C010E3FSHA7) of the Virtual BioHackathon [Slack](https://virtualbiohac-xt62674.slack.com/archives/C010E3FSHA7).
 
 ## Projects:
+
+### nf-core/viralrecon
+
+https://github.com/nf-core/viralrecon
+
+A workflow for analyzing Illumina sequencing data derived from amplicon and metagenomics approaches. Primary functionality involves viral genome reconstruction and low frequency variant calling and annotation of both SNPs and INDELs.
+
+The following pipelines from BU-ISCIII that perform de novo assembly and mapping will be implemented in the same workflow, and will be ported to nf-core over the coming days:  
+https://github.com/BU-ISCIII/SARS_Cov2_consensus-nf  
+https://github.com/BU-ISCIII/SARS_Cov2_assembly-nf
+
+[nf-core](http://nf-co.re) is community effort to collect a curated set of analysis pipelines built using [Nextflow](https://www.nextflow.io).
+
+We are also hoping to bridge these workflows into graph assembly/pangenome workflows, and thus are seeking integration points with [**Pangenome**](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Pangenome) and [**Pangenome browser**](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Pangenome-Browser) groups.
 
 ### Workflow Hub: Registry of COVID-19 workflows (@stain)
 
