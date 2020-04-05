@@ -34,7 +34,7 @@ subtask to work out what needs to be done? Subtasks we identify:
 1. Store results in persistent storage (coordinator [Michael R. Crusoe](https://github.com/mr-c))
 1. Metadata and ontologies (interim? coordinator [Thomas Liener](https://github.com/lltommy))
 1. Define and query linked data ([wikidata](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Wikidata)) (interim? coordinator [Thomas Liener](https://github.com/lltommy))
-1. Create [visualization](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Pangenome-Browser) (interim? coordinators [Simon Heumos](https://github.com/subwaystation) and [Josiah Seaman](https://github.com/josiahseaman) - We are two PhD students familiar with Javascript, React and Mobx-State-Tree. But far from Javascript Champions. Any help and tips highly appreciated!)
+1. Create [visualization](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Pangenome-Browser) (coordinators [Josiah Seaman](https://github.com/josiahseaman) and [Simon Heumos](https://github.com/subwaystation))
 1. Create output website
 1. Coordinate with existing efforts (e.g. NextStrain, ELIXIR, others) to be able to port data back and forth! [Ben Busby](https://github.com/dcgenomics) -- if anyone has contacts that they want to share -- please do so in slack and tag me!
 
