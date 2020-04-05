@@ -58,4 +58,4 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195025/
 * [Flavia Villani](https://github.com/Flavia95)
 * [Artem Tarasov](https://github.com/lomereiter)
 * [Ben Busby](https://github.com/dcgenomics)
-* [Alex Gener](https://github.com/GenerGener) Knows: HIV virology, long read sequencing. Learning: graph genome software implementation. 
+* [Alex Gener](https://github.com/GenerGener) Knows: HIV virology, long read sequencing + analysis (sequence, some base modification workflows), some RNA-seq. Learning: graph genome software implementation. 
