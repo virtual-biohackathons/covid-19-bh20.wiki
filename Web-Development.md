@@ -34,3 +34,4 @@ Provide tools to set up both backend and frontend server for web applications.
 * [vsoch](https://github.com/vsoch)
 * [Joël Krähemann](https://github.com/joelkraehemann)
 * [Vahid Kiani](https://github.com/vdkkia)
+* [Aneesh Panoli](https://github.com/aneeshpanoli)
