@@ -48,6 +48,58 @@ Please check out the [Datasets and Tools page](https://github.com/virtual-biohac
 
 Any new resources you might have in mind, please add them there directly.
 
+## Data Structures
+The FASTA format is a simple text-based file format for sequence data that can accommodate both nucleic acid (DNA/RNA) and amino acid (Protein) sequences.
+
+It consists of a header which begins with a `>` symbol and various fields that are usually separated by `|` characters (although not always), followed by the sequence data using [IUPAC symbol representations](https://www.bioinformatics.org/sms/iupac.html).
+Example:
+
+    $head MN90847.3.fasta
+    >MN908947.3 Wuhan seafood market pneumonia virus isolate Wuhan-Hu-1, complete genome
+    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCTGTTCTCTAAA
+    CGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACTCACGCAGTATAATTAATAAC
+    TAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATCTTCTGCAGGCTGCTTACGGTTTCGTCCGTG
+    TTGCAGCCGATCATCAGCACATCTAGGTTTCGTCCGGGTGTGACCGAAAGGTAAGATGGAGAGCCTTGTC
+    CCTGGTTTCAACGAGAAAACACACGTCCAACTCAGTTTGCCTGTTTTACAGGTTCGCGACGTGCTCGTAC
+    GTGGCTTTGGAGACTCCGTGGAGGAGGTCTTATCAGAGGCACGTCAACATCTTAAAGATGGCACTTGTGG
+    CTTAGTAGAAGTTGAAAAAGGCGTTTTGCCTCAACTTGAACAGCCCTATGTGTTCATCAAACGTTCGGAT
+    GCTCGAACTGCACCTCATGGTCATGTTATGGTTGAGCTGGTAGCAGAACTCGAAGGCATTCAGTACGGTC
+    GTAGTGGTGAGACACTTGGTGTCCTTGTCCCTCATGTGGGCGAAATACCAGTGGCTTACCGCAAGGTTCT
+
+We'll try to make most of the raw data available in this format to make developing workflows easier, but if we start incorporating others, we'll provide descriptions here.
+
+Luckily, libraries such as [Biopython](https://biopython.org/), make I/O tasks with this data very easy with flexible parsers such as [SeqIO](https://biopython.org/wiki/SeqIO).
+
+Example:
+
+    >>> from Bio import SeqIO
+    >>> seq = SeqIO.read("MN908947.3.fasta",'fasta')
+    >>> seq
+    SeqRecord(seq=Seq('ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGT...AAA', SingleLetterAlphabet()), id='MN908947.3', name='MN908947.3', description='MN908947.3 Wuhan seafood market pneumonia virus isolate Wuhan-Hu-1, complete genome', dbxrefs=[])
+
+The `.read()` method returns a SeqRecord object when the target FASTA has a single entry. The `.parse()` method returns a generator to parse FASTA files that contain multiple entries. A SeqRecord object in Biopython contains a `.seq` attribute that contains the actual sequence data. This can be efficient broadcasted to a python `str` object for Python string operations.
+
+    >>> str(seq.seq)
+    'ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGAT...'
+
+## Vectorization
+There are many ways to take this sequence data and apply a transformation that makes it suitable for machine learning applications. The simplest example would be to reduce the sequence to a single summary statistic such as GC content.
+Example:
+
+    >>> from Bio.SeqUtils import GC
+    >>> GC(seq.seq)
+    37.97277865097148
+
+This is obviously extremely reductive and is unlikely to contain much information about any response variables we might be interested in modeling.
+
+Another approach would be to take K-sized substrings, known as K-mers. The DNA class from [Scikit-bio](http://scikit-bio.org/) has convenient methods to produce K-mer counts from a sequence string.
+Example:
+
+    >>> from skbio import DNA
+    >>>> DNA(str(seq.seq)).kmer_frequencies(5)
+    {'ATTAA': 60, 'TTAAA': 95, 'TAAAG': 64, 'AAAGG': 45, 'AAGGT': 46, 'AGGTT': 51, 'GGTTT': 55, 'GTTTA': 69, 'TTTAT': 75,...}
+
+Choosing different K sizes allows for tuning the dimensionality of the data representation, but can be constrained by low fidelity of replication in RNA virus genomes. As the size of K increases the feature space expands very quickly, i.e. theoretical K-mers of size 13 are 4^13 = 67108864. Vectors of this size require special data structures for efficient storage in memory when most of the entries in the vector become 0. These are implemented in Scipy as [Sparse Matrices](https://docs.scipy.org/doc/scipy/reference/sparse.html) and require special routines for efficient construction and operations. Luckily, many routines in [Sci-kit learn](https://scikit-learn.org/stable/auto_examples/linear_model/plot_lasso_dense_vs_sparse_data.html) allow for these sparse objects to be passed to `.fit()` methods. Feature vectors designed using these K-mer substrings can be represented as an array of *Z* integer counts, or as a boolean vector that tracks the presence or absence of set membership. These feature extraction parameter choices can influence the interpretation of downstream analysis and choice of methods.
 
 ## Ideas for Projects
 
