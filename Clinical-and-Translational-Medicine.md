@@ -14,4 +14,5 @@ https://media.tghn.org/medialibrary/2020/03/ISARIC_COVID-19_CRF_V1.3_24Feb2020.p
 * Andrew Ponomarev
 * Kirsten Roomp
 * Wei Gu
+* Danielle WELTER
 * Soumyabrata Ghosh
