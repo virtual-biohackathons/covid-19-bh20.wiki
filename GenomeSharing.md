@@ -6,3 +6,7 @@ It uses a data usage agreement (DUA) and to allow researchers to share with the 
 Unfortunately, this requires manual curation of registrants, and prevents the development of derivative, open data products using the genomes in GISAID.
 
 We will support the development of an open submission process that GISAID users can transition to.
+
+## Participants
+
+* Konrad Förstner
