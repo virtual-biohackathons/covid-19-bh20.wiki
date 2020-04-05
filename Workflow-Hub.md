@@ -52,6 +52,7 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 
 * **Slack**: `#workflows` on [seek4science.slack.com](https://join.slack.com/t/seek4science/shared_invite/zt-csqh94qb-kf~kFbZxuHl1Hpxhbc8avw)
 * Daily stand-up calls:
+  * **Biohackathon webinar**: Sunday 2020-04-05  13.00 BST / 14.00 CEST
   * **Kick-off**: Monday 2020-04-06 09:00 BST / 10:00 CEST
   * **Morning**: 09:00 BST / 10:00 CEST  _roll call, task prioritizing_
   * **Afternoon**: 16:00 BST / 17:00 CEST  _wrap-up and next steps_
@@ -59,6 +60,8 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
   * **For the call**: join with the Zoom client/app (recommended) or Web browser: https://zoom.us/j/719881989 or telephone, see https://zoom.us/u/ad8HBAhAeU meeting number 719-881-989, with SIP or Skype for Business: https://zoom.us/skype/719881989  (sip:719881989@lync.zoom.us )
   * **Final call**: Thursday 2020-04-09 16:00 BST / 17:00 CEST
     * (Good Friday bank holiday in many countries)
+  * **Mid term webinar for all BioHackathon**: Wednesday 13:00 BST / 14:00 CEST
+  * **Wrap-up for all BioHackathon**: Saturday wrap report.
 
 ## Tasksroll call, task prioritizing_
 
