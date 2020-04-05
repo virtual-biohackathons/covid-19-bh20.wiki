@@ -41,6 +41,7 @@
 * Gene Expression #geneexpression
 * Home Learning
 * Public sequence resource #public_sequence_resource
+* Clinical and Translational Medicine Data #clinical-translational-medicine-data
 
 # Webinars
 * Tuesday Galaxy (not confirmed)
