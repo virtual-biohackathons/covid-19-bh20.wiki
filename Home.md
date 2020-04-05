@@ -10,12 +10,12 @@ Note: when logged in to github you should be able to edit these pages
 # Organisation
 
 1. Setting the [agenda](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Agenda)
-2. Choosing [topics for the BioHackathon](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/ChoosingTopics)
-3. Example of a [deliverable](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/PublicSequenceResource)
-4. Attribution and [mini-publications](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Attribution-and-mini-publications)
-5. Getting [organised](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/GettingOrganised)
-6. [Video conference meetings - agenda for the week](./Video-conference-meetings---Agenda-for-the-week)
-
+2. [Agenda for the hacking week](Video-conference-meetings---Agenda-for-the-week) including information on kick-off, mid-term, wrap-up, and webinars
+3. Choosing [topics for the BioHackathon](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/ChoosingTopics)
+4. Example of a [deliverable](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/PublicSequenceResource)
+5. Attribution and [mini-publications](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Attribution-and-mini-publications)
+6. Getting [organised](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/GettingOrganised)
+7. [Future events](./Future-events) including BioHackathons, conferences and workshop on covid-19, life sciences and semantic web
 
 
 # Code of Conduct (CoC)
