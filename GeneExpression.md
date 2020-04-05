@@ -37,13 +37,15 @@ For instance, diseases such as diabetes myelitus and hypertension; other factors
 * Analysis of BXD mouse models in viral pneumonia susceptibility after viral infection. See Ace2 expression for 43 genomes here: https://genenetwork.org/show_trait?trait_id=ENSMUSG00000015405&dataset=HZI_LungBXD_RNA-Seq_1116
 
 
-### 4. Towards the control of gene expression:
-* Are there any known drugs or other factors that might modulate the expression of these selected genes?
-In this section we can also communicate with #htvs (Virtual Screening) as they “will use target binding of the crystal structure of the viral protease with potential inhibitors”, so maybe there is room for collaborating their pipeline on human proteins as well?
+### 4. Towards the control and sub typing of gene expression:
+
+*Are there any known drugs or other factors that might modulate the expression of selected genes? How do drugs affect expression in different backgrounds?   
+
+In this section we can also communicate with #htvs (Virtual Screening) as they “will use target binding of the crystal structure of the viral protease with potential inhibitors”, so maybe there is room for collaborating their pipeline on human proteins as well? We can also collaborate with #annotations on structures.  
 
 Initial work: https://amp.pharm.mssm.edu/covid19/
 
-* Comparing drug response RNAseq profiles, as well as making it possible to detect chronic diseases that may arise from CoVID-19.  https://github.com/NCBI-Codeathons/ViraVate
+Comparing drug response RNAseq profiles, as well as making it possible to detect chronic diseases that may arise from CoVID-19. https://github.com/NCBI-Codeathons/ViraVate
 
 ### 5. Reporting findings to electronic medical records: 
 * How do we get RNAseq findings into the hands of clinicians in both the immediate and longer (chronic disease) term?  
