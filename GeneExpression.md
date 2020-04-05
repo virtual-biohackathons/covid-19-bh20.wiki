@@ -31,12 +31,19 @@ _Methodological:_ Create a packaged reproducible pipeline in Dockers to help sci
 For instance, diseases such as diabetes myelitus and hypertension; other factors like smoking, which might make the person more vulnerable to the virus;
 * Select other human tissues to check the expression of proteins interacting with the virus (selected in previous step)
 * Search for SNPs, splicing variants, regulatory regions for all genes selected in previous steps
+* Analysis of HLA types that predispose individuals and populations to COVID-19 infection and mortality (starting at http://hlacovid19.org/
+
 
 ### 4. Towards the control of gene expression:
 * Are there any known drugs or other factors that might regulate the expression of these selected genes?
 In this section we can also communicate with #htvs (Virtual Screening) as they “will use target binding of the crystal structure of the viral protease with potential inhibitors”, so maybe there is room for collaborating their pipeline on human proteins as well?
 
 Initial work: https://amp.pharm.mssm.edu/covid19/
+
+### 5. Reporting findings to electronic medical records: 
+* How do we get RNAseq findings into the hands of clinicians in both the immediate and longer (chronic disease) term?  
+
+Initial work: https://github.com/NCBI-Codeathons/omopomics -- working with OHDSI
 
 ## Communication channel 
 
