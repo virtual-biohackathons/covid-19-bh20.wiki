@@ -14,7 +14,18 @@ In my personal opinion (Ben Busby), it may be particularly productive to look at
 
 We may also want to look at amino acid 614 of the spike protein. This is in an unstructured loop, presumably between presumably transmembrane helices.  This may be involved in immune evasion. We should look at correspondence between SARS-1 and SARS-2 at this position.  
 
-Being able to see these loci in the context of each other, as well as the CoVID genomes in general, may be very beneficial in terms of subclassing the virus wrt human reaction.  
+Being able to see these loci in the context of each other, as well as the CoVID genomes in general, may be very beneficial in terms of subclassing the virus wrt human reaction.
+
+Seconding Ben Busby's point. These types of variable regions are seen in other RNA viruses, like HIV for sure. Some are also tied to biological switches, believed to control tropism between tissues (V3 region of gp120). We might find something like that for SARS-CoV-2 if variants at the protein/amino acid level. Would be interesting to see if we can look at variants near recently annotated RNA features as well. See some sources below.
+
+HIV receptor tropism RE: V3 (some papers)
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195025/
+
+(V3 and V2)[https://www.nature.com/articles/srep24883]
+
+[And in HIV-2](https://academic.oup.com/jid/article/205/1/111/875841)
+[RNA preprint](https://www.biorxiv.org/content/10.1101/2020.03.05.976167v2)
 
 ## Participants
 
@@ -41,4 +52,4 @@ Being able to see these loci in the context of each other, as well as the CoVID 
 * [Flavia Villani](https://github.com/Flavia95)
 * [Artem Tarasov](https://github.com/lomereiter)
 * [Ben Busby](https://github.com/dcgenomics)
-* [Alex Gener](https://github.com/GenerGener)
+* [Alex Gener](https://github.com/GenerGener) Knows: HIV virology, long read sequencing. Learning: graph genome software implementation. 
