@@ -21,6 +21,7 @@ Update ontologies with COVID-19 and CoV related concepts to make knowledge machi
 
 # Collaborations
 * Text mining and analysis
+* Wikidata
 * Knowledge graphs
 * Machine learning
 * FAIRDATA
