@@ -22,7 +22,7 @@ HIV receptor tropism RE: V3 (some papers)
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195025/
 
-(V3 and V2)[https://www.nature.com/articles/srep24883]
+[V3 and V2](https://www.nature.com/articles/srep24883)
 
 [And in HIV-2](https://academic.oup.com/jid/article/205/1/111/875841)
 [RNA preprint](https://www.biorxiv.org/content/10.1101/2020.03.05.976167v2)
