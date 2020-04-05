@@ -43,3 +43,4 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 * [Konrad Förstner](https://konrad.foerstner.org/) (ZB MED, Twitter: [@konradfoerstner](https://twitter.com/konradfoerstner), GitHub: [konrad](https://github.com/konrad))
 * Tiago Lubiana (twitter: [@lubianat](https://twitter.com/konradfoerstner), GitHub: [lubianat](https://github.com/lubianat))
 * José Mª Fernández
+* Kasun Samarasinghe
