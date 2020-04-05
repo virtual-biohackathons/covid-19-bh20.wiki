@@ -14,7 +14,7 @@ We have set-up a Web location where you can deposit data that should be "fairifi
 
 2) upload put it wherever you wish on the Web.  If you want to put it into our repository (if it isn't HUGE!), you can do so as follows:
 
-`curl -v -L -X PUT -H "Accept: text/turtle" -H "Content-type: application/zip" -u hackathon:b**h******n -d @sampledata.zip http://ldp.cbgp.upm.es:8890/DAV/coronavirus/To_Be_FAIRified/sampledata.zip`
+`curl -v -L -X PUT -H "Accept: text/turtle" -H "Content-type: application/zip" -u hackathon:b**h******n --data-binary @sampledata.zip http://ldp.cbgp.upm.es:8890/DAV/coronavirus/To_Be_FAIRified/sampledata.zip`
 
 
 3) indicate in the "To Be Fairified" section at the bottom of this page:
