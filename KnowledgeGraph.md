@@ -38,6 +38,6 @@ we will use an existing data set, annotated with ontologies, and load it into ne
 - Participants/responsible: alexgarciac@gmail.com
 - Participants: [Trish Whetzel](https://github.com/twhetzel) [Ali Haider Bangash](https://github.com/hhaider15)
 - Ulrich 
-- Jose Antonio
+- [José Antonio Bernabé Díaz](https://github.com/neobernad)
 - Bryan 
 - Juan Pablo
