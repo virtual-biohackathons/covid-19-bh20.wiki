@@ -58,13 +58,14 @@ Initial work: https://github.com/NCBI-Codeathons/omopomics -- working with OHDSI
 
 (Please add more here!)
 
-https://github.com/NCBI-Codeathons/ViraVate
-Normative mouse lung expression in genetically diverse family (BXDs) generated with Affymetrix M430 array in a large family of mouse strains 👍 http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=160&InfoPageName=HZI_0408_R
+1. https://github.com/NCBI-Codeathons/ViraVate
 
-Influenza infected lung RNAseq expression data for mouse family (BXD) generate 3 days after infection by Klaus Schughart and colleague (very close to publication; Rob Williams will check about opening data for our team). Data will be here:
+2. Normative mouse lung expression in genetically diverse family (BXDs) generated with Affymetrix M430 array in a large family of mouse strains 👍 http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=160&InfoPageName=HZI_0408_R
+
+3. Influenza infected lung RNAseq expression data for mouse family (BXD) generate 3 days after infection by Klaus Schughart and colleague (very close to publication; Rob Williams will check about opening data for our team). Data will be here:
 http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=807&InfoPageName=HZI_LungBXD_RNA-Seq_1116
 
-Normative human lung expression data for 578 humans from GTEx v8 is available in GeneNetwork for analysis here: http://gn2.genenetwork.org/show_trait?trait_id=ENSG00000130234&dataset=GTEXv8_Lung_tpm_0220
+4. Normative human lung expression data for 578 humans from GTEx v8 is available in GeneNetwork for analysis here: http://gn2.genenetwork.org/show_trait?trait_id=ENSG00000130234&dataset=GTEXv8_Lung_tpm_0220
 The entire GTEx Lung RNAseq also available from GEO or from GTExPortal.org/home/datasets
 
 
