@@ -55,6 +55,14 @@ The latter may not be necessary.
 
 odgi could be used for processing of the graph. Except for kmer extraction functions, it is not DNA specific. The output could be visualized in tools like Schematize that provide a high-level matrix view of the pangenome.
 
+### Rust versions of basic variation graph utilities and data structures
+
+Many tools that work on variation graphs are based in C++.
+
+It would really help future development and maintenance to support development of tools in Rust.
+
+One target would be a Rust implementation of the [HandleGraph abstraction](https://pangenome.github.io/handlegraph/index.html), as documented in the manuscript [Succinct dynamic genome variation graphs](https://github.com/vgteam/handlegraph-paper), defined in [libhandlegraph](https://github.com/vgteam/libhandlegraph), and implemented in [libbdsg](https://github.com/vgteam/libbdsg). In our experiments, the best model was the PackedGraph, which uses [Skiplists](https://en.wikipedia.org/wiki/Skiplist) encoded in succinct integer vectors to achieve excellent memory performance.
+
 ## Communication
 
 Josiah: After some debate, I decided to create a second project for a [[Pangenome Browser]]. This depends on Variation graph construction, but it's certainly a different set of tasks that can be carried out independently. In order for a browser to be effective, we must have annotations aggregated/curated as a third task. I would still like us to coordinate closely.
