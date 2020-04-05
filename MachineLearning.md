@@ -1,7 +1,7 @@
 Investigating feature identification approaches for AA sequences, K-mers, in-silico prediction of epitopes, and study of secondary structures.
 
 ## Project Home
-[GitHub Repo](https://github.com/orgs/covid19-bh-machine-learning/)
+- [GitHub](https://github.com/orgs/covid19-bh-machine-learning/)
 
 ## Communication
 
