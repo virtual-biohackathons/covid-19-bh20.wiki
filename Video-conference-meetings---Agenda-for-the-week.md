@@ -51,8 +51,7 @@
 
 # Podcasts
 * We have been invited to participate on [podcasts episodes for Open Science](http://www.openscienceradio.org/)
-* Coordinators, please let us know if anyone would like to have a podcast on your topic
-* Note: Please bear in mind that podcast organizer has to be somehow familiar with the topic in order to have a fruitful conversation. Some topics will not go in during the week but could be invited for later.
+* Coordinators, please let us know if you would like to have a podcast on your topic, we might approach some of you in any case. 
 
 # Daily updates
 * Time: 2pm CEST (5:00am PDT, 6:00am MDT, 7:00am SAPST, 8:00am EDT, 9:00am BT, 12:00pm GMT, 1:00pm BST, 2:00pm CEST, 3:00pm EEST, 5:00pm PST, 5:30pm IST, 7:00pm IT, 8:00pm SST, 9:00pm JST, 11:00pm AEDT, Sat 04-04 1:00am NZDT)
