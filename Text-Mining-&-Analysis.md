@@ -34,8 +34,9 @@ Contribution with annotation datasets is completely open, and all the contribute
 # Communication
 ### Join [the Slack workspace](https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-cuur40oj-wdrVz50NocwVrH7vgKTdPg) & head on to to 'text-mining-and-analysis' channel. _It shall be fun._
 
-#Participants
-* Ali Haider Bangash (coordinator)
+# Participants
+## Coordinator [Ali Haider Bangash](https://www.linkedin.com/in/hhaider5/)
+## Coordinator [Yagoub A I Adam](https://www.linkedin.com/in/yagoub-a-i-adam-59ab13192/)
 * [Juan M. Banda](https://github.com/jmbanda) - Twitter data analysis
 * [Thanasis Vergoulis](https://github.com/vergoulis)
 * [Ramya Tekumalla](https://github.com/tramya28)
