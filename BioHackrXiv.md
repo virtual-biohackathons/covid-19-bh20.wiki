@@ -16,6 +16,6 @@ We communicate mostly by E-mail.
 # Topics
 
 1. [Author instructions](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Author-instructions)
-2. Submission guidelines
-
-See JOSS as an [example](https://joss.readthedocs.io/en/latest/index.html)
+2. Submission guidelines. See JOSS as an [example](https://joss.readthedocs.io/en/latest/index.html)
+3. Editor acceptance check list
+4. Fix web-based PDF generator
