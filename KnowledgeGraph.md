@@ -28,7 +28,7 @@ Sources of data:
 * [Keywan Hassani-Pak](https://github.com/keywanhp) 
 * [Joseph Hearnshaw](https://github.com/josephhearnshaw)
 * [Marco Brandizi](https://github.com/marco-brandizi)
-* [Kasun Samarasinghe] (https://github.com/kwsamarasinghe), neXtProt
+* [Kasun Samarasinghe](https://github.com/kwsamarasinghe)
 * lydie.lane@sib.swiss , neXtProt
 * alain.gateau@sib.swiss, neXtProt
 
