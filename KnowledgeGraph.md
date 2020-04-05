@@ -33,6 +33,12 @@ Sources of data:
  
 We will use an existing data set, annotated with ontologies, and load it into neo4j. Then, we will build the corresponding UI. Before the hacking we need to define the UX that we want to support over the UI, this means that before the hack we will host a webinar with those interested in working in this topic and plan accordingly. 
 
+Github repo:
+- https://github.com/neobernad/covid19-knowledge-graph
+
+Sources of data:
+- [Issue tracker](https://github.com/neobernad/covid19-knowledge-graph/issues)
+
 ### Participants
 
 - Participants/responsible: alexgarciac@gmail.com
