@@ -35,6 +35,8 @@ Assemble [direct RNA sequencing data of SARS-CoV-2](https://www.ncbi.nlm.nih.gov
 We'll need to hack on odgi to get the pruning right.
 GraphAligner or a similar technique might be able to get polished versions of full length RNA reads of the viral genome.
 
+We have already sketched out this project in a related git repo on [viral pangenome assembly](https://github.com/ekg/viral-assembly).
+
 ### Assembly from short amplified reads
 
 Similar to the previous, but trickier as PCR tiling amplification doesn't necessarily make a contiguous genome that we can easily work with.
