@@ -4,7 +4,23 @@ As an initial remark about data sharing: SARS-CoV-2 genomes are sequenced by a v
 
 ## Communication
 
-Coming.
+We have set-up a Web location where you can deposit data that should be "fairified".  please submit your data to that folder as follows:
+
+1) Create a ZIP file containing:
+  - your data
+  - a metadata file explaining license and citation at a minimum (more is better!)
+  - a data dictionary to explain e.g. what the column headers mean
+  - contact info for you so that we can ask questions
+
+2) upload put it wherever you wish on the Web
+
+3) indicate in the "To Be Fairified" section at the bottom of this page:
+  - your Name
+  - The URL to your zip file
+  - your slack ID 
+
+4) we will add it to the FAIR transformation queue!
+
 
 ## Participants
 
