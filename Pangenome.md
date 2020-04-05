@@ -4,6 +4,53 @@ We will used tools supporting the variation graph data model, as described at th
 These models are useful for diagnostic and resequencing applications.
 They can also help us generate assemblies from raw sequencing data.
 
+## Possible topics
+
+### Pangenome model from available genomes
+
+This is straightforward, and similar to [work shared on twitter](https://twitter.com/erikgarrison/status/1244690803383046144) (although that was a hack viz for a grant).
+
+![SARS-CoV-2 pangenome viz](https://pbs.twimg.com/media/EUYEoBRXYAIS96N?format=png)
+
+It's easy to set up, but could be interesting to analyze:
+
+```
+# get your SARS-CoV-2 sequences from GenBank in seqs.fa
+minimap2 -cx asm20 -X seqs.fa seqs.fa >seqs.paf
+seqwish -s seqs.fa -p seqs.paf -g seqs.gfa
+odgi build -g seqs.gfa -s -o seqs.odgi
+odgi viz -i seqs.odgi -o seqs.png -x 4000 -y 500 -R -P 5
+```
+
+We can do the same for sequences from GISAID, but users will need authorization, and this can't be redistributed.
+
+### Assembly of direct RNA sequencing
+
+Assemble [direct RNA sequencing data of SARS-CoV-2](https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA608224) from [this paper](https://www.biorxiv.org/content/10.1101/2020.03.05.976167v2) using minimap2, seqwish, odgi, and GraphAligner.
+
+We'll need to hack on odgi to get the pruning right.
+GraphAligner or a similar technique might be able to get polished versions of full length RNA reads of the viral genome.
+
+### Assembly from short amplified reads
+
+Similar to the previous, but trickier as PCR tiling amplification doesn't necessarily make a contiguous genome that we can easily work with.
+
+### RDF model from pangenome
+
+Here we'd be annotating and working with SPARQL queries on a RDF version of the pangenome, as produced by `vg view`.
+
+### Protein space pangenome
+
+A few minor tweaks to the seqwish process would allow us to make a protein space pangenome.
+We need to change the following things:
+
+- protein alignments in PAF
+- (possibly) add a flag to seqwish to tell it that we're in protein space and avoid any potential reverse complements
+
+The latter may not be necessary.
+
+odgi could be used for processing of the graph. Except for kmer extraction functions, it is not DNA specific. The output could be visualized in tools like Schematize that provide a high-level matrix view of the pangenome.
+
 ## Communication
 
 Josiah: After some debate, I decided to create a second project for a [[Pangenome Browser]]. This depends on Variation graph construction, but it's certainly a different set of tasks that can be carried out independently. In order for a browser to be effective, we must have annotations aggregated/curated as a third task. I would still like us to coordinate closely.
