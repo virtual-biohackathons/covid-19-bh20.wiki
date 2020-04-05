@@ -17,32 +17,6 @@
   * Questions &answers: Via slack, channel #qa
 * Other ways to contribute and future events (Jennifer Harrow)
 
-## Topic presenters - kickoff
-* FAIR Data #fair_data
-* Ontology #ontology
-* Pangenome #pangenome
-* Pangenome Browser #pangenome_browser
-* Workflows #workflows ([Michael Heuer](https://github.com/heuermh))
-* Workflow Hub
-* Machine Learning #machinelearning
-* Knowledge Graph / Knowledge Graphs for COVID-19 # kgs
-* Text Mining & Analysis 
-* Wikidata et al. #wikidata
-* Bio statistics #biostats
-* Policy: moved to RDA working group
-* Virtual Screening # htvs
-* Tracking #tracking
-* Covid 19 Phylogeny #phylogeny
-* Annotations on Structures #annotations-on-structures
-* Translation #translation - Leyla Garcia
-* Web Development
-* Serratus: Deep homology search for Coronaviridae #serratus
-* Scientific software packaging using Debian irc://irc.debian.org/debian-med
-* Gene Expression #geneexpression
-* Home Learning
-* Public sequence resource #public_sequence_resource
-* Clinical and Translational Medicine Data #clinical-translational-medicine-data
-
 # Webinars
 * Tuesday Galaxy (not confirmed)
 * Wednesday CWL webinar (Michael Crusoe, confirmed)
