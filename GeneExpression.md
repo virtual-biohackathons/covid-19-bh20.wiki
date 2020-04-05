@@ -78,3 +78,4 @@ Perhaps future collab with these folks: https://www.hackseq.com/rna
 * [Ben Busby](https://github.com/dcgenomics)
 * [Kostis Zagganas](https://github.com/zagganas)
 * [Marielena Georgaki](https://github.com/mgeorgaki)
+* [Robert W Williams] (https://www.genenetwork.org)
