@@ -50,7 +50,7 @@ The Galaxy team already has put some things in place and we may be
 able to collaborate on this. Galaxy team, wdyt?
 
 ## Work plan revisit (proposal)
-This should define the pieces and what BH groups might takes on which topic. The change compared to the plan above is that we aim for a data repository as goal, while leaving the output website to "consuming applications" if they wish. (A consuming application could also be a public resource I guess). 
+This should define the pieces and what BH groups might takes on which topic. The change compared to the plan above is that we aim for a data repository as goal, while leaving the output website to "consuming applications" if they wish. (A consuming application could also be a public resource I guess, does that make sense?). 
 
 1. (Yellow) Raw sequence up-loader (Pjotr, Workflows) and sample metadata (Ontology, FAIR Data)
 1. (Pink) Workflows and workflow meta data (Workflow, FAIR Workflow Hub)
