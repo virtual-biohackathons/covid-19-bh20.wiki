@@ -74,6 +74,9 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 * Setup automatic, incremental backup, with offsite copies
 * Augment existing lists of [COVID-19 Workflows](Workflows)
 * Simple register of existing workflows (direct links)
+  * Galaxy workflows
+  * Nextflow workflows (nf-core)
+  * others?
 * Document export/deposit instructions per workflow system
 * Document deposition API using Pasteur's Nextflow examples
 * Curate existing workflows with structured RO-Crate metadata
@@ -82,6 +85,8 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 * Display more of metadata in WorkflowHub
 * Contribute RO-Crate metadata back to existing workflow git repos
 * Limited support for ad-hoc shell scripts
+  * Deposit into GitHub via simple upload 
+  * Metadata curation
 * Register DOI per workflow? (probably after hackathon?)
 * Review Bioschemas Workflow Profile against experience (end of hackathon)
 * Upload workflows from the Gene Expression Topic
