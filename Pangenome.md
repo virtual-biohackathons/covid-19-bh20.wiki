@@ -69,7 +69,7 @@ The [workflows topic group](https://github.com/virtual-biohackathons/covid-19-bh
 
 ### Cypher graph queries over GFA in Apache Parquet format
 
-An alternative to compressing assembly graphs in RAM on a single machine is to use distributed and partitionable data formats such as Apache Parquet, for distributed data analysis on a cluster via Apache Spark, Apache Arrow, Ray, etc. [adam-gfa](https://github.com/heuermh/adam-gfa) provides schema for GFA 1.0/2.0 and ETL to/from Apache Parquet on Spark. [SPARK-25994](https://issues.apache.org/jira/browse/SPARK-25994) provides property graphs, Cypher queries, and graph algorithms on Spark.
+An alternative to compressing assembly graphs in RAM on a single machine is to use distributed and partitionable data formats such as [Apache Parquet](https://parquet.apache.org/), for distributed data analysis on a cluster via [Apache Spark](https://spark.apache.org/), [Apache Arrow](https://arrow.apache.org/), [Ray](https://github.com/ray-project/ray), etc. [adam-gfa](https://github.com/heuermh/adam-gfa) provides schema for GFA 1.0/2.0 and ETL to/from Apache Parquet on Spark. [SPARK-25994](https://issues.apache.org/jira/browse/SPARK-25994) provides property graphs, [Cypher](https://neo4j.com/developer/cypher-query-language/) queries, and graph algorithms on Spark.
 
 ## Communication
 
