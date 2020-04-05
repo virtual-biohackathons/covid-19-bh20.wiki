@@ -74,3 +74,4 @@ https://github.com/NCBI-Codeathons/ViraVate
 * [Daniel Siqueira de Oliveira](https://github.com/danysdo)
 * [Andrea Guarracino](http://bioinformationx.com/index.php/profile/?smid=1065)
 * [Ben Busby](https://github.com/dcgenomics)
+* [Kostis Zagganas](https://github.com/zagganas)
