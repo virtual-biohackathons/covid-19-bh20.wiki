@@ -140,3 +140,4 @@ Fork from https://github.com/galaxyproject/SARS-CoV-2.
 - Michael Crusoe (coordinator)
 - Marta Pozuelo 
 - [Sangram Keshari Sahu](https://github.com/sk-sahu)
+- [Ben Busby](https://github.com/dcgenomics)
