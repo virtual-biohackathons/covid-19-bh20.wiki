@@ -6,6 +6,7 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 # Participants
 * Robert Hoehndorf
 * Núria Queralt Rosinach
+* Yongqun "Oliver" He
 
 # Aims
 * Update relevant biomedical ontologies
