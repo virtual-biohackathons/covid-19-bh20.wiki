@@ -48,3 +48,12 @@ Does that sound reasonable? Other tasks may be
 
 The Galaxy team already has put some things in place and we may be
 able to collaborate on this. Galaxy team, wdyt?
+
+## Work plan revisit (proposal)
+1. (Yellow) Raw sequence uploader (Pjotr) and sample metadata (Ontology, FAIR Data)
+1. (Pink) Workflows and workflow meta data (Workflow, FAIR Workflow Hub)
+1. (Blue) Workflow output (Workflow, VGGraph, ...) 
+1. (Orange) Data repository: Searchable data access (Ontology, FAIR Data)
+1. (Green) Applications: Different applications and BH subgroups could consume the data   
+
+[diagram missing]
