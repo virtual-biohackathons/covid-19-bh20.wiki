@@ -20,3 +20,4 @@
 * [Ryota Yamanaka](https://github.com/ryotayamanaka)
 * [Tazro Ohta](https://github.com/inutano)
 * [Victoria Dominguez Del Angel](https://github.com/vdda)
+* [Hirotaka Suetake](https://github.com/suecharo)
