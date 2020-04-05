@@ -60,15 +60,18 @@ Initial work: https://github.com/NCBI-Codeathons/omopomics -- working with OHDSI
 
 (Please add more here!)
 
-1. https://github.com/NCBI-Codeathons/ViraVate
+1. Virus Seer and ViraVate: https://github.com/NCBI-Codeathons/ViraVate
+ViraVate is a command-line tool to identify whether differences between a user-provided gene expression matrix of any case vs. control (e.g. diabetics vs. non-diabetics) are associated with differentially expressed genes in infected vs. uninfected groups across a database of human-viral infections.
 
-2. Normative mouse lung expression in genetically diverse family (BXDs) generated with Affymetrix M430 array in a large family of mouse strains 👍 http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=160&InfoPageName=HZI_0408_R
+2. Normative mouse lung expression and eQTL data for a genetically diverse family (BXDs) generated using the Affymetrix M430 array at GeneNetwork.org: http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=160&InfoPageName=HZI_0408_R . The data can be analyzed within GeneNetwork (link to www.genenetwork.org; select Species = Mouse; Group = BXD Family; Type = Lung mRNA; Dataset = HZI Lung M430v2 (Apr08) RMA or other.
 
-3. Influenza infected lung RNAseq expression data for mouse family (BXD) generate 3 days after infection by Klaus Schughart and colleague (very close to publication; Rob Williams will check about opening data for our team). Data will be here:
+3. Influenza infected lung RNAseq expression data for mouse family (BXD) generate 3 days after infection by Klaus Schughart and colleague (very close to publication; Rob Williams will check about opening data for our team). Data will be on GeneNetwork.org at:
 http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=807&InfoPageName=HZI_LungBXD_RNA-Seq_1116
 
-4. Normative human lung expression data for 578 humans from GTEx v8 is available in GeneNetwork for analysis here: http://gn2.genenetwork.org/show_trait?trait_id=ENSG00000130234&dataset=GTEXv8_Lung_tpm_0220
-The entire GTEx Lung RNAseq also available from GEO or from GTExPortal.org/home/datasets
+4. Normative human lung expression data (RNAseq) for 578 humans from GTEx v8 is available in GeneNetwork for analysis: http://gn2.genenetwork.org/show_trait?trait_id=ENSG00000130234&dataset=GTEXv8_Lung_tpm_0220
+For example, ACE2 expression data here: https://genenetwork.org/show_trait?trait_id=ENSG00000130234&dataset=GTEXv8_Lung_tpm_0220 .  The entire GTEx Lung RNAseq also available from GEO or from GTExPortal.org/home/datasets. 
+
+5. Normative human lung expression data (Affy HuRSTA) for 1230 normal humans (GN445, GEO GSE23546) available in GeneNetwork for analysis (www.genenetwork.org) here: http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=455. The data can be analyzed within GeneNetwork (link to www.genenetwork.org; select Species = Human; Group = Lung: Normal Gene Expression; Type = Lung mRNA; Dataset = Super Series GSE23546. For example, ACE2 expression data here: https://genenetwork.org/show_trait?trait_id=100134205_TGI_at&dataset=GSE23546HLT0613
 
 
 Perhaps future collab with these folks: https://www.hackseq.com/rna
