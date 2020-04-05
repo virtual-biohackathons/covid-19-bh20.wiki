@@ -120,3 +120,4 @@ Update: I just emailed corresponding author for SARS-CoV-2 RNA preprint above to
 * [Artem Tarasov](https://github.com/lomereiter)
 * [Ben Busby](https://github.com/dcgenomics)
 * [Alex Gener](https://github.com/GenerGener) Knows: HIV virology, long read sequencing + analysis (sequence, some base modification workflows), some RNA-seq. Learning: graph genome software implementation. 
+* [Chris Fields](https://github.com/cjfields)
