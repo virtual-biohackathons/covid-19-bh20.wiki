@@ -39,3 +39,4 @@ There are plenty of useful resources written in English and to translate them in
 * [Haruo Suzuki](https://github.com/haruosuz) (translating to Japanese)
 * Susanna Ånäs (Creating a translation Dashboard https://wikidocumentaries.wmflabs.org/wiki/COVID-19_Global_Dashboard)
 * [Shuich Kawashima](https://github.com/skwsm) (translating to Japanese)
+* [Sergio Rubio Chavarría](https://github.com/VartonX) (translating to Spanish)
