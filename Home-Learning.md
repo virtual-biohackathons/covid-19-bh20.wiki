@@ -13,9 +13,9 @@
 
 ## Tutorial Titles
 
-* 01. How to calculate GC-content of COVID-19
-* 02. How to compare Poly-A lengths with other viruses
-* 03. How to make phylogenetic tree of COVID-19
+1. How to calculate GC-content of COVID-19
+1. How to compare Poly-A lengths with other viruses
+1. How to make phylogenetic tree of COVID-19
 
 ## Plan
 
