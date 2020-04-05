@@ -55,3 +55,4 @@ In this section we can also communicate with #htvs (Virtual Screening) as they â
 * [NÃºria Queralt Rosinach](https://github.com/NuriaQueralt) (interested)
 * [Olaitan I. Awe](https://github.com/laitanawe)
 * [Noushin Nabavi](https://github.com/NoushinN)
+* [Daniel Siqueira de Oliveira](https://github.com/danysdo)
