@@ -1,11 +1,9 @@
-## Background
+## Background and Objective
 
-* Time to learn about virus genome at home
-* Time to learn about reproducibility at home
+* Many people have time to learn about virus genome at home
+* Create a home learning material for bioinformatics beginners
 
-## Objectives
-
-* Create [a home learning material](https://github.com/pitagora-network/home-learning) for bioinformatics beginners
+![Background](https://user-images.githubusercontent.com/4862919/78474337-132c4e00-776e-11ea-86da-6f09aaa1aef8.jpg)
 
 ## Links
 
