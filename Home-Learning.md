@@ -22,3 +22,4 @@
 * [Victoria Dominguez Del Angel](https://github.com/vdda)
 * [Hirotaka Suetake](https://github.com/suecharo)
 * [Makoto Ikeda](https://gitgub.com/percipere)
+* [Tomoya Tanjo](https://github.com/tom-tan)
