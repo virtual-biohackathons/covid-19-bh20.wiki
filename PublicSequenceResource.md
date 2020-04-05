@@ -52,10 +52,10 @@ able to collaborate on this. Galaxy team, wdyt?
 ## Work plan revisit (proposal)
 This should define the pieces and what BH groups might takes on which topic. The change compared to the plan above is that we aim for a data repository as goal, while leaving the output website to "consuming applications" if they wish. (A consuming application could also be a public resource I guess, does that make sense?). 
 
-1. (Yellow) Raw sequence up-loader (Pjotr, Workflows) and sample metadata (Ontology, FAIR Data)
-1. (Pink) Workflows and workflow meta data (Workflow, FAIR Workflow Hub)
-1. (Blue) Workflow output (Workflow, VGGraph, ...) 
-1. (Orange) Data repository: Searchable data access (Ontology, FAIR Data)
+1. (Yellow) Raw sequence up-loader (Pjotr, [Workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows)) and sample metadata ([Ontology](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Ontology), [FAIR Data](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/FairData))
+1. (Pink) Workflows and workflow meta data ([Workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows), [Workflow hub](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflow-Hub))
+1. (Blue) Workflow output ([Workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows), [Pangenome](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Pangenome), ...) 
+1. (Orange) Data repository: Searchable data access (Ontology, [FAIR Data](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/FairData))
 1. (Green) Applications: Different applications and BH subgroups could consume the data (All interested Applications)  
 
 [diagram missing]
