@@ -11,13 +11,18 @@ Josiah: After some debate, I decided to create a second project for a [[Pangenom
 #### Specific use cases.  
 
 *Protein-level features*
+
 In my personal opinion (Ben Busby), it may be particularly productive to look at the less conserved satellite genes near the S locus.  
 
 We may also want to look at amino acid 614 of the spike protein. This is in an unstructured loop, presumably between presumably transmembrane helices.  This may be involved in immune evasion. We should look at correspondence between SARS-1 and SARS-2 at this position.  
 
 Being able to see these loci in the context of each other, as well as the CoVID genomes in general, may be very beneficial in terms of subclassing the virus wrt human reaction.
 
-Seconding Ben Busby's point. These types of variable regions are seen in other RNA viruses, like HIV for sure. Some are also tied to biological switches, believed to control tropism between tissues (V3 region of gp120). We might find something like that for SARS-CoV-2 if variants at the protein/amino acid level. Would be interesting to see if we can look at variants near recently annotated RNA features as well. See some sources below.
+Seconding Ben Busby's point. These types of variable regions are seen in other RNA viruses, like HIV for sure. Some are also tied to biological switches, believed to control tropism between tissues (V3 region of gp120). We might find something like that for SARS-CoV-2 if variants at the protein/amino acid level. 
+
+*Nucleic acid-level features*
+
+Would be interesting to see if we can look at variants near recently annotated RNA features as well. See some sources below.
 
 HIV receptor tropism RE: V3 (some papers)
 
