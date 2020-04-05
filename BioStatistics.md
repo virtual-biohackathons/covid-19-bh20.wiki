@@ -4,6 +4,10 @@ Creating SEIR, infection, deducing the impact of policies (or lack thereof) on i
 
 For the time being, there is a #biostats channel on the Slack group (check out the virtual-biohackathon@googlegroups.com group for the invitation link). During the BioHackathon, we'll update this section.
 
+### Coordination calls
+
+- 1st e-meeting Sunday, April 5th @ 16:00 CEST, using zoom. Registration link [here](https://zoom.us/meeting/register/uZclfu-hqjwjenhvRFaf9JRf6UMU8_SpFQ) - in order to get the connection details. Feel free to ping Fotis or Janne on the slack channel if there are any issues connecting. For live notes/minutes, check the [HackMD link here](https://hackmd.io/@fpsom/covid-19-bh-biostats).
+
 ## Resources
 
 Please check out the [Datasets and Tools page](https://github.com/virtual-biohackathons/covid-19-bh20/blob/master/datasets_and_tools.md).
