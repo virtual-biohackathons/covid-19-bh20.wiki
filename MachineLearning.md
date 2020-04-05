@@ -12,6 +12,8 @@ For the time being, there is a #machinelearning channel on the Slack group (chec
 Please check out the [Datasets and Tools page](https://github.com/virtual-biohackathons/covid-19-bh20/blob/master/datasets_and_tools.md).
 
 Any new resources you might have in mind, please add them there directly.
+## Project Home
+[GitHub Repo](https://github.com/orgs/covid19-bh-machine-learning/)
 
 ## Ideas for Projects
 
