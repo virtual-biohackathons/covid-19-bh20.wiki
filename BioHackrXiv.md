@@ -12,3 +12,7 @@ In this group we will work on the mini-publications infrastructure for the BioHa
 # Communication
 
 We communicate mostly by E-mail.
+
+# Topics
+
+1. [Author instructions](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Author-instructions)
