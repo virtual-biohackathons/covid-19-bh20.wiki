@@ -18,3 +18,4 @@
 
 * [Pitagora Network](https://github.com/pitagora-network)
 * [Ryota Yamanaka](https://github.com/ryotayamanaka)
+* [Tazro Ohta](https://github.com/inutano)
