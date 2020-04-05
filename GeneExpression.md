@@ -55,6 +55,7 @@ Initial work: https://github.com/NCBI-Codeathons/omopomics -- working with OHDSI
 
 https://github.com/NCBI-Codeathons/ViraVate
 
+Perhaps future collab with these folks: https://www.hackseq.com/rna
 
 ## Participants
 (Feel free to add your name)
