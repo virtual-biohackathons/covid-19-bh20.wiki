@@ -44,3 +44,4 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 * Tiago Lubiana (twitter: [@lubianat](https://twitter.com/konradfoerstner), GitHub: [lubianat](https://github.com/lubianat))
 * José Mª Fernández
 * Kasun Samarasinghe
+* Susanna Ånäs
