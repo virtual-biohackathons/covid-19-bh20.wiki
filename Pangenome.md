@@ -10,6 +10,7 @@ Josiah: After some debate, I decided to create a second project for a [[Pangenom
 
 #### Specific use cases.  
 
+*Protein-level features*
 In my personal opinion (Ben Busby), it may be particularly productive to look at the less conserved satellite genes near the S locus.  
 
 We may also want to look at amino acid 614 of the spike protein. This is in an unstructured loop, presumably between presumably transmembrane helices.  This may be involved in immune evasion. We should look at correspondence between SARS-1 and SARS-2 at this position.  
