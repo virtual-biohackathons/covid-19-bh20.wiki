@@ -77,3 +77,4 @@ Perhaps future collab with these folks: https://www.hackseq.com/rna
 * [Andrea Guarracino](http://bioinformationx.com/index.php/profile/?smid=1065)
 * [Ben Busby](https://github.com/dcgenomics)
 * [Kostis Zagganas](https://github.com/zagganas)
+* [Marielena Georgaki](https://github.com/mgeorgaki)
