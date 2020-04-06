@@ -97,7 +97,7 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 * ELIXIR Compute Platform Resources
 ELIXIR Nodes run [computing services](https://elixir-europe.org/services/tag/compute) that can be accessed by research projects. Many additional computing resources have been made available to support COVID-19 research projects including: 
-  * Access to Docker Orchestrators including Mesos and OpenStack access, GPUs - ask on the slack tech Helpdesk channel for assistance
+  * Access to Docker Orchestrators including Mesos and OpenStack access, Kubernetes/OKD and potentially GPUs where needed. For access request & other queries please join  `#elixir-resources`slack [channel](https://join.slack.com/share/I0113JB2P9Q/tHQPzqdxPXJjPpAcRrNJxwt5/enQtMTAzNzYyMzA5MTMzMC1jYmI1MTkzNGQ2ZTZiMTExZjhmYTQzNGMyNDllOWYwOTAyZDllNmEyNTkwNGM1NTE5NTllNDVkMzljMmY4ZWM1)
   * [de.NBI cloud](https://www.denbi.de/news/866-de-nbi-cloud-resources-available-to-fight-covid-19) provides priority access for projects relating to COVID-19
   * CSC (ELIXIR-FI) has [prioritised access](https://www.csc.fi/-/resursseja-covid-19-pandemian-vastaiseen-tutkimukseen) to its [cloud services](https://research.csc.fi/computing) for COVID-19 research 
   * [e-INFRA CZ](https://e-infra.cz) (ELIXIR-CZ) offer relaxed access conditions to supercomputer resources, storage services and distributed compute resources
@@ -105,13 +105,6 @@ ELIXIR Nodes run [computing services](https://elixir-europe.org/services/tag/com
   * EMBL-EBI is contributing [EMBASSY Cloud resources](https://www.embassycloud.org) as detailed on the European Open Science Cloud, [EOSC Marketplace](https://marketplace.eosc-portal.eu/services/embassy-cloud)
   * SIB (ELIXIR-CH) is providing a ready-to-use slurm workload manager with a scientific software stack via the [ExPASy SIB Portal](https://www.expasy.org/)
   * ELIXIR-CH and ELIXIR-FI are working together to provide a common Virtual Machine (VM) that contains key resources in a single directory for e.g. collaborative teams and hackathon type events. This helps lower technical barriers and get more people involved more quickly.
-
-* OpenStack
-  * ELIXIR nodes offer OpenStack services for research. For access request & other queries please join  `#elixir-resources`slack [channel](https://join.slack.com/share/I0113JB2P9Q/tHQPzqdxPXJjPpAcRrNJxwt5/enQtMTAzNzYyMzA5MTMzMC1jYmI1MTkzNGQ2ZTZiMTExZjhmYTQzNGMyNDllOWYwOTAyZDllNmEyNTkwNGM1NTE5NTllNDVkMzljMmY4ZWM1)
-
-* Kubernetes/OKD
-  * ELIXIR nodes offer K8s & OKD services for research. For access request & other queries please join  `#elixir-resources`slack [channel](https://join.slack.com/share/I0113JB2P9Q/tHQPzqdxPXJjPpAcRrNJxwt5/enQtMTAzNzYyMzA5MTMzMC1jYmI1MTkzNGQ2ZTZiMTExZjhmYTQzNGMyNDllOWYwOTAyZDllNmEyNTkwNGM1NTE5NTllNDVkMzljMmY4ZWM1)
-
 * Google Cloud Platform(?)
 
 ## HPC and supercomputing
