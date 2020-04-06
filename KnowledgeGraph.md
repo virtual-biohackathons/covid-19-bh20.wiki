@@ -25,9 +25,10 @@ Sources of data:
 * [Tiffany Callahan](https://github.com/callahantiff)
 * [Luca Cappelletti](https://github.com/LucaCappelletti94)
 * [Vida Ravanmehr](https://github.com/vidarmehr)
-* [Keywan Hassani-Pak](https://github.com/keywanhp) 
-* [Joseph Hearnshaw](https://github.com/josephhearnshaw)
-* [Marco Brandizi](https://github.com/marco-brandizi)
+* [Keywan Hassani-Pak](https://github.com/keywanhp), KnetMiner
+* [Joseph Hearnshaw](https://github.com/josephhearnshaw), KnetMiner
+* [Marco Brandizi](https://github.com/marco-brandizi), KnetMiner
+* [Ajit Singh](https://github.com/AjitPS), KnetMiner
 * [Kasun Samarasinghe](https://github.com/kwsamarasinghe)
 * lydie.lane@sib.swiss , neXtProt
 * alain.gateau@sib.swiss, neXtProt
