@@ -111,7 +111,6 @@ For details, tasks and participants, see sub-topic [Workflow Hub](Workflow-Hub).
 
 -------------------------
 
-# To Be FAIRified
+# Currently Being FAIRified
 
-Mark Wilkinson  @Mark Wilkinson  http://w3id.org/DAV/coronavirus/To_Be_Fairified/sampledata.zip 
-
+Mark Wilkinson  @Mark Wilkinson  [Ministerio de Sanidad sobre coronavirus España](https://covid19.isciii.es/) (link to up-to-date data in bottom left)
