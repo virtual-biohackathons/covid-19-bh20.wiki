@@ -61,18 +61,19 @@ This should define the pieces and what BH groups might takes on which topic. The
 ![](https://raw.githubusercontent.com/virtual-biohackathons/covid-19-bh20/master/images/overview_pubSeqRes.png)
 
 ### Deliverable Yellow  
-**Raw sequence up loader**
+**Raw sequence up loader (coordinator Peter)**
 * Provide a way to easily and securely upload data
 * As POC a command line tool for submission (e.g. python) would be sufficient
 
-**(Sample) meta data**
+**(Sample) meta data (coordinator Thomas)**
 * Define a meta data model to go along with a raw sequence submission. 
 * Provide a way to validate a metadata file against the defined model (e.g. python) so it could be included/combined with the raw sequence up-loader 
 ### Deliverable Blue
-**Workflows**
+**Workflows (coordinator Tazro with support Eric+Michael)**
 * Take raw data submission and its meta data and execute workflows
 
 **Workflow Data HUB**
-* ? 
 ### Deliverable Orange
-* ?
+
+## Use Cases
+1. Fasta uploader + (some minimal) metadata, fed into workflow to create a VG
