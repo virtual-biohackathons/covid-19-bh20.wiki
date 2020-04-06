@@ -9,6 +9,7 @@ In this group we will work on the mini-publications infrastructure for the BioHa
 - Erick Antezana
 - Leyla Garcia
 - Ben Busby
+- Ali Haider Bangash (hhaider4@gmail.com)
 
 # Communication
 
