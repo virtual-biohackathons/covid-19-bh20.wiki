@@ -37,6 +37,8 @@ GraphAligner or a similar technique might be able to get polished versions of fu
 
 We have already sketched out this project in a related git repo on [viral pangenome assembly](https://github.com/ekg/viral-assembly).
 
+Update 3: [Practice dataset for RNA viral assembly.](https://github.com/GenerGener/HIV-ONT-Datasets) Data from 6kb amplicons (simulated ideal native RNA reads). 
+
 ### Assembly from short amplified reads
 
 Similar to the previous, but trickier as PCR tiling amplification doesn't necessarily make a contiguous genome that we can easily work with.
@@ -102,7 +104,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195025/
 [And in HIV-2](https://academic.oup.com/jid/article/205/1/111/875841)
 [SARS-CoV-2 RNA preprint](https://www.biorxiv.org/content/10.1101/2020.03.05.976167v2)
 
-Update: I just emailed corresponding author for SARS-CoV-2 RNA preprint above to see if they are willing to share RNA mod loci from their run. Will update when they respond, but just FYI they're in AUS.
+Update 1: I just emailed corresponding author for SARS-CoV-2 RNA preprint above to see if they are willing to share RNA mod loci from their run. Will update when they respond, but just FYI they're in AUS.
+
+Update 2: This info is in version 2 of their preprint!
 
 ## Participants
 
