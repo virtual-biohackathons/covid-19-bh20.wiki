@@ -59,7 +59,7 @@ For instance describe/package as an [RO-Crate](https://w3id.org/ro/crate/):  (MD
 
 I have created a Linked Data Platform endpoint on my institutional server in Madrid for us to use for back-end storage.  It uses [Virtuoso's LDP implementation](https://hub.docker.com/r/markw/ldp_server) (so we get SPARQL over the Linked Data submitted to that server):
 
-  - https://w3id.org/FAIR_COVID19/DAV/coronavirus/  (note the trailing slash!)
+  - https://w3id.org/FAIR_COVID19/DAV/coronavirus/ro-crates/  (note the trailing slash!)
 
   - For GET operations, you need no un/pw
 
@@ -67,13 +67,15 @@ I have created a Linked Data Platform endpoint on my institutional server in Mad
 
   - The endpoint for PUT/POST operations is: http://ldp.cbgp.upm.es:8890/DAV/coronavirus/   
 
+(see below for the curl command to push data into that Container.  Please choose a unique identifier for your crate, make it an LDP container, and then push the crate into it.)
+
 There is NOTHING on that server that is in any way valuable - it is entirely used for FAIR training - so we can make as many mistakes as we need to and I can wipe the DB and start again if necessary.  Alternately, you can download the image linked above, and run it on localhost for your tests.
 
 Please be "good citizens" and start by creating a sub-container inside of the /coronavirus/ container where you can store your information.  Please remember that LDP Containers have a trailing slash!  I believe that the Virtuoso implementation of LDP can ingest both Turtle and JSON-LD for the purposes of SPARQL, but I have only ever tried Turtle so I cannot promise the latter.  The SPARQL endpoint is:  https://w3id.org/FAIR_Training_LDP/sparql
 
-Typical Interaction:
+### Typical Interaction:
 
-To create your "home" Container:  
+To create your "home" or "unique crate" Container:  
 Create a file "container.ttl" that contains a small piece of turtle:
 
 `
@@ -83,7 +85,7 @@ Create a file "container.ttl" that contains a small piece of turtle:
 
 To upload this to the server:
 
-` curl -v -H "Accept: text/turtle" -H "Content-type: text/turtle" -u hackathon:********** --data-binary @container.ttl -H "Slug: myProjectName" http://ldp.cbgp.upm.es:8890/DAV/coronavirus/ `
+` curl -v -H "Accept: text/turtle" -H "Content-type: text/turtle" -u hackathon:********** --data-binary @container.ttl -H "Slug: myCrateName" http://ldp.cbgp.upm.es:8890/DAV/coronavirus/ro-crates/ `
 
 (note that the trailing slash is required for containers! If you miss it, you will get a 301 redirect)
 
