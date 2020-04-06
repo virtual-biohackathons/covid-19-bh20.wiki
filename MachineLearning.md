@@ -83,16 +83,16 @@ The `.read()` method returns a SeqRecord object when the target FASTA has a sing
     'ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGAT...'
 
 ## Vectorization
-There are many ways to take this sequence data and apply a transformation that makes it suitable for machine learning applications. The simplest example would be to reduce the sequence to a single summary statistic such as GC content.
+There are many ways to take this sequence data and apply a transformation that makes it suitable for machine learning applications. The simplest example would be to reduce the sequence to a single summary statistic such as [guanine-cytosine content](https://en.wikipedia.org/wiki/GC-content) (GC) content.
 Example:
 
     >>> from Bio.SeqUtils import GC
     >>> GC(seq.seq)
     37.97277865097148
 
-This is obviously extremely reductive and is unlikely to contain much information about any response variables we might be interested in modeling.
+This is obviously extremely reductive and is unlikely to contain much information about any response variables we might be interested in modelling.
 
-Another approach would be to take K-sized substrings, known as K-mers. The DNA class from [Scikit-bio](http://scikit-bio.org/) has convenient methods to produce K-mer counts from a sequence string.
+Another approach would be to take K-sized substrings, known as [K-mers](https://en.wikipedia.org/wiki/K-mer). The DNA class from [Scikit-bio](http://scikit-bio.org/) has convenient methods to produce K-mer counts from a sequence string.
 Example:
 
     >>> from skbio import DNA
@@ -123,7 +123,7 @@ Choosing different K sizes allows for tuning the dimensionality of the data repr
 
 Left here for reference / legacy - refer to the [covid19-bh-machine-learning GitHub repo](https://github.com/covid19-bh-machine-learning) for details.
 
-Investigating Multi-Layer Perceptrons, Convolutional Neural Networks, Regression Models, and Ensembl methods for prediction of disease progression, impact of geographical distribution, etc.
+Investigating Multi-Layer Perceptrons, Convolutional Neural Networks, Regression Models, and Ensembl methods for prediction of disease progression, the impact of geographical distribution, etc.
 
 _(Side Note: There seems to be some overlap between this Task and the [BioStatistics](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/BioStatistics) Task. It may be worth considering merging these two.)_
 
