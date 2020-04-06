@@ -142,3 +142,4 @@ Fork from https://github.com/galaxyproject/SARS-CoV-2.
 - [Sangram Keshari Sahu](https://github.com/sk-sahu)
 - [Ben Busby](https://github.com/dcgenomics)
 - [Tomas Masson](https://github.com/tomasMasson)
+- [Jose Espinosa-Carrasco](https://github.com/joseespinosa)
