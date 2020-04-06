@@ -35,5 +35,6 @@ https://www.theregister.co.uk/2020/03/26/singapore_tracetogether_coronavirus_enc
 Participants
 * Pjotr Prins
 * Yasunori Yamamoto (coordinator)
+* [Ali Haider Bangash](https://www.linkedin.com/in/hhaider5/)
 
 
