@@ -10,6 +10,7 @@ Before this Hackathon, the [Graph Genome Browser Consortium](http://graphgenome.
 * Joerg Hagmann
 * Ben Busby
 * Pierre Marijon
+* Toshiyuki Yokoyama
 * 26+ participants
 
 ## Specification and Documentation
