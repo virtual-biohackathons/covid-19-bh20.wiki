@@ -105,6 +105,8 @@ ELIXIR Nodes run [computing services](https://elixir-europe.org/services/tag/com
   * EMBL-EBI is contributing [EMBASSY Cloud resources](https://www.embassycloud.org) as detailed on the European Open Science Cloud, [EOSC Marketplace](https://marketplace.eosc-portal.eu/services/embassy-cloud)
   * SIB (ELIXIR-CH) is providing a ready-to-use slurm workload manager with a scientific software stack via the [ExPASy SIB Portal](https://www.expasy.org/)
   * ELIXIR-CH and ELIXIR-FI are working together to provide a common Virtual Machine (VM) that contains key resources in a single directory for e.g. collaborative teams and hackathon type events. This helps lower technical barriers and get more people involved more quickly.
+* [Common Workflow Language](https://www.commonwl.org) (CWL) execution via the Arvados platform
+  * https://biohackathon.curii.com/ (Free, courtesy of Curii, Inc. and Amazon AWS)
 * Google Cloud Platform(?)
 
 ## HPC and supercomputing
