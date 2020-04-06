@@ -96,7 +96,7 @@ For more complex interactions, see the options in the HTTP headers.
 
 ### Accumulate missing properties
 
-Set up a Wiki page where people can deposit any properties/classes that are currently missing from existing ontologies.  We could then contact appropriate vocabulary providers and try to have these added.
+A page where people can deposit any properties/classes that are currently missing from existing ontologies.  https://docs.google.com/document/d/1HWp2EvTRCn-lNSoN5RF_XLcbbT9j8IrGkMQXcgjdbTI/edit#heading=h.rbnwes4ofzsi (shared with the Ontology team)
 
 
 ### Workflow Hub - registering COVID-19 workflows as FAIR
