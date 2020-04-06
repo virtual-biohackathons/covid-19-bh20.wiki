@@ -59,3 +59,20 @@ This should define the pieces and what BH groups might takes on which topic. The
 1. (Green) Applications: Different applications and BH subgroups could consume the data (All interested Applications)  
 
 [diagram missing]
+
+### Deliverable Yellow  
+**Raw sequence up loader**
+* Provide a way to easily and securely upload data
+* As POC a command line tool for submission (e.g. python) would be sufficient
+
+**(Sample) meta data**
+* Define a meta data model to go along with a raw sequence submission. 
+* Provide a way to validate a metadata file against the defined model (e.g. python) so it could be included/combined with the raw sequence up-loader 
+### Deliverable Blue
+**Workflows**
+* Take raw data submission and its meta data and execute workflows
+
+**Workflow Data HUB**
+* ? 
+### Deliverable Orange
+* ?
