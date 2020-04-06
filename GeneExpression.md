@@ -49,6 +49,7 @@ https://www.nature.com/articles/s41467-019-08831-9
 https://science.sciencemag.org/content/367/6473/45.full
 https://www.biorxiv.org/content/10.1101/2020.03.22.002386v1
 * https://www.covid19hg.org/
+* https://www.covidhge.com/
 
 Comparing drug response RNAseq profiles, as well as making it possible to detect chronic diseases that may arise from CoVID-19. https://github.com/NCBI-Codeathons/ViraVate
 
