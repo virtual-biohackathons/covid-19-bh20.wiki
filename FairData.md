@@ -44,7 +44,7 @@ We have set-up a Web location where you can deposit data that should be "fairifi
 
 ### Repackage SARS-CoV-2 sequences
 
-* https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/
+ * https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/ *(in progress by MarkW)*
 
 ### FAIRify (add metadata, identifiers, etc) reproducible research
 
@@ -117,7 +117,6 @@ For details, tasks and participants, see sub-topic [Workflow Hub](Workflow-Hub).
 - [European Centre for Disease Prevention and Control](https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide)
 - [Automated Data Collection: COVID-19/SARS-COV-2 Cases in EU by Country, State/Province/Local Authorities, and Date](https://github.com/covid19-eu-zh/covid19-eu-data)
 - [EBI Data](https://www.ebi.ac.uk/ena/pathogens/covid-19)
-- [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
 - [nCoV sequences GISAID](https://www.gisaid.org/epiflu-applications/next-hcov-19-app/)
   - Please be aware of the licenses
 - [Kaggle (all COVID-19 Related challenges)](https://www.kaggle.com/covid19)
@@ -129,3 +128,5 @@ For details, tasks and participants, see sub-topic [Workflow Hub](Workflow-Hub).
 # Currently Being FAIRified
 
 Mark Wilkinson  @Mark Wilkinson  [Ministerio de Sanidad sobre coronavirus España](https://covid19.isciii.es/) (link to up-to-date data in bottom left)
+
+Mark Wilkinson @Mark Wilkinson [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
