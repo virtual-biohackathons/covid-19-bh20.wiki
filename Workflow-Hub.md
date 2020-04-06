@@ -62,6 +62,7 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
   * **Final call**: Thursday 2020-04-09 16:00 BST / 17:00 CEST
     * (Good Friday bank holiday in many countries)
   * **Mid term webinar for all BioHackathon**: Wednesday 13:00 BST / 14:00 CEST
+    * Webinar call details, see https://groups.google.com/forum/#!forum/virtual-biohackathon
   * **Wrap-up for all BioHackathon**: Saturday wrap report.
 
 ## Tasksroll call, task prioritizing_
