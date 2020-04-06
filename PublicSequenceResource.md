@@ -58,7 +58,7 @@ This should define the pieces and what BH groups might takes on which topic. The
 1. (Orange) Data repository: Searchable data access ([Ontology](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Ontology), [FAIR Data](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/FairData))
 1. (Green) Applications: Different applications and BH subgroups could consume the data (All interested Applications)  
 
-[diagram missing]
+![](https://raw.githubusercontent.com/virtual-biohackathons/covid-19-bh20/master/images/overview_pubSeqRes.png)
 
 ### Deliverable Yellow  
 **Raw sequence up loader**
