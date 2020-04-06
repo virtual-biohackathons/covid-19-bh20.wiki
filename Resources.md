@@ -110,6 +110,7 @@ ELIXIR Nodes run [computing services](https://elixir-europe.org/services/tag/com
 ## HPC and supercomputing
 
 * COVID-19 HPC offers resources for research. See [COVID-19 HPC](https://covid19-hpc.mybluemix.net/)
+* Some ELIXIR supercomputing resources also available via Cloud Resources (see above)
 
 ## Other
 
