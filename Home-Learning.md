@@ -11,7 +11,7 @@
 1. [How to calculate GC-content of COVID-19](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7)
 1. How to compare Poly-A lengths with other viruses
 1. How to make a phylogenetic tree of COVID-19
-1. How to download the sequence of the COVID-19 from the public data archive (M.I)
+1. [How to download the sequence of the COVID-19 from the public data archive](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy)
 
 ## Working Plan
 
