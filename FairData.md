@@ -4,7 +4,7 @@ As an initial remark about data sharing: SARS-CoV-2 genomes are sequenced by a v
 
 ## Strategy
 
-[FAIRification Strategy] Stawman for Monday 0900 CEST meeting
+[FAIRification Strategy](FAIRification-Strategy) Stawman for Monday 0900 CEST meeting
 
 
 ## Communication
