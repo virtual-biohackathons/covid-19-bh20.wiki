@@ -96,8 +96,26 @@ Another approach would be to take K-sized substrings, known as K-mers. The DNA c
 Example:
 
     >>> from skbio import DNA
-    >>>> DNA(str(seq.seq)).kmer_frequencies(5)
+    >>> DNA(str(seq.seq)).kmer_frequencies(5)
+    >>> kmers = DNA(str(seq1.seq)).kmer_frequencies(5)
+    >>> kmers
     {'ATTAA': 60, 'TTAAA': 95, 'TAAAG': 64, 'AAAGG': 45, 'AAGGT': 46, 'AGGTT': 51, 'GGTTT': 55, 'GTTTA': 69, 'TTTAT': 75,...}
+
+We can use this returned dictionary to easily assemble a matrix using the pandas DataFrame constructor. Let's pull in the original SARS genome to demonstrate:
+
+        >>> seq2 = SeqIO.read("AY274119.3.fasta",'fasta')
+        >>> seq2    
+        SeqRecord(seq=Seq('ATATTAGGTTTTTACCTACCCAGGAAAAGCCAACCAACCTCGATCTCTTGTAGA...AAA', SingleLetterAlphabet()), id='AY274119.3', name='AY274119.3', description='AY274119.3 Severe acute respiratory syndrome-related coronavirus isolate Tor2, complete genome', dbxrefs=[])
+        >>> kmers2 = DNA(str(seq2.seq)).kmer_frequencies(5)
+        >>> import pandas as pd
+        >>> pd.DataFrame([kmers,kmers2])
+       AAAAA  AAAAC  AAAAG  AAAAT  AAACA  AAACC  AAACG  AAACT  AAAGA  AAAGC  \
+    0     85     59     66     70     75     42     18     56     73     30   
+    1     66     41     53     63     62     33     16     44     52     24   
+    
+       ...    TTTCG  TTTCT  TTTGA  TTTGC  TTTGG  TTTGT  TTTTA  TTTTC  TTTTG  TTTTT  
+    0  ...       11     63     56     58     55     88     90     51     97     61  
+    1  ...       19     80     49     53     50     56     64     46     67     39  
 
 Choosing different K sizes allows for tuning the dimensionality of the data representation, but can be constrained by low fidelity of replication in RNA virus genomes. As the size of K increases the feature space expands very quickly, i.e. theoretical K-mers of size 13 are 4^13 = 67108864. Vectors of this size require special data structures for efficient storage in memory when most of the entries in the vector become 0. These are implemented in Scipy as [Sparse Matrices](https://docs.scipy.org/doc/scipy/reference/sparse.html) and require special routines for efficient construction and operations. Luckily, many routines in [Sci-kit learn](https://scikit-learn.org/stable/auto_examples/linear_model/plot_lasso_dense_vs_sparse_data.html) allow for these sparse objects to be passed to `.fit()` methods. Feature vectors designed using these K-mer substrings can be represented as an array of *Z* integer counts, or as a boolean vector that tracks the presence or absence of set membership. These feature extraction parameter choices can influence the interpretation of downstream analysis and choice of methods.
 
