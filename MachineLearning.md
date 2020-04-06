@@ -44,6 +44,8 @@ We've setup a dedicated [GitHub organization here](https://github.com/covid19-bh
 
 ## Resources
 
+Find the starter introductory code to read .fasta files at [Biopython library- CoVid 2019 BH20- starter notebook](https://colab.research.google.com/drive/148W8er6RXXI21gS_9yJFNx97C_SFyKPy)
+
 Please check out the [Datasets and Tools page](https://github.com/virtual-biohackathons/covid-19-bh20/blob/master/datasets_and_tools.md).
 
 Any new resources you might have in mind, please add them there directly.
