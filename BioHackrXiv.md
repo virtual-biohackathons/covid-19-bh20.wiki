@@ -42,7 +42,7 @@ We communicate mostly by E-mail.
 * Fix web-based PDF generator
   * We can host it at http://preview.biohackrxiv.org/ or similar (under the subdomain)
 
-### Submission process
+## Submission process
 
 
 Plan A:
@@ -72,14 +72,16 @@ Plan D:
 
 Plan A might be the simplest. Plan D might be best for now if we consider making use of the Markdown for text processing in the near future, such as text mining (to extract topics, evaluate trends, show statistics) or automatic language translation (e.g., to Japanese).
 
-How to generate Markdown (Word, LaTeX) to PDF
+### How to generate Markdown (Word, LaTeX) to PDF
+
 * Markdown -> PDF (generated through the command or our service)
   * Run https://github.com/biohackrxiv/bhxiv-gen-pdf by author
   * Use the service at http://preview.biohackrxiv.org/ or somewhere else
 * Word -> PDF
 * LaTex -> PDF
 
-Where to put the Markdown draft and how to notify the editors?
+### Where to put the Markdown draft and how to notify the editors?
+
 * One ad hoc idea is:
   * Author puts the materials at our repository [GitHub](https://github.com/biohackrxiv/YYYY-MM-DD-First-Author/) or author's own Git repo at anywhere
   * Inform editors where the repository is by submitting empty PDF only with URL of the above repo to BioHackrXiv.
