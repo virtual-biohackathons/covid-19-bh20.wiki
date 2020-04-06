@@ -135,3 +135,4 @@ Update 2: This info is in version 2 of their preprint!
 * [Ben Busby](https://github.com/dcgenomics)
 * [Alex Gener](https://github.com/GenerGener) Knows: HIV virology, long read sequencing + analysis (sequence, some base modification workflows), some RNA-seq. Learning: graph genome software implementation. 
 * [Eric Dawson](https://github.com/edawson)
+* [Jonas Sibbesen](https://github.com/jonassibbesen)
