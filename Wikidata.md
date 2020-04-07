@@ -47,3 +47,4 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 * Susanna Ånäs
 * Daniel Mietchen
 * [Birgit Meldal](https://www.ebi.ac.uk/about/people/birgit-meldal) (curator at EMBL-EBI [Complex Portal](https://www.ebi.ac.uk/complexportal) & [IntAct](https://www.ebi.ac.uk/intact), Twitter: [@bmeldal](https://twitter.com/bmeldal))
+* [Friederike Ehrhart] (https://github.com/fehrhart)
