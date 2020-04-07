@@ -18,7 +18,7 @@ We will provide an interface to display annotations in a similar fashion as done
 
 - Add your name into list below (just edit this page)
 - Check out the [github repo for this project](https://github.com/SWISS-MODEL/covid-19-Annotations-on-Structures)
-- Join the Slack channel [#annotations-on-structures](https://join.slack.com/share/I011CJN88TS/oeetyIFkE0D7vVYMteLWX2xB/enQtMTA0NjYzNDI4MDk0NC05NGMyZDliMTc5MzBlYjBmN2FmYjkxNjU0Y2Y0MjQ4ZjJiODE2YTkxZWNiMDUxMTNhNjQ5NDcwM2YwOTYzY2Qx)
+- Join the Slack channel [#annotations-on-structures](https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-cuur40oj-wdrVz50NocwVrH7vgKTdPg)
 
 ## Participants
 
