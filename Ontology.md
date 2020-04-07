@@ -9,6 +9,7 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 * Yongqun "Oliver" He
 * Danielle Welter
 * Philippe Rocca-Serra
+* Claus Weiland
 
 # Calls and Meeting details:
 ----------------------------------------
