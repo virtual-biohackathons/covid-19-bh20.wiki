@@ -47,7 +47,7 @@ Sources of data:
 ### Participants
 
 - Participants/responsible: alexgarciac@gmail.com
-- Participants: [Trish Whetzel](https://github.com/twhetzel) [Ali Haider Bangash](https://github.com/hhaider15)
+- Participants: [Ali Haider Bangash](https://github.com/hhaider15)
 - [Ulrich Rabenstein](https://github.com/urabenst)
 - [José Antonio Bernabé Díaz](https://github.com/neobernad)
 - Bryan 
