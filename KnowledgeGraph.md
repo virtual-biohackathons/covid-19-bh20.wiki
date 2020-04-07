@@ -32,7 +32,7 @@ Sources of data:
 * [Kasun Samarasinghe](https://github.com/kwsamarasinghe)
 * lydie.lane@sib.swiss , neXtProt
 * alain.gateau@sib.swiss, neXtProt
-
+* [Xavier Garnier](https://github.com/xgaia): [AskOmics](https://github.com/askomics/flaskomics)
 
 ## Covid Literature Faceted Browsing 
  
