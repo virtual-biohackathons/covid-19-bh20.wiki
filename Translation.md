@@ -25,6 +25,9 @@ There are plenty of useful resources written in English and to translate them in
 ## Communication Channel
 * https://virtualbiohac-xt62674.slack.com/ (#translation)
 
+## Work Summary
+https://docs.google.com/spreadsheets/d/14LN9J3gKUFkfNb_lGR5OgtfhiFabVGHs7MUkzoC5oYA/edit#gid=0
+
 ## Participants
 (Feel free to add your name)
 * [Yasunori Yamamoto](https://github.com/yayamamo) (translating to Japanese) (coordinator)
