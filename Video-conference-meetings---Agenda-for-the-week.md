@@ -20,7 +20,7 @@
 # Webinars
 * Wednesday, right after the mid-term meeting, ELIXIR Europe, Jerry Lanfear
 * Thursday CWL webinar (Michael Crusoe, confirmed, 12:00 UTC)
-* Thursday Arvados (not confirmed)
+* Thursday Arvados (Peter , confirmed, 13:00 UTC)
 * Anyone else? Please let is know at the #general channel
 * Friday BioHackrXiv submissions (Tentative)
 
@@ -45,30 +45,7 @@
 * How long: From 60 to 90 minutes
 * Similar to daily updates but again from 2 to 3 minutes per topic and we invite all topics to present
 
-## Topic presenters mid-term
-* FAIR Data #fair_data
-* Ontology #ontology
-* Pangenome #pangenome
-* Pangenome Browser #pangenome_browser
-* Workflows #workflows
-* Workflow Hub
-* Machine Learning #machinelearning
-* Knowledge Graph / Knowledge Graphs for COVID-19 # kgs
-* Text Mining & Analysis 
-* Wikidata et al. #wikidata
-* Bio statistics #biostats
-* Policy: moved to RDA working group
-* Virtual Screening # htvs
-* Tracking #tracking
-* Covid 19 Phylogeny #phylogeny
-* Annotations on Structures #annotations-on-structures 
-* Translation #translation
-* Web Development
-* Serratus: Deep homology search for Coronaviridae #serratus
-* Scientific software packaging using Debian irc://irc.debian.org/debian-med
-* Gene Expression #geneexpression
-* Home Learning
-* Public sequence resource #public_sequence_resource
+**Slides:** [Google slides](https://docs.google.com/presentation/d/1FKXdhL0p8nZMcO-JTFz2fTn0hKozqzl3LT28eBzRMUk)
 
 # Wrap-up
 * Day: Wednesday the 8th of April, 2020
@@ -76,31 +53,6 @@
 * Where: Webinars, details updated soon
 * How long: From 60 to 90 minutes
 * Similar to mid-term but presenting outcomes (2 to 3 minutes per topic and we invite all topics to present)
-
-## Topic presenters wrap-up
-* FAIR Data #fair_data
-* Ontology #ontology
-* Pangenome #pangenome
-* Pangenome Browser #pangenome_browser
-* Workflows #workflows
-* Workflow Hub
-* Machine Learning #machinelearning
-* Knowledge Graph / Knowledge Graphs for COVID-19 # kgs
-* Text Mining & Analysis 
-* Wikidata et al. #wikidata
-* Bio statistics #biostats
-* Policy: moved to RDA working group
-* Virtual Screening # htvs
-* Tracking #tracking
-* Covid 19 Phylogeny #phylogeny
-* Annotations on Structures #annotations-on-structures 
-* Translation #translation
-* Web Development
-* Serratus: Deep homology search for Coronaviridae #serratus
-* Scientific software packaging using Debian irc://irc.debian.org/debian-med
-* Gene Expression #geneexpression
-* Home Learning
-* Public sequence resource #public_sequence_resource
 
 
 
