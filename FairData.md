@@ -111,6 +111,23 @@ The curated metadata will be in a FAIR format based on [RO-Crate](https://w3id.o
 
 For details, tasks and participants, see sub-topic [Workflow Hub](Workflow-Hub).
 
+---------------------------
+# Currently Being FAIRified
+
+Mark Wilkinson  @Mark Wilkinson  [Ministerio de Sanidad sobre coronavirus España](https://covid19.isciii.es/) (link to up-to-date data in bottom left)
+
+Mark Wilkinson @Mark Wilkinson [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
+
+[Philippe Rocca-Serra](https://github.com/proccaserra) [SARS-CoV-2 exposed CACO-2 cell - protein profiling - proteome analysis](https://github.com/ISA-tools/PXD017710)
+* available from dedicated [GitHub repository](https://github.com/ISA-tools/PXD017710)
+* original data available from PRIDE with accession number [PXD107710](https://www.ebi.ac.uk/pride/archive/projects/PXD017710) 
+* reannotated dataset available from Zenodo [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3742219.svg)](https://doi.org/10.5281/zenodo.3742219)
+  * metadata available as a [ISA format](https://fairsharing.org/FAIRsharing.53gp75) (ISA-Tab and ISA-JSON)
+  * raw data available as [mzML format](https://fairsharing.org/FAIRsharing.26dmba), converted from raw MS files
+  * derived data available as R ready csv file, long table layout, ready for consumption by ggplot2 R library.
+  * bundled as a [bdbag](https://github.com/fair-research/bdbag) archive.
+  * release via [Zenodo](https://zenodo.org/)
+
 -------------------------
 # TO BE FAIRified
 - [Johns Hopkins repo](https://github.com/CSSEGISandData/COVID-19/tree/master/who_covid_19_situation_reports)
@@ -124,9 +141,3 @@ For details, tasks and participants, see sub-topic [Workflow Hub](Workflow-Hub).
 - [COVID Epidemiology](https://covid19.fyi/#/)  
 - [NY Times data](https://github.com/nytimes/covid-19-data)
 - [NHS Covid19 symptom tracker](https://covid.joinzoe.com/)
-
-# Currently Being FAIRified
-
-Mark Wilkinson  @Mark Wilkinson  [Ministerio de Sanidad sobre coronavirus España](https://covid19.isciii.es/) (link to up-to-date data in bottom left)
-
-Mark Wilkinson @Mark Wilkinson [SARS-CoV-2 sequences GenBank](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
