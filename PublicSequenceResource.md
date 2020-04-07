@@ -69,11 +69,12 @@ This should define the pieces and what BH groups might takes on which topic. The
 * Define a meta data model to go along with a raw sequence submission. 
 * Provide a way to validate a metadata file against the defined model (e.g. python) so it could be included/combined with the raw sequence up-loader 
 ### Deliverable Blue
-**Workflows (coordinator Tazro with support Eric+Michael)**
+**Workflows (coordinator Tazro with support Erik+Michael)**
 * Take raw data submission and its meta data and execute workflows
 
 **Workflow Data HUB**
 ### Deliverable Orange
+* What do we need to make the data repository searchable etc?
 
 ## Use Cases
 1. Fasta uploader + (some minimal) metadata, fed into workflow to create a VG
