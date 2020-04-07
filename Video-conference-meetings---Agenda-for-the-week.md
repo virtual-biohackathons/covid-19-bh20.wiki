@@ -21,7 +21,7 @@
 * Wednesday, right after the mid-term meeting, ELIXIR Europe, Jerry Lanfear
 * Thursday CWL webinar (Michael Crusoe, confirmed, 12:00 UTC)
 * Thursday Arvados (Peter , confirmed, 13:00 UTC)
-* Anyone else? Please let is know at the #general channel
+* Anyone else? Please let us know at the #general channel
 * Friday BioHackrXiv submissions (Tentative)
 
 # Podcasts
