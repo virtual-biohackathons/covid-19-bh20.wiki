@@ -18,8 +18,8 @@
 * Other ways to contribute and future events (Jennifer Harrow)
 
 # Webinars
-* Tuesday Galaxy (not confirmed)
-* Wednesday CWL webinar (Michael Crusoe, confirmed)
+* Wednesday, right after the mid-term meeting, ELIXIR Europe, Jerry Lanfear
+* Thursday CWL webinar (Michael Crusoe, confirmed, 12:00 UTC)
 * Thursday Arvados (not confirmed)
 * Anyone else? Please let is know at the #general channel
 * Friday BioHackrXiv submissions (Tentative)
