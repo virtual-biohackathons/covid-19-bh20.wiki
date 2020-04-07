@@ -28,6 +28,10 @@ This page lists relevant links for the COVID-19 Biohackathon 2020. See https://g
 
 ## Data resources
 
+### Repositories and Standards useful for COVID-19
+
+* [FAIRsharing](https://www.fairsharing.org) contains manually curated metadata on registries, knowledgebases, models and formats, terminologies, reporting guidelines and identifier schema. Please help us curate a special [COVID-19 collection](https://fairsharing.org/collection/COVID19Resources) either by adding your own resources (you will need a FAIRsharing account to do this) or adding to our [curation spreadsheet](https://docs.google.com/spreadsheets/d/1dzDUy9salEipGpeD5dPH2EBgXyEsvrwyl6mtS_FsW7Y/edit?usp=sharing).
+
 ### Sequencing/molecular data
 
 * [GISAID](https://www.gisaid.org/) has the most complete sequence data collection of SARS-CoV-2. But GISAID has lots of restrictions on releasing data.
