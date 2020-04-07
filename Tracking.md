@@ -36,5 +36,6 @@ Participants
 * Pjotr Prins
 * Yasunori Yamamoto (coordinator)
 * [Ali Haider Bangash](https://www.linkedin.com/in/hhaider5/) (coordinator)
+* Jani Leinonen
 
 
