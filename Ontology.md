@@ -7,6 +7,18 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 * Robert Hoehndorf
 * Núria Queralt Rosinach
 * Yongqun "Oliver" He
+* Danielle Welter
+* Philippe Rocca-Serra
+
+# Calls and Meeting details:
+----------------------------------------
+|date|virtual meeting venue| time (GMT/CEST)|
+|----|---------------------|-----------|
+|07.04.2020|https://kaust.zoom.us/j/148518115|9 a.m./10 a.m.|
+|08.04.2020|TBD|TBD|
+|09.04.2020|TBD|TBD|
+|10.04.2020|TBD|TBD|
+|11.04.2020|TBD|TBD|
 
 # Aims
 * Update relevant biomedical ontologies
