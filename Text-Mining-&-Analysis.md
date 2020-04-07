@@ -19,10 +19,11 @@ Breaking down the 'tasks' of [COVID-19 Open Research Dataset Challenge (CORD-19)
 
 ## Twitter data analysis using (https://zenodo.org/record/3735274). 
 ### Potential tasks:
-* Identification of symptoms on Twitter users - Quantify how many users are claiming symptoms. 
+* **Identification of symptoms on Twitter users - Quantify how many users are claiming symptoms.**
+* **Characterize the information/misinformation around potential COVID-19 treatments using Twitter data**
 * Identification of potential persons that have recovered - We only know the number of people that recover from hospitals, what about outside of them? Are people talking about this on Twitter? 
 * Sentiment analysis towards particular regulations such as social distancing measures - How are these measures perceived over time in the Twitter space.   
-* Characterize the information/misinformation around potential COVID-19 treatments using Twitter data
+
 
 ## Collaborative Covid-19 literature annotation @ PubAnnotation
 Since the LitCovid (by NCBI) and the CORD-19 (by Allen Institute for AI) datasets were released, many groups are producing and releasing annotations to the data set. We have setup an environment to collect and integrate those annotation datasets at PubAnnotation, a public repository of literature annotation, and are organizing collaborative annotation to the literature datasets of Covid-19.
