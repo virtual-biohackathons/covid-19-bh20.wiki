@@ -32,6 +32,10 @@ RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C.
 
 ### ATGC or AUGC which and why?
 
+### Where are Genes?
+
+From the sequence, proteins are translated. Those regions of the sequence is called open reading frame (ORF).
+
 ### How to make a phylogenetic tree of coronaviruses
 
 
