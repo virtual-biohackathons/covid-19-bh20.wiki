@@ -29,7 +29,6 @@ There are plenty of useful resources written in English and to translate them in
 (Feel free to add your name)
 * [Yasunori Yamamoto](https://github.com/yayamamo) (translating to Japanese) (coordinator)
 * [Felizitas Eichner](https://github.com/Feli-Anna) (translating to German and/or Dutch)
-* [Christophe Vanderaa](https://github.com/cvanderaa) (translating to French)
 * [Mariana G. Ferrarini](https://github.com/mariferrarini) (translating to Portuguese)
 * [Laura Zaragoza Infante](https://github.com/laurazara) (translating to Spanish)
 * [Asimina A. Tsirigka](https://github.com/AsiminaTsir) (translating to Greek)
