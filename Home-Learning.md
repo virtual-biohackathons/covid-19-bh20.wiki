@@ -12,13 +12,17 @@
 
 ![](https://user-images.githubusercontent.com/4862919/78664676-b4e2a500-78fe-11ea-82da-ade58ad0813c.jpg)
 
-### How to download the sequence of the COVID-19 from the public data archive
+### How to Download Sequences?
+
+How to download the RNA sequence data of coronaviruses from public data archive.
 
 * [Tutorial](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
-### How to calculate GC-content of virus RNA
+### How to calculate GC-content?
+
+RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C. What is the potion of G & C?
 
 * [Tutorial](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (5 min)
 
