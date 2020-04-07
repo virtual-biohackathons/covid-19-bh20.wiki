@@ -44,6 +44,7 @@ Desired (one or more):
 * Hervé Ménager
 * José Mª Fernández
 * Kiran K Telukunta
+* Flora D'Anna
 
 _Anyone welcome! Add yourself above and join the [biohackathon mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon)_
 
