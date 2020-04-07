@@ -42,9 +42,7 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 
 # Ideas
 
-**Idea 1** To make sure all relevant ontologies are updated (the OBO version of NCBI Taxonomy, for example, has no SARS-hCoV-2 yet, just needs a rebuilt)
-
-**Idea 2** The modelling of the case report form using ontologies, and more complex use cases such as mining + representing the co-morbidities from the mountain of hCoV-related preprints
+You can find and contribute to [project ideas](https://docs.google.com/document/d/1tt8K_haMMLAOlZmpWFAnyXwoxnVzMFlqAu9nD51KHJA/edit?usp=sharing).
 
 
 # Ontologies for COVID-19
