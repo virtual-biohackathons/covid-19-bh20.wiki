@@ -1,4 +1,4 @@
-## Background and Objective
+## Background
 
 * Many people have time to learn about virus genome at home
 * Create a home learning material for bioinformatics beginners
@@ -6,14 +6,25 @@
 
 ![Background](https://user-images.githubusercontent.com/4862919/78474337-132c4e00-776e-11ea-86da-6f09aaa1aef8.jpg)
 
-## Tutorial Titles
+## Tutorials
 
-1. How to download the sequence of the COVID-19 from the public data archive
-    * [English](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy)
-1. How to calculate GC-content of virus RNA
-    * [English](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7)
-1. How to compare Poly-A lengths with other viruses
-1. How to make a phylogenetic tree of coronaviruses
+### How to download the sequence of the COVID-19 from the public data archive
+
+* [Nootbook](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy)
+
+![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
+
+### How to calculate GC-content of virus RNA
+
+* [Nootbook](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7)
+
+![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
+
+### How to compare Poly-A lengths with other viruses
+
+### ATGC or AUGC which and why?
+
+### How to make a phylogenetic tree of coronaviruses
 
 
 ## Working Plan
