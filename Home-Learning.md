@@ -37,7 +37,9 @@ RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C.
 
 ### Where are Genes?
 
-From the sequence, proteins are translated. Those regions of the sequence is called open reading frame (ORF).
+From the sequence, proteins are translated. Those regions of the sequence are called open reading frame (ORF).
+
+* [Tutorial](https://zoom.us/webinar/register/WN_iiRCoi4hR7Kvi4UCRlkXhA) (10min)
 
 ### How to Draw Phylogenetic Tree
 
