@@ -36,8 +36,9 @@ RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C.
 
 From the sequence, proteins are translated. Those regions of the sequence is called open reading frame (ORF).
 
-### How to make a phylogenetic tree of coronaviruses
+### How to Draw Phylogenetic Tree
 
+* [Tutorial](https://colab.research.google.com/drive/14tiK-NTL9Evw77UYBWE1DDIOvKE5QA6P) (10 min)
 
 ## Working Plan
 
