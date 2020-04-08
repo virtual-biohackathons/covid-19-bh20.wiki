@@ -9,7 +9,7 @@
 * バイオインフォマティクスに興味があるけど何をやっていいのかわからない、そこのあなた！
 * [Presentation](https://docs.google.com/presentation/d/1o9iaRSMrCBSw1Ihw54rNC4hOsYgtfxYQE82mRcrWK_g/edit?usp=sharing)
 
-## 新型コロナウイルスを題材にしてバイオインフォマティクスを始めてみよう！ 
+## 新型コロナウイルスをテーマにバイオインフォマティクスを始めてみよう！ 
 
 ![Background](https://user-images.githubusercontent.com/4862919/78474337-132c4e00-776e-11ea-86da-6f09aaa1aef8.jpg)
 
@@ -23,7 +23,7 @@
 
 How to download the RNA sequence data of coronaviruses from public data archive.
 
-* [Tutorial](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy) (5 min)
+* [Tutorial](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy) (約5分)
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
@@ -31,7 +31,7 @@ How to download the RNA sequence data of coronaviruses from public data archive.
 
 RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C. What is the potion of G & C?
 
-* [Tutorial](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (5 min)
+* [Tutorial](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (約5分)
 
 ![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
 
@@ -45,7 +45,7 @@ From the sequence, proteins are translated. Those regions of the sequence is cal
 
 ### How to Draw Phylogenetic Tree
 
-* [Tutorial](https://colab.research.google.com/drive/14tiK-NTL9Evw77UYBWE1DDIOvKE5QA6P) (10 min)
+* [Tutorial](https://colab.research.google.com/drive/14tiK-NTL9Evw77UYBWE1DDIOvKE5QA6P) (約10分)
 
 ## Working Plan
 
