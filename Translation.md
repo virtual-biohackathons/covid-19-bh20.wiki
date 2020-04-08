@@ -16,6 +16,7 @@ There are plenty of useful resources written in English and to translate them in
 * Platform
   * [Crowdin](https://crowdin.com/)
   * [transifex](https://www.transifex.com/)
+  * [lokalise](https://lokalise.com/)
 * Where to publish / Licensing
   * At this wiki?
 * How we can leverage translation works by this virtual BioHackathon
