@@ -17,9 +17,9 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 |----|---------------------|-----------|----|
 |07.04.2020|https://kaust.zoom.us/j/148518115|9 a.m./10 a.m. (GMT/CEST)||
 |08.04.2020|https://kaust.zoom.us/j/148518115||4pm CEST 11pm Tokyo 7am PDT|
-|09.04.2020|https://kaust.zoom.us/j/148518115|9am CEST 4pm Tokyo 12am PDT|4pm CEST 11pm Tokyo 7am PDT|
-|10.04.2020|https://kaust.zoom.us/j/148518115|9am CEST 4pm Tokyo 12am PDT|4pm CEST 11pm Tokyo 7am PDT|
-|11.04.2020|https://kaust.zoom.us/j/148518115|9am CEST 4pm Tokyo 12am PDT|4pm CEST 11pm Tokyo 7am PDT|
+|09.04.2020|https://kaust.zoom.us/j/148518115|10am CEST 5pm Tokyo 1am PDT|4pm CEST 11pm Tokyo 7am PDT|
+|10.04.2020|https://kaust.zoom.us/j/148518115|10am CEST 5pm Tokyo 1am PDT|4pm CEST 11pm Tokyo 7am PDT|
+|11.04.2020|https://kaust.zoom.us/j/148518115|10am CEST 5pm Tokyo 1am PDT|4pm CEST 11pm Tokyo 7am PDT|
 
 # Aims
 * Update relevant biomedical ontologies
