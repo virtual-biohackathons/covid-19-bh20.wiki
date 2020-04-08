@@ -17,7 +17,7 @@ There are plenty of useful resources written in English and to translate them in
   * [Crowdin](https://crowdin.com/)
   * [transifex](https://www.transifex.com/)
   * [lokalise](https://lokalise.com/)
-  * [Portal Site](https://www.capterra.com/translation-management-software/)
+  * [(Portal Site)](https://www.capterra.com/translation-management-software/)
 * Where to publish / Licensing
   * At this wiki?
 * How we can leverage translation works by this virtual BioHackathon
