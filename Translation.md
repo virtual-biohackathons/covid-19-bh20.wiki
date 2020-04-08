@@ -43,6 +43,5 @@ https://docs.google.com/spreadsheets/d/14LN9J3gKUFkfNb_lGR5OgtfhiFabVGHs7MUkzoC5
 * [Haruo Suzuki](https://github.com/haruosuz) (translating to Japanese)
 * Susanna Ånäs (Creating a translation Dashboard https://wikidocumentaries.wmflabs.org/wiki/COVID-19_Global_Dashboard)
 * [Shuich Kawashima](https://github.com/skwsm) (translating to Japanese)
-* [Sergio Rubio Chavarría](https://github.com/VartonX) (translating to Spanish)
 * [Tiago Minuzzi](https://github.com/Tiago-Minuzzi) (translating to Portuguese)
 * [Daniel Mietchen](https://github.com/Daniel-Mietchen) (translating to and from Wikidata)
