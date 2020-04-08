@@ -1,5 +1,5 @@
 
-[[日本語|Home Learning JA]]
+[[日本語|Home Learning (ja)]]
 
 ## Background
 
