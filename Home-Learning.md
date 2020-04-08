@@ -1,7 +1,7 @@
 
 **English** -- [[French|Home Learning (fr)]] -- [[日本語|Home Learning (ja)]] -- [[ไทย|Home Learning (th)]]
 
-## Background
+### Background
 
 * Many people have time to learn about virus genome at home
 * Create a home learning material for bioinformatics beginners
