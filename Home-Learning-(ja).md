@@ -12,7 +12,7 @@
 
 ![Background](https://user-images.githubusercontent.com/4862919/78474337-132c4e00-776e-11ea-86da-6f09aaa1aef8.jpg)
 
-## たとえばバイオインフォマティクスって何ができるんだ？
+## たとえばバイオインフォマティクスって何ができるの？
 
 ### RNA配列とは？
 
@@ -26,9 +26,12 @@ How to download the RNA sequence data of coronaviruses from public data archive.
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
-### How to Calculate GC-Content?
+### GC含量を計算してみよう！
+その前に....
 
-RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C. What is the potion of G & C?
+Q.　GC含量ってなんだっけ？
+
+A.　RNAの配列はA,U,G,Cの4種の文字(塩基)によって構成されています。その配列中のGとCの塩基がどれくらいあるのか(割合)という事をGC含量という。
 
 * [Tutorial](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (約5分)
 
