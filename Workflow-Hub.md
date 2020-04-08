@@ -126,6 +126,7 @@ _Please add to this list!_
 * https://github.com/fjrmoreews/cwl-workflow-SARS-CoV-2
 * https://github.com/pitagora-network/COVID-19-CWL
 * https://cbg-ethz.github.io/V-pipe/
+* https://github.com/common-workflow-lab/2020-covid-19-bh
 * ..
 
 Note that most of these are work in progress that will evolve during the [Workflows](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) topic at this Bio Hackathon
