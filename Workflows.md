@@ -128,6 +128,8 @@ https://github.com/common-workflow-lab/2020-covid-19-bh
 
 - Common Workflow Language (CWL), https://www.commonwl.org/
 
+- Workflow Description Language - https://github.com/openwdl/wdl
+
 - Repository to collect and collaboratively maintain [CWL](https://www.commonwl.org/) `CommandLineTool` descriptions of any biology/life-sciences related applications, https://github.com/common-workflow-library/bio-cwl-tools
 
 
