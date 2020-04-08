@@ -45,7 +45,7 @@ Desired (one or more):
 * José Mª Fernández
 * Kiran K Telukunta
 * Flora D'Anna
-
+* Ambarish Kumar 
 _Anyone welcome! Add yourself above and join the [biohackathon mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon)_
 
 ## Communication
