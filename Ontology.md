@@ -13,13 +13,13 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 
 # Calls and Meeting details:
 ----------------------------------------
-|date|virtual meeting venue| time (GMT/CEST)|
+|date|virtual meeting venue| time |
 |----|---------------------|-----------|
-|07.04.2020|https://kaust.zoom.us/j/148518115|9 a.m./10 a.m.|
-|08.04.2020|TBD|TBD|
-|09.04.2020|TBD|TBD|
-|10.04.2020|TBD|TBD|
-|11.04.2020|TBD|TBD|
+|07.04.2020|https://kaust.zoom.us/j/148518115|9 a.m./10 a.m. (GMT/CEST)|
+|08.04.2020|https://kaust.zoom.us/j/148518115|4pm CEST 11pm Tokyo 7am PDT|
+|09.04.2020|https://kaust.zoom.us/j/148518115|4pm CEST 11pm Tokyo 7am PDT|
+|10.04.2020|https://kaust.zoom.us/j/148518115|4pm CEST 11pm Tokyo 7am PDT|
+|11.04.2020|https://kaust.zoom.us/j/148518115|4pm CEST 11pm Tokyo 7am PDT|
 
 # Aims
 * Update relevant biomedical ontologies
