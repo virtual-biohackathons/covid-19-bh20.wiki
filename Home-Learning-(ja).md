@@ -7,11 +7,12 @@
 
 * 家で何をしていいのかわからない、そこのあなた！
 * バイオインフォマティクスに興味があるけど何をやっていいのかわからない、そこのあなた！
+* そもそもバイオインフォマティクスって何？って思った、そこのあなた！
 * [Presentation](https://docs.google.com/presentation/d/1o9iaRSMrCBSw1Ihw54rNC4hOsYgtfxYQE82mRcrWK_g/edit?usp=sharing)
 
 ![Background](https://user-images.githubusercontent.com/4862919/78474337-132c4e00-776e-11ea-86da-6f09aaa1aef8.jpg)
 
-## チュートリアル
+## たとえばバイオインフォマティクスって何ができるんだ？
 
 ### RNA配列とは？
 
@@ -19,7 +20,7 @@
 
 ### How to Download Sequences? どうやって配列をダウンロードするの？
 
-How to download the RNA sequence data of coronaviruses from public data archive.
+How to download the RNA sequence data of coronaviruses from public data archive. 実際に公開されてるRNA配列データをダウンロードしてみましょう
 
 * [Tutorial](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy) (約5分)
 
