@@ -115,7 +115,11 @@ https://github.com/pitagora-network/COVID-19-CWL
 
 Fork from https://github.com/galaxyproject/SARS-CoV-2.
 
+### common-workflow-lab/2020-covid-19-bh
 
+Contains Standard Operating Protocols for genomic variants discovery using GATK4, VARSCAN and SAMTools. All these protocols have to be converted into CWL and WDL scripts. WDL script for GATK4 is in ready state and can be implemented over SARS-CoV-2 virus RNASEQ reads. Conversion of rest other SOPs to CWL and WDL is on progress. Future work remains as workflow deployment over cloud infrastructure.
+   
+https://github.com/common-workflow-lab/2020-covid-19-bh
 ## Resources:
 
 - Nextflow, https://www.nextflow.io
@@ -143,3 +147,4 @@ Fork from https://github.com/galaxyproject/SARS-CoV-2.
 - [Ben Busby](https://github.com/dcgenomics)
 - [Tomas Masson](https://github.com/tomasMasson)
 - [Jose Espinosa-Carrasco](https://github.com/joseespinosa)
+- [Ambarish Kumar](https://github.com/ambarishK)
