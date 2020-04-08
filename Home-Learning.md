@@ -20,7 +20,7 @@ How to download the RNA sequence data of coronaviruses from public data archive.
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
-### How to calculate GC-content?
+### How to Calculate GC-Content?
 
 RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C. What is the potion of G & C?
 
@@ -28,7 +28,7 @@ RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C.
 
 ![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
 
-### How to compare Poly-A lengths with other viruses
+### How to Compare Poly-A Length?
 
 ### ATGC or AUGC which and why?
 
