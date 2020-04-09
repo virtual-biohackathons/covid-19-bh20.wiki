@@ -15,7 +15,7 @@
 
 ### How to Map COVID-19 Spread?
 
-* [Tutorial](https://colab.research.google.com/drive/1l1OM2bzvqOwAfzfoROJ6ydYUlnngn0TH)
+* [Tutorial](https://colab.research.google.com/drive/1l1OM2bzvqOwAfzfoROJ6ydYUlnngn0TH) (5 min)
 
 
 ### What is RNA Sequence?
