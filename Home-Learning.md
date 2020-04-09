@@ -13,7 +13,10 @@
 
 ![Background](https://user-images.githubusercontent.com/4862919/78474337-132c4e00-776e-11ea-86da-6f09aaa1aef8.jpg)
 
-## Tutorials
+### How to Map COVID-19 Spread?
+
+* [Tutorial]()
+
 
 ### What is RNA Sequence?
 
@@ -21,16 +24,14 @@
 
 ### How to Download Sequences?
 
-How to download the RNA sequence data of coronaviruses from public data archive.
-
+* How to download the RNA sequence data of coronaviruses from public data archive.
 * [Tutorial](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
 ### How to Calculate GC-Content?
 
-RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C. What is the potion of G & C?
-
+* RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C. What is the potion of G & C?
 * [Tutorial](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
@@ -41,8 +42,7 @@ RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C.
 
 ### Where are Genes?
 
-From the sequence, proteins are translated. Those regions of the sequence are called open reading frame (ORF).
-
+* From the sequence, proteins are translated. Those regions of the sequence are called open reading frame (ORF).
 * [Tutorial](https://colab.research.google.com/drive/1wLQqviJUX5WVxJSFzTWoxila__I2wV2v) (10min)
 
 ### How to Draw Phylogenetic Tree
