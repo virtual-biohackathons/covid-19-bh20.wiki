@@ -15,7 +15,7 @@
 
 ### How to Map COVID-19 Spread?
 
-* [Tutorial](https://colab.research.google.com/drive/1l1OM2bzvqOwAfzfoROJ6ydYUlnngn0TH) (5 min)
+* [Tutorial](https://colab.research.google.com/drive/1zBD5DzbK2Yz2-oPiFgWn8JTIfeFbs8UA) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
 
