@@ -48,7 +48,7 @@
 **Slides:** [Google slides](https://docs.google.com/presentation/d/1FKXdhL0p8nZMcO-JTFz2fTn0hKozqzl3LT28eBzRMUk)
 
 # Wrap-up
-* Day: Wednesday the 8th of April, 2020
+* Day: Saturday the 11th of April, 2020
 * Time: 2pm CEST (5:00am PDT, 6:00am MDT, 7:00am SAPST, 8:00am EDT, 9:00am BT, 12:00pm GMT, 1:00pm BST, 2:00pm CEST, 3:00pm EEST, 5:00pm PST, 5:30pm IST, 7:00pm IT, 8:00pm SST, 9:00pm JST, 11:00pm AEDT, Sat 04-04 1:00am NZDT)
 * Where: Webinars, details updated soon
 * How long: From 60 to 90 minutes
