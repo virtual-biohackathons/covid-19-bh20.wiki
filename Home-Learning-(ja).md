@@ -31,7 +31,7 @@ How to download the RNA sequence data of coronaviruses from public data archive.
 
 Q.　GC含量ってなんだっけ？
 
-A.　RNAの配列はA,U,G,Cの4種の文字(塩基)によって構成されています。その配列中のGとCの塩基がどれくらいあるのか(割合)という事をGC含量という。
+A.　RNAの配列はA,U,G,Cの4種の文字(塩基)によって構成されています。その配列中のGとCの塩基がどれくらいあるのか(割合)という事をGC含量といいます。
 
 * [Tutorial](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (約5分)
 
