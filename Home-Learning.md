@@ -17,6 +17,7 @@
 
 * [Tutorial](https://colab.research.google.com/drive/1l1OM2bzvqOwAfzfoROJ6ydYUlnngn0TH) (5 min)
 
+![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
 
 ### What is RNA Sequence?
 
