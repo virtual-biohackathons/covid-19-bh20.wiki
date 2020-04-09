@@ -62,9 +62,11 @@ https://github.com/cbg-ethz/V-pipe
 A data analysis workflow for clinical applications of next-generation sequencing (Illumina) data obtained from viral genomes. 
 V-pipe assesses data quality, performs read alignment and infers intra-sample viral genomic diversity: it reconstructs local haplotypes and calls SNVs and INDELs.
 
-A new adapted [version of V-pipe](https://github.com/cbg-ethz/V-pipe/tree/sars-cov2) has been release to analyze high-throughput sequencing data of [SARS-CoV-2](https://cbg-ethz.github.io/V-pipe/sars-cov-2/): preset default configuration and [references](https://www.ncbi.nlm.nih.gov/nuccore/NC_045512), [ShoRAH 2](https://github.com/cbg-ethz/shorah) with improved speed, SNVs calls reported as standard VCF files.
+A new adapted [version of V-pipe](https://github.com/cbg-ethz/V-pipe/tree/sars-cov2) has been released to analize high-throughput sequencing data of [SARS-CoV-2](https://cbg-ethz.github.io/V-pipe/sars-cov-2/): preset default configuration and [references](https://www.ncbi.nlm.nih.gov/nuccore/NC_045512), [ShoRAH 2](https://github.com/cbg-ethz/shorah) with improved speed, SNVs calls reported as standard VCF files.
 
 Visualization and reporting are currently being updated and improved.
+
+V-pipe uses the [Bioconda](https://bioconda.github.io/) for its components and is written using [snakemake](https://snakemake.readthedocs.io/).
 
 V-pipe is part of the [SIB resources supporting SARS-CoV-2 research](https://www.sib.swiss/about-sib/news/10660-sib-resources-supporting-sars-cov-2-research).
 
