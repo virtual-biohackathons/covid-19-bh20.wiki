@@ -61,5 +61,6 @@ https://www.theregister.co.uk/2020/03/26/singapore_tracetogether_coronavirus_enc
 * Yasunori Yamamoto (coordinator)
 * [Ali Haider Bangash](https://www.linkedin.com/in/hhaider5/) (coordinator)
 * Jani Leinonen
+* [Bonface Munyoki](https://github.com/BonfaceKilz)
 
 
