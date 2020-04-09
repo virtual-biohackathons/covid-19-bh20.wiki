@@ -107,7 +107,6 @@ ELIXIR Nodes run [computing services](https://elixir-europe.org/services/tag/com
   * [e-INFRA CZ](https://e-infra.cz) (ELIXIR-Czech) offer relaxed access conditions to supercomputer resources, storage services and distributed compute resources
   * A specific Galaxy COVID-19 instance for genomic analysis is available through [Laniakea](https://laniakea-elixir-it.github.io/2020/03/27/covid19-docker-flavor.html), ELIXIR Italy’s on-demand platform 
   * EMBL-EBI located in the UK is contributing [EMBASSY Cloud resources](https://www.embassycloud.org) as detailed on the European Open Science Cloud, [EOSC Marketplace](https://marketplace.eosc-portal.eu/services/embassy-cloud)
-  * SIB (ELIXIR-Swiss) is providing a ready-to-use slurm workload manager with a scientific software stack via the [ExPASy SIB Portal](https://www.expasy.org/)
   * [IFB (ELIXIR France)](https://www.france-bioinformatique.fr/en/action-covid-19) is providing a [federated set of high performance compute and cloud resources](https://www.france-bioinformatique.fr/en/infrastructure-0) including national and regional servers
   * ELIXIR-Swiss and ELIXIR-Finland have provided a common Virtual Machine (VM) that contains key resources in a single directory for the Gene Expression and this could be extended into e.g. other collaborative teams for this and other hackathon type events. This helps lower technical barriers and get more people involved more quickly.
 
