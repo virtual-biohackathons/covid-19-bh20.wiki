@@ -14,38 +14,48 @@
 
 ## たとえばバイオインフォマティクスって何ができるの？
 
+### How to Map COVID-19 Spread?
+
+* [Tutorial](https://colab.research.google.com/drive/1zBD5DzbK2Yz2-oPiFgWn8JTIfeFbs8UA) (5 min)
+
+![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
+
 ### RNA配列とは？
 
 ![](https://user-images.githubusercontent.com/4862919/78664676-b4e2a500-78fe-11ea-82da-ade58ad0813c.jpg)
 
 ### How to Download Sequences? どうやって配列をダウンロードするの？
 
-How to download the RNA sequence data of coronaviruses from public data archive. 実際に公開されてるRNA配列データをダウンロードしてみましょう
+ 次のTutorialで、実際に公開されてるコロナウイルスのRNA配列データをダウンロードしてみましょう
 
 * [Tutorial](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy) (約5分)
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
 ### GC含量を計算してみよう！
-その前に....
 
-Q.　GC含量ってなんだっけ？
-
-A.　RNAの配列はA,U,G,Cの4種の文字(塩基)によって構成されています。その配列中のGとCの塩基がどれくらいあるのか(割合)という事をGC含量といいます。
+なんでGC含量を計算するのかは、
 
 * [Tutorial](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (約5分)
 
 ![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
 
-### How to Compare Poly-A Length?
+### ポリA尾部の長さを比較してみよう！
+
+* Tutorial
 
 ### ATGC or AUGC which and why?
 
-### Where are Genes?
+* Tutorial
 
-From the sequence, proteins are translated. Those regions of the sequence is called open reading frame (ORF).
+### 遺伝子の位置を探してみよう！
 
-### How to Draw Phylogenetic Tree
+* From the sequence, proteins are translated. Those regions of the sequence are called open reading frame (ORF).
+* [Tutorial](https://colab.research.google.com/drive/1wLQqviJUX5WVxJSFzTWoxila__I2wV2v) (10min)
+
+![](https://user-images.githubusercontent.com/4862919/78889076-31a38980-7a8d-11ea-861c-9ab4c4026343.jpg)
+
+### 系統樹を作ってみよう！
 
 * [Tutorial](https://colab.research.google.com/drive/14tiK-NTL9Evw77UYBWE1DDIOvKE5QA6P) (約10分)
 
