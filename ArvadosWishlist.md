@@ -1,2 +1,3 @@
 - The user interface for approving users doesn't make sense (no "activate" button; the setup button doesn't change the "activate" flag until the user logs in)
 - Export RO-Crate/CWLProv
+- Don't force users to upload public docker containers to the server, side-load them from the server and verify hashes
