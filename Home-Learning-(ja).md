@@ -16,7 +16,7 @@
 
 ### How to Map COVID-19 Spread?
 
-* [Tutorial](https://colab.research.google.com/drive/1zBD5DzbK2Yz2-oPiFgWn8JTIfeFbs8UA) (5 min)
+* [Tutorial](https://colab.research.google.com/drive/1ijKaiIUEZ-SABA5Nvd5ID5EdwA1ZlGSn) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
 
@@ -28,7 +28,7 @@
 
  次のTutorialで、実際に公開されてるコロナウイルスのRNA配列データをダウンロードしてみましょう
 
-* [Tutorial](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy) (約5分)
+* [Tutorial](https://colab.research.google.com/drive/1S4sqMe8of9XZvGBXXEdABqGtlEUMTuwA) (約5分)
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
@@ -36,7 +36,7 @@
 
 なんでGC含量を計算するのかは、
 
-* [Tutorial](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (約5分)
+* [Tutorial](https://colab.research.google.com/drive/1oRCrlKlat38bDywH-LOPICwgnafVO5n5) (約5分)
 
 ![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
 
