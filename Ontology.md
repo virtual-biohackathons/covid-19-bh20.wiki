@@ -45,10 +45,6 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 
 You can find and contribute to [project ideas](https://docs.google.com/document/d/1tt8K_haMMLAOlZmpWFAnyXwoxnVzMFlqAu9nD51KHJA/edit?usp=sharing).
 
-# E
-#
-# 
-# [ENA Influenza virus reporting standard checklist ERC000032 as json](https://raw.githubusercontent.com/FuqiX/DSP_checklists/master/ERC000032.json)
 
 # Ontologies for COVID-19
 
@@ -59,6 +55,10 @@ You can find and contribute to [project ideas](https://docs.google.com/document/
 
 # Ontologies including COVID-19 and related information
 * [Human Disease Ontology](https://bioportal.bioontology.org/ontologies/DOID)
+
+# reporting checklist:
+* https://www.ebi.ac.uk/ena/submit/influenza-checklist
+* [ENA Influenza virus reporting standard checklist ERC000032 as json](https://raw.githubusercontent.com/FuqiX/DSP_checklists/master/ERC000032.json)
 
 # Symptom profile for COVID-19 patients
 
