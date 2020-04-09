@@ -75,3 +75,4 @@
 * [Hirotaka Suetake](https://github.com/suecharo)
 * [Makoto Ikeda](https://github.com/percipere)
 * [Tomoya Tanjo](https://github.com/tom-tan)
+* [Damon-Lee Pointon](https://github.com/DLBPointon)
