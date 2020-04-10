@@ -72,6 +72,7 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
 ## Reporting
  * Minutes and [planning](https://docs.google.com/document/d/140QltsC2hPjdTue6COn0w-zo7TYgb68TGW-72SQqWBA/edit#heading=h.xosnrzuydbau)
  * [Mini-publication](https://docs.google.com/document/d/1eUSC9nYw7WmipJl-oxcgia-U9GIebPYAikny96Ir2eQ/edit#heading=h.bdqz362dbpgw) 
+ * [Mid-week slide](https://drive.google.com/open?id=1rfVZ1dtI3Ip7RgLX5EjY1wNdaltumzeL)
 
 ## Tasksroll call, task prioritizing_
 
