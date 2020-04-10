@@ -46,6 +46,9 @@ Desired (one or more):
 * Kiran K Telukunta
 * Flora D'Anna
 * Ambarish Kumar 
+* Robin Robertson
+* Emmy Tsang
+* Laura Rodriguez Navas
 _Anyone welcome! Add yourself above and join the [biohackathon mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon)_
 
 ## Communication
@@ -65,6 +68,10 @@ The communication will be the same as for [Workflow Hub](https://about.workflowh
   * **Mid term webinar for all BioHackathon**: Wednesday 13:00 BST / 14:00 CEST
     * Webinar call details, see https://groups.google.com/forum/#!forum/virtual-biohackathon
   * **Wrap-up for all BioHackathon**: Saturday wrap report.
+
+## Reporting
+ * Minutes and [planning](https://docs.google.com/document/d/140QltsC2hPjdTue6COn0w-zo7TYgb68TGW-72SQqWBA/edit#heading=h.xosnrzuydbau)
+ * [Mini-publication](https://docs.google.com/document/d/1eUSC9nYw7WmipJl-oxcgia-U9GIebPYAikny96Ir2eQ/edit#heading=h.bdqz362dbpgw) 
 
 ## Tasksroll call, task prioritizing_
 
