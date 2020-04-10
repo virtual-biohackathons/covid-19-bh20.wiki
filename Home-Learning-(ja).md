@@ -14,7 +14,7 @@
 
 ## たとえばバイオインフォマティクスって何ができるの？
 
-### How to Map COVID-19 Spread?
+### 数字のデータから世界の新型コロナウイルス感染者を地図上で表してみよう！
 
 * [Tutorial](https://colab.research.google.com/drive/1ijKaiIUEZ-SABA5Nvd5ID5EdwA1ZlGSn) (5 min)
 
@@ -24,9 +24,11 @@
 
 ![](https://user-images.githubusercontent.com/4862919/78664676-b4e2a500-78fe-11ea-82da-ade58ad0813c.jpg)
 
-### How to Download Sequences? どうやって配列をダウンロードするの？
+### どうやって配列をダウンロードするの？
 
- 次のTutorialで、実際に公開されてるコロナウイルスのRNA配列データをダウンロードしてみましょう
+* コロナウイルスのゲノムRNAは、RNAウイルスの中でも最長なのが特徴です。
+
+* 次のTutorialで、実際に公開されてるコロナウイルスのRNA配列データをダウンロードして、長さを見てみましょう！
 
 * [Tutorial](https://colab.research.google.com/drive/1S4sqMe8of9XZvGBXXEdABqGtlEUMTuwA) (約5分)
 
@@ -34,13 +36,15 @@
 
 ### GC含量を計算してみよう！
 
-なんでGC含量を計算するのかは、
+なんでGC含量?(GC含量がわからない人は[こちら](https://ja.wikipedia.org/wiki/GC含量))
 
 * [Tutorial](https://colab.research.google.com/drive/1oRCrlKlat38bDywH-LOPICwgnafVO5n5) (約5分)
 
 ![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
 
 ### ポリA尾部の長さを比較してみよう！
+
+なんでポリA尾部？()
 
 * Tutorial
 
