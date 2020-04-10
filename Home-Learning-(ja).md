@@ -16,7 +16,7 @@
 
 ### 数字のデータから世界の新型コロナウイルス感染者を地図上で表してみよう！
 
-* [Tutorial](https://colab.research.google.com/drive/1ijKaiIUEZ-SABA5Nvd5ID5EdwA1ZlGSn) (5 min)
+* [Tutorial(ja)](https://colab.research.google.com/drive/1ijKaiIUEZ-SABA5Nvd5ID5EdwA1ZlGSn) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
 
@@ -38,7 +38,7 @@
 
 なんでGC含量?(GC含量がわからない人は[こちら](https://ja.wikipedia.org/wiki/GC含量))
 
-* [Tutorial](https://colab.research.google.com/drive/1oRCrlKlat38bDywH-LOPICwgnafVO5n5) (約5分)
+* [Tutorial(ja)](https://colab.research.google.com/drive/1oRCrlKlat38bDywH-LOPICwgnafVO5n5) (約5分)
 
 ![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
 
