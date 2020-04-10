@@ -5,51 +5,20 @@
 
 * [Presentation](https://docs.google.com/presentation/d/1o9iaRSMrCBSw1Ihw54rNC4hOsYgtfxYQE82mRcrWK_g/edit?usp=sharing)
 
-### How to Map COVID-19 Spread?
+### For Editing
 
-* English
-    * [Tutorial](https://colab.research.google.com/drive/1zBD5DzbK2Yz2-oPiFgWn8JTIfeFbs8UA)
-    * [Editing](https://colab.research.google.com/drive/1KM2tCzKjFTtbvX2dI5dkNfjgHDboYyrn)
-
-### What is RNA Sequence?
-
-![](https://user-images.githubusercontent.com/4862919/78664676-b4e2a500-78fe-11ea-82da-ade58ad0813c.jpg)
-
-### How to Download Sequences?
-
+* How to Map COVID-19 Spread?
+    * [English](https://colab.research.google.com/drive/1KM2tCzKjFTtbvX2dI5dkNfjgHDboYyrn)
+    * Japanese
+* What is RNA Sequence?
+* How to Download Sequences?
 * How to download the RNA sequence data of coronaviruses from public data archive.
-* [Tutorial](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy) (5 min)
-
-![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
-
-### How to Calculate GC-Content?
-
-* RNA sequence consists of 4 type of characters (= nucleotides): A & T(U) & G & C. What is the potion of G & C?
-* [Tutorial](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (5 min)
-
-![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
-
-### How to Compare Poly-A Length?
-
-* Tutorial
-
-### ATGC or AUGC which and why?
-
-* Tutorial
-
-### Where are Genes?
-
-* From the sequence, proteins are translated. Those regions of the sequence are called open reading frame (ORF).
-* [Tutorial](https://colab.research.google.com/drive/1wLQqviJUX5WVxJSFzTWoxila__I2wV2v) (10min)
-
-![](https://user-images.githubusercontent.com/4862919/78889076-31a38980-7a8d-11ea-861c-9ab4c4026343.jpg)
-
-### How to Draw Phylogenetic Tree
-
-* [Tutorial](https://colab.research.google.com/drive/1lx86r7ZNsLPN6wo-RYWDAq_XGiqlUxkN) (10 min)
-
-
-![](https://user-images.githubusercontent.com/4862919/78868580-630c5d00-7a6d-11ea-92f3-f16dd7060dd1.jpg)
+    * English
+* How to Calculate GC-Content?
+    * English
+* How to Compare Poly-A Length?
+* ATGC or AUGC which and why?
+* Where are Genes?
 
 ## Working Plan
 
