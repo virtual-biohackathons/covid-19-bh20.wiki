@@ -26,6 +26,10 @@ Not yet published (07.04.2020), website says it will be Mozilla License Agreemen
    There is also an MIT app (android and iOS) with source code in git. I
    also know this is a gov effort in Spain.
 
+### North America
+ * Private Kit: Safe Paths; Privacy-by-Design Contact Tracing using GPS+Bluetooth
+   https://safepaths.mit.edu
+
 ### Asia
 * China has closed source app called HealthCode. [NY Times article on the app](https://www.nytimes.com/2020/03/01/business/china-coronavirus-surveillance.html)
 
