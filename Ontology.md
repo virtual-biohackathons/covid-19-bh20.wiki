@@ -32,6 +32,9 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 
 # Outcomes
 * New explicit and formal specifications of concepts related to COVID-19
+- [x] [patient derived sample metadata annotation profile (OBO, schema.org mapping)](https://docs.google.com/spreadsheets/d/1FjPJtb5DV2IcWNeKjiSR6j1b0HE06uomrkj703vIG80/edit#gid=650524991)
+- [x] [prototype file uploader with sample metadata form](http://courtyard.gi.ucsc.edu:8088/) 
+- [x] [virtualBH quantitative traits and epidemiology data modeling](https://docs.google.com/spreadsheets/d/19eiqKl5zXCvNgMOJa-yeNhta6733ceW1FdV4Dx1OiL0/edit#gid=0)
 
 # Collaborations
 * Text mining and analysis
