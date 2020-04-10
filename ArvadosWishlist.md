@@ -1,5 +1,5 @@
 - The user interface for approving users doesn't make sense (no "activate" button; the setup button doesn't change the "activate" flag until the user logs in)
-- Export RO-Crate/CWLProv
+- Export workflows+provenance as RO-Crate/CWLProv
 - Don't force users to upload public docker containers to the server, side-load them from the server and verify hashes
 - update `arvados-cwl-runner` to work with Python 3.8 (needs newer ruamel.yaml, I think?)
 - Can `arv keep put` accept a URL to directly load data from the server side (not downloading locally and then re-uploading)?
