@@ -61,7 +61,7 @@
 
 ### 系統樹を作ってみよう！
 
-* [Tutorial](https://colab.research.google.com/drive/14tiK-NTL9Evw77UYBWE1DDIOvKE5QA6P) (約10分)
+* [Tutorial](https://colab.research.google.com/drive/1gNeF1gBOgGruXweBL77qcOm6rjp1wxvA) (約10分)
 
 ## Working Plan
 
