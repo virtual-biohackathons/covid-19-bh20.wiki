@@ -2,9 +2,9 @@
 - Export RO-Crate/CWLProv
 - Don't force users to upload public docker containers to the server, side-load them from the server and verify hashes
 - update `arvados-cwl-runner` to work with Python 3.8 (needs newer ruamel.yaml, I think?)
+- Can `arv keep put` accept a URL to directly load data from the server side (not downloading locally and then re-uploading)?
 
-
-Errors seen:
+# Errors seen
 Failure to upload Docker containers
 
 ```
@@ -28,7 +28,7 @@ ERROR Unhandled error, try again with --debug for more information:
 
 - the arvados-api-server package breaks during package installation when installed on an empty system:
   https://gist.github.com/gijzelaerr/7faebd0d769b4707a0683dadeb6deb33
-  A package installation should not crash. 
-  When Nginx and bundle are installed the installation still crashes:
+   - A package installation should not crash. 
+   - When Nginx and bundle are installed the installation still crashes:
   https://gist.github.com/gijzelaerr/1011528df850a766855ae0aaf247bd87
-  I had to manually install ruby-bunlder, nginx and ruby-dev to get the package to install
+   - I had to manually install ruby-bunlder, nginx and ruby-dev to get the package to install
