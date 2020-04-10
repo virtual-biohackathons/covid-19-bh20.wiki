@@ -29,6 +29,6 @@ ERROR Unhandled error, try again with --debug for more information:
 - the arvados-api-server package breaks during package installation when installed on an empty system:
   https://gist.github.com/gijzelaerr/7faebd0d769b4707a0683dadeb6deb33
   A package installation should not crash. 
-- When Nginx and bundle are installed the installation still crashes:
+  When Nginx and bundle are installed the installation still crashes:
   https://gist.github.com/gijzelaerr/1011528df850a766855ae0aaf247bd87
-
+  I had to manually install ruby-bunlder, nginx and ruby-dev to get the package to install
