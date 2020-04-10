@@ -24,3 +24,11 @@ INFO Downloading http://edamontology.org/EDAM_1.18.owl (2752312 bytes)
 ERROR Unhandled error, try again with --debug for more information:
   <HttpError 422 when requesting https://lugli.arvadosapi.com/arvados/v1/collections?ensure_unique_name=true&alt=json returned "request failed: http://localhost:8004/arvados/v1/collections: 422 Unprocessable Entity: Name cannot contain a '/' character (req-8gddg6hazk0npc8pvpt2)">
 ```
+
+
+- the arvados-api-server package breaks during package installation when installed on an empty system:
+  https://gist.github.com/gijzelaerr/7faebd0d769b4707a0683dadeb6deb33
+  A package installation should not crash. 
+- When Nginx and bundle are installed the installation still crashes:
+  https://gist.github.com/gijzelaerr/1011528df850a766855ae0aaf247bd87
+
