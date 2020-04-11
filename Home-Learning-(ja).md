@@ -65,24 +65,3 @@
 * [Tutorial(ja)](https://colab.research.google.com/drive/1ijKaiIUEZ-SABA5Nvd5ID5EdwA1ZlGSn) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
-
-
-## Working Plan
-
-* Date: April 5-10 (6 days)
-* Time: 19:00-22:00 Japan (= 12:00-15:00 Central Europe)
-* Slack: [#homelearning](https://virtualbiohac-xt62674.slack.com/archives/C011DAV8HE2)
-* Remo: https://live.remo.co/e/virtual-biohackathon
-
-## Participants
-
-* [Pitagora Network](https://github.com/pitagora-network)
-* [Ryota Yamanaka](https://github.com/ryotayamanaka)
-* [Tazro Ohta](https://github.com/inutano)
-* [Victoria Dominguez Del Angel](https://github.com/vdda)
-* [Hirotaka Suetake](https://github.com/suecharo)
-* [Makoto Ikeda](https://github.com/percipere)
-* [Tomoya Tanjo](https://github.com/tom-tan)
-* [Tatsuya Hattori](https://github.com/Hattyoriiiiiii)
-
-## References (External Materials)
