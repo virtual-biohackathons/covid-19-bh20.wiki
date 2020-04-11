@@ -9,21 +9,49 @@
 
 * How to Map COVID-19 Spread?
     * [English](https://colab.research.google.com/drive/1KM2tCzKjFTtbvX2dI5dkNfjgHDboYyrn)
+    * French
     * [Japanese](https://colab.research.google.com/drive/1iFxRju4FmN7hkF7lAWziqjKbpOmehTzT)
+    * ไทย
 * What is RNA Sequence?
+    * English
+    * French
+    * Japanese
+    * ไทย
 * How to Download Sequences?
+    * English
+    * French
+    * Japanese
+    * ไทย
 * How to download the RNA sequence data of coronaviruses from public data archive.
-    * [English]()
-    * [Japanese]()
+    * English
+    * French
+    * Japanese
+    * ไทย
 * How to Calculate GC-Content?
     * [English](https://colab.research.google.com/drive/1TMerLE7yJpYixlYR-B9-iZG-j-mMeX8W)
+    * French
     * [Japanese](https://colab.research.google.com/drive/1Tcxee6Ts-BLHxNBIWraWAXr3Hv6z-LvX)
+    * ไทย
 * How to Compare Poly-A Length?
+    * English
+    * French
+    * Japanese
+    * ไทย
 * ATGC or AUGC which and why?
+    * English
+    * French
+    * Japanese
+    * ไทย
 * Where are Genes?
+    * English
+    * French
+    * Japanese
+    * ไทย
 * How to Draw Phylogenetic Tree
     * [English](https://colab.research.google.com/drive/1Nr2D99qxH9KLj1-CRXdGvce-XlHaTAF-)
+    * French
     * [Japanese](https://colab.research.google.com/drive/1igHI1wo1ArQ3XyRie2wGRMciCY5b0rJp)
+    * ไทย
 
 ## Working Plan
 
