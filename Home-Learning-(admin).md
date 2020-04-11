@@ -9,7 +9,7 @@
 
 * How to Map COVID-19 Spread?
     * [English](https://colab.research.google.com/drive/1KM2tCzKjFTtbvX2dI5dkNfjgHDboYyrn)
-    * Japanese
+    * [Japanese](https://colab.research.google.com/drive/1iFxRju4FmN7hkF7lAWziqjKbpOmehTzT)
 * What is RNA Sequence?
 * How to Download Sequences?
 * How to download the RNA sequence data of coronaviruses from public data archive.
