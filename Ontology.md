@@ -4,12 +4,16 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 * [slack](https://virtualbiohac-xt62674.slack.com/) (#ontology)
 
 # Participants
-* Robert Hoehndorf
+* Robert Hoehndorf (coordinator)
 * Núria Queralt Rosinach
 * Yongqun "Oliver" He
 * Danielle Welter
 * Philippe Rocca-Serra
 * Claus Weiland
+* Thomas Liener
+* Paul Schofield
+* Susan Bello
+* José Emilio Labra Gayo
 
 # Calls and Meeting details:
 ----------------------------------------
