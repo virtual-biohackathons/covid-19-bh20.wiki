@@ -1,5 +1,6 @@
 
-**English** -- [[French|Home Learning (fr)]] -- [[日本語|Home Learning (ja)]] -- [[ไทย|Home Learning (th)]] -- [[Admin|Home Learning (admin)]]
+**English** -- [[French|Home Learning (fr)]] -- [[日本語|Home Learning (ja)]] -- [[ไทย|Home Learning (th)]] -- 
+[[Admin|Home Learning (admin)]] (Please give your feedback here)
 
 ***
 
