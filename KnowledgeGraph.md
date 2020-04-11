@@ -25,6 +25,7 @@ Sources of data:
 * [Tiffany Callahan](https://github.com/callahantiff)
 * [Luca Cappelletti](https://github.com/LucaCappelletti94)
 * [Vida Ravanmehr](https://github.com/vidarmehr)
+* [Jaideep Sundaram](https://github.com/sundaram-covid19-biohack)
 * [Keywan Hassani-Pak](https://github.com/keywanhp), KnetMiner
 * [Joseph Hearnshaw](https://github.com/josephhearnshaw), KnetMiner
 * [Marco Brandizi](https://github.com/marco-brandizi), KnetMiner
