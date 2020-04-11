@@ -17,6 +17,7 @@ There are plenty of useful resources written in English and to translate them in
   * [Crowdin](https://crowdin.com/)
   * [transifex](https://www.transifex.com/)
   * [lokalise](https://lokalise.com/)
+  * [GitLocalize](https://gitlocalize.com)
   * [(Portal Site)](https://www.capterra.com/translation-management-software/)
   * For Wikidata: TABernacle ([example1](https://tools.wmflabs.org/tabernacle/#/tab/sparql/SELECT%20%09%0A%09%3Fitem%0AWHERE%20%09%0A%7B%0A%20%20%3Fitem%20wdt%3AP699%20%5B%5D%20.%20%20%0A%20%20%3Fitem%20wikibase%3Asitelinks%20%3Fsitelinks%20.%0A%0A%7D%0AORDER%20BY%20DESC(%3Fsitelinks)/Lin%2Cja%2Cde%2Cnl%2Ces%2Cpt%2Cel%2Cit%2Cfi%2Cen%3BD%3BA%3BP31), [example2](https://tools.wmflabs.org/tabernacle/#/tab/sparql/SELECT%20%09%0A%09%3Fitem%0AWHERE%20%09%0A%7B%0A%20%20%3Fitem%20wdt%3AP699%20%5B%5D%20.%20%20%0A%20%20%3Fitem%20wikibase%3Asitelinks%20%3Fsitelinks%20.%0A%0A%20FILTER(NOT%20EXISTS%20%7B%0A%20%20%20%3Fitem%20rdfs%3Alabel%20%3Flang_label.%0A%20%20%20FILTER(LANG(%3Flang_label)%20%3D%20%22ja%22)%20%23with%20missing%20Japanese%20label%0A%20%7D)%0A%0A%7D%0AORDER%20BY%20DESC(%3Fsitelinks)/Lkn%2Cen%2Chi%3BDkn%2Cen%2Chi%3BAkn%2Cen%2Chi)) and Ordia ([example](https://tools.wmflabs.org/ordia/text-to-lexemes?text=At%20the%20beginning%20of%20life,%20a%20community%20of%20early%20replicons%20(pieces%20of%20genetic%20information%20capable%20of%20self-replication)%20existed%20in%20proximity%20to%20a%20food%20source%20such%20as%20a%20hot%20spring%20or%20hydrothermal%20vent.&text-language=en))
 * Where to publish / Licensing
