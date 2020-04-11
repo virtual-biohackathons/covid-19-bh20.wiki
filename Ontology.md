@@ -38,8 +38,7 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 * New explicit and formal specifications of concepts related to COVID-19
 - [x] [patient derived sample metadata annotation profile (OBO, schema.org mapping)](https://docs.google.com/spreadsheets/d/1FjPJtb5DV2IcWNeKjiSR6j1b0HE06uomrkj703vIG80/edit#gid=650524991)
 - [x] [prototype file uploader with sample metadata form](http://courtyard.gi.ucsc.edu:8088/) 
-- [x] [virtualBH quantitative traits and epidemiology data modeling](https://docs.google.com/spreadsheets/d/19eiqKl5zXCvNgMOJa-yeNhta6733ceW1FdV4Dx1OiL0/edit#gid=0)
-      - [x] [Model graphs](https://docs.google.com/presentation/d/1h98PouwBygYNzMaj4W56dt1ERDlSxGor4J8JOriaxqA/edit?usp=sharing) [Integrating to GA4GH PhenoPacket standard](https://docs.google.com/document/d/16JcLtpq_vaW15XQKyd51w9f0j2HGto5tl7F8o04VYn8/edit?usp=sharing)
+- [x] [virtualBH quantitative traits and epidemiology data modeling](https://docs.google.com/spreadsheets/d/19eiqKl5zXCvNgMOJa-yeNhta6733ceW1FdV4Dx1OiL0/edit#gid=0), [integrating to GA4GH PhenoPacket standard](https://docs.google.com/document/d/16JcLtpq_vaW15XQKyd51w9f0j2HGto5tl7F8o04VYn8/edit?usp=sharing), and [model graphs](https://docs.google.com/presentation/d/1h98PouwBygYNzMaj4W56dt1ERDlSxGor4J8JOriaxqA/edit?usp=sharing)
 - [x] ShEx expression for sequencing samples
 - [x] Integration with Arvado test workbench: [https://workbench.lugli.arvadosapi.com/collections/lugli-4zz18-z513nlpqm03hpca#Files](https://workbench.lugli.arvadosapi.com/collections/lugli-4zz18-z513nlpqm03hpca#Files)
 - [x] Pattern-based definition/decomposition of CMO classes and integration with phenotype ontology: [https://github.com/leechuck/qto](https://github.com/leechuck/qto)
