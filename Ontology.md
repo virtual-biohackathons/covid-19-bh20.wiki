@@ -44,12 +44,9 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 - [x] Pattern-based definition/decomposition of CMO classes and integration with phenotype ontology: [https://github.com/leechuck/qto](https://github.com/leechuck/qto)
 
 # Collaborations
-* Text mining and analysis
+* Public sequence resource
 * Wikidata
-* Knowledge graphs
-* Machine learning
 * FAIRDATA
-* Translation
 
 # Ideas
 
@@ -69,6 +66,8 @@ You can find and contribute to [project ideas](https://docs.google.com/document/
 # reporting checklist:
 * https://www.ebi.ac.uk/ena/submit/influenza-checklist
 * [ENA Influenza virus reporting standard checklist ERC000032 as json](https://raw.githubusercontent.com/FuqiX/DSP_checklists/master/ERC000032.json)
+* [WHO COVID-19 CRF 23MAR2020](https://www.who.int/docs/default-source/coronaviruse/who-ncov-crf.pdf?sfvrsn=84766e69_2)
+* [CDC CRF](https://www.cdc.gov/coronavirus/2019-ncov/downloads/pui-form.pdf) 
 
 # Symptom profile for COVID-19 patients
 
