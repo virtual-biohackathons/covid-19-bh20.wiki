@@ -14,12 +14,6 @@
 
 ## たとえばバイオインフォマティクスって何ができるの？
 
-### 数字のデータから世界の新型コロナウイルス感染者を地図上で表してみよう！
-
-* [Tutorial(ja)](https://colab.research.google.com/drive/1ijKaiIUEZ-SABA5Nvd5ID5EdwA1ZlGSn) (5 min)
-
-![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
-
 ### RNA配列とは？
 
 ![](https://user-images.githubusercontent.com/4862919/78664676-b4e2a500-78fe-11ea-82da-ade58ad0813c.jpg)
@@ -62,6 +56,16 @@
 ### 系統樹を作ってみよう！
 
 * [Tutorial](https://colab.research.google.com/drive/15SZYA2EPquExE_e1LtCna3I-XC0hmfG1) (約10分)
+
+
+## さらに一歩先へ！
+
+### 数字のデータから世界の新型コロナウイルス感染者を地図上で表してみよう！
+
+* [Tutorial(ja)](https://colab.research.google.com/drive/1ijKaiIUEZ-SABA5Nvd5ID5EdwA1ZlGSn) (5 min)
+
+![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
+
 
 ## Working Plan
 
