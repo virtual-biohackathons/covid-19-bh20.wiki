@@ -11,6 +11,7 @@ https://media.tghn.org/medialibrary/2020/03/ISARIC_COVID-19_CRF_V1.3_24Feb2020.p
 
 ## Outcome
 Deployed a dedicated REDCap instance and is available at https://redcap-covid19.elixir-luxembourg.org 
+
 Populated with WHO ISARIC COVID19 Case Report Forms (CRF) (https://isaric.tghn.org/COVID-19-CRF)
 
 ##Post-hackathon
