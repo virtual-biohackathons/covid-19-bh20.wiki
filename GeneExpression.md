@@ -88,6 +88,7 @@ Perhaps future collab with these folks: https://www.hackseq.com/rna
 ## Participants
 (Feel free to add your name)
 * [Mariana G. Ferrarini](https://github.com/mariferrarini) (coordinator)
+* [Ambarish Kumar](https://github.com/ambarishK)
 * [Christophe Vanderaa](https://github.com/cvanderaa)
 * [Andreas Gruber](https://github.com/ajgruber)
 * [Vanessa Aguiar-Pulido](https://vaguiarpulido.github.io/)
