@@ -54,5 +54,7 @@
 * How long: From 60 to 90 minutes
 * Similar to mid-term but presenting outcomes (2 to 3 minutes per topic and we invite all topics to present)
 
+**Slides:** [Google slides](https://docs.google.com/presentation/d/12Ro6pb7e_KcEnn2ThXtAs4Wohp0cCQcrexD0S95VMdI)
+
 
 
