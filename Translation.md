@@ -13,7 +13,7 @@ There are plenty of useful resources written in English and to translate them in
 * Which tool we use to translate
   * [deepL](https://www.deepl.com/)
   * [Google Translate](https://translate.google.com/)
-* Platform
+* Platform / Translation Management Software
   * [Crowdin](https://crowdin.com/)
   * [transifex](https://www.transifex.com/)
   * [lokalise](https://lokalise.com/)
