@@ -37,6 +37,7 @@ Work on semantic standards for sharing COVID-19 data. Update ontologies with COV
 - [x] [virtualBH quantitative traits and epidemiology data modeling](https://docs.google.com/spreadsheets/d/19eiqKl5zXCvNgMOJa-yeNhta6733ceW1FdV4Dx1OiL0/edit#gid=0)
 - [x] ShEx expression for sequencing samples
 - [x] Integration with Arvado test workbench: [https://workbench.lugli.arvadosapi.com/collections/lugli-4zz18-z513nlpqm03hpca#Files](https://workbench.lugli.arvadosapi.com/collections/lugli-4zz18-z513nlpqm03hpca#Files)
+- [x] Pattern-based definition/decomposition of CMO classes and integration with phenotype ontology: [https://github.com/leechuck/qto](https://github.com/leechuck/qto)
 
 # Collaborations
 * Text mining and analysis
