@@ -18,9 +18,9 @@
     * Japanese
     * ไทย
 * How to Download Sequences?
-    * English
+    * English(https://colab.research.google.com/drive/1r_UyFqd75Mz0uPw0Vc3w5wgZLzVglkPx)
     * French
-    * Japanese
+    * Japanese(https://colab.research.google.com/drive/1jMFTbf0uQ-t7-SYwk9QEUO8VBHbpPEv5)
     * ไทย
 * How to download the RNA sequence data of coronaviruses from public data archive.
     * English
