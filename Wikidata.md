@@ -15,6 +15,20 @@ Here's a number of possible ideas (and more on the [Wikidata:WikiProject COVID-1
 * work on properties of clinical trials databases outside clinicaltrials.gov
 * model for antibodies
 
+#### Schemas created
+* outbreak (general): https://www.wikidata.org/wiki/EntitySchema:E173
+* pandemic: https://www.wikidata.org/wiki/EntitySchema:E184
+* preprint: https://www.wikidata.org/wiki/EntitySchema:E185
+* macromolecular complex: https://www.wikidata.org/wiki/EntitySchema:E186
+* hospital: https://www.wikidata.org/wiki/EntitySchema:E187
+* local outbreaks of the 2020 coronavirus pandemic: https://www.wikidata.org/wiki/EntitySchema:E188
+* clinical trial https://www.wikidata.org/wiki/EntitySchema:E189
+* lockdown https://www.wikidata.org/wiki/EntitySchema:E190
+* coronavirus related lockdown https://www.wikidata.org/wiki/EntitySchema:E191
+* virus taxon https://www.wikidata.org/wiki/EntitySchema:E192
+* preprint server https://www.wikidata.org/wiki/EntitySchema:E193
+* complex portal entity https://www.wikidata.org/wiki/EntitySchema:E194
+
 ### Data donations/imports
 * [A FHIR RDF dataset for COVID-19 research](https://lists.w3.org/Archives/Public/public-semweb-lifesci/2020Mar/0017)
 
