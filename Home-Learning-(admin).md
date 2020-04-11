@@ -13,12 +13,17 @@
 * What is RNA Sequence?
 * How to Download Sequences?
 * How to download the RNA sequence data of coronaviruses from public data archive.
-    * English
+    * [English]()
+    * [Japanese]()
 * How to Calculate GC-Content?
-    * English
+    * [English](https://colab.research.google.com/drive/1TMerLE7yJpYixlYR-B9-iZG-j-mMeX8W)
+    * [Japanese](https://colab.research.google.com/drive/1Tcxee6Ts-BLHxNBIWraWAXr3Hv6z-LvX)
 * How to Compare Poly-A Length?
 * ATGC or AUGC which and why?
 * Where are Genes?
+* How to Draw Phylogenetic Tree
+    * [English](https://colab.research.google.com/drive/1Nr2D99qxH9KLj1-CRXdGvce-XlHaTAF-)
+    * [Japanese](https://colab.research.google.com/drive/1igHI1wo1ArQ3XyRie2wGRMciCY5b0rJp)
 
 ## Working Plan
 
