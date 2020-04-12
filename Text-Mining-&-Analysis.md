@@ -15,6 +15,7 @@ Contribution with annotation datasets is completely open, and all the contribute
 **Identification of symptoms on Twitter users - Quantify how many users are claiming symptoms.**
 
 Lead: [Juan M. Banda](https://github.com/jmbanda), [Github Repo](https://github.com/thepanacealab/covid19_biohackathon/tree/master/user_symptoms), [Mini-Publication](https://github.com/thepanacealab/covid19_biohackathon/blob/master/user_symptoms/paper.md)
+
 **Characterize the information/misinformation around potential COVID-19 treatments using Twitter data**
 
 Lead: [Ramya Tekumalla](https://github.com/tramya28), [Github Repo](https://github.com/thepanacealab/covid19_biohackathon/tree/master/treatments_misinformation) , [Mini-Publication](https://github.com/thepanacealab/covid19_biohackathon/blob/master/treatments_misinformation/paper.md)
