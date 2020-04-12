@@ -34,6 +34,8 @@ We will provide an interface to display annotations in a similar fashion as done
 - [Vasilis Promponas](https://github.com/vprobon) (Expertise in protein sequence analysis, sequence repeats, compositional bias, intrinsic disorder, etc)
 - [Karel Berka](https://github.com/KarelBerka) (Structural bioinformatics, specialization in protein structures, molecular modeller)
 - [Thomas Lütteke](https://github.com/glycosciences) (Structural bioinformatics, glycoinformatics, head of glycosciences.de portal)
+- [Michelle Gill](https://github.com/mlgill) (Structural biology, machine learning, proteomics, python)
+
 ## Context
 
 Protein structure predictions of SARS-CoV-2 have already proven useful to several research projects. To list a few examples which used our models:
