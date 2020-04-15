@@ -23,7 +23,7 @@
     * English
     -- Japanese
 * How to Download Sequences?
-    *  [English](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
+    *  [English](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy)
     -- [English bak](https://colab.research.google.com/drive/1r_UyFqd75Mz0uPw0Vc3w5wgZLzVglkPx)
     -- [Japanese](https://colab.research.google.com/drive/1jMFTbf0uQ-t7-SYwk9QEUO8VBHbpPEv5)
 * How to Calculate GC-Content?
