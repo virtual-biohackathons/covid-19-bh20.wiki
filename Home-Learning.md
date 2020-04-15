@@ -18,6 +18,11 @@
 ![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
 
 ### What is RNA Sequence?
+* In this tutorial, we will analyze the RNA sequences of 4 coronaviruses:
+  * SARS-Cov-2 (COVID 19) [MN908947]
+  * SARS-related-coronavirus [AY27411.9]
+  * MERS-related-coronavirus [JX869059.2]
+  * Guandong chinese water stink coronavirus [MG600026.1]
 
 ![](https://user-images.githubusercontent.com/4862919/78664676-b4e2a500-78fe-11ea-82da-ade58ad0813c.jpg)
 
