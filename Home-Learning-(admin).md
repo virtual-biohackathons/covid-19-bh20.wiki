@@ -7,8 +7,15 @@
 
 * [Presentation](https://docs.google.com/presentation/d/1o9iaRSMrCBSw1Ihw54rNC4hOsYgtfxYQE82mRcrWK_g/edit?usp=sharing)
 
-### For Editing
+### For Editing (Draft Version)
 
+* Workflow
+  * Editors modify the draft version in English
+    * Also, anyone can comment
+  * Editors notify the update to Admin by Slack 
+  * Admin updates the published version
+  * Admin notify the update to Translators
+  * Translators update the non-English versions
 * How to Map COVID-19 Spread?
     * [English](https://colab.research.google.com/drive/1KM2tCzKjFTtbvX2dI5dkNfjgHDboYyrn)
     -- French
