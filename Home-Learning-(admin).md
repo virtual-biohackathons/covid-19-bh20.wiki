@@ -10,8 +10,8 @@
 ### For Editing (Draft Version)
 
 * Workflow
+  * Anyone can comment on the draft version
   * Editors modify the draft version in English
-    * Also, anyone can comment
   * Editors notify the update to Admin by Slack 
   * Admin updates the published version
   * Admin notify the update to Translators
