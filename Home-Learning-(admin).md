@@ -41,6 +41,9 @@
 * How to Draw Phylogenetic Tree
     * [English](https://colab.research.google.com/drive/1Nr2D99qxH9KLj1-CRXdGvce-XlHaTAF-)
     -- [Japanese](https://colab.research.google.com/drive/1igHI1wo1ArQ3XyRie2wGRMciCY5b0rJp)
+* How to Make Multi-FASTA File
+    * [English](https://colab.research.google.com/drive/15NQPk1NZs5YeyJWu6bcDOEF2STbHv_Lj)
+
 
 ### Working Plan
 
