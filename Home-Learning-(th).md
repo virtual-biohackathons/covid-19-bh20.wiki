@@ -9,7 +9,6 @@
 
 * สำหรับผู้ที่สนใจและมีเวลาในการเรียนรู้เพิ่มเติมเกี่ยวกับ virus genome 
 * สำหรับผู้ที่มีความสนใจในระบบพื้นฐานของชีวสารสนเทศ (bioinformatics) สาระการเรียนรู้และเนื้อหาที่สามารถเรียนรู้เองได้
-* [Presentation](https://docs.google.com/presentation/d/1o9iaRSMrCBSw1Ihw54rNC4hOsYgtfxYQE82mRcrWK_g/edit?usp=sharing)
 
 ![Background](https://user-images.githubusercontent.com/4862919/78474337-132c4e00-776e-11ea-86da-6f09aaa1aef8.jpg)
 
