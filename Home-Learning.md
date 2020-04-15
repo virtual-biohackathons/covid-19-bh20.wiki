@@ -13,12 +13,13 @@
 
 ### How to Map COVID-19 Spread?
 
+* To run the scripts, copy this tutorial for you first: **File > Save a copy in Drive**
 * [Tutorial](https://colab.research.google.com/drive/1zBD5DzbK2Yz2-oPiFgWn8JTIfeFbs8UA) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
 
 ### What is RNA Sequence?
-* In this tutorial, we will analyze the RNA sequences of 4 coronaviruses:
+* In this tutorial, we will analyze the RNA sequences of **4 coronaviruses**:
   * SARS-Cov-2 (COVID 19) [MN908947]
   * SARS-related-coronavirus [AY27411.9]
   * MERS-related-coronavirus [JX869059.2]
