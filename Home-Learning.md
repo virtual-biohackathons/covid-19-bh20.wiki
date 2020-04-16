@@ -21,7 +21,7 @@
 ### What is RNA Sequence?
 * In this tutorial, we will analyze the RNA sequences of **4 coronaviruses**:
   * SARS-Cov-2 (COVID 19) [MN908947]
-  * SARS-related-coronavirus [AY27411.9]
+  * [SARS related coronavirus [AY27411.3]](https://www.ncbi.nlm.nih.gov/nuccore/AY274119.3)
   * MERS-related-coronavirus [JX869059.2]
   * Guandong chinese water stink coronavirus [MG600026.1]
 
