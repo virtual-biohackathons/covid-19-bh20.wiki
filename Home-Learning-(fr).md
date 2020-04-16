@@ -49,7 +49,7 @@
 
 ### Où Sont les Gènes ?
 
-* Certaines régions de la séquence sont traduites en protéines. Ces régions de la séquence sont appelées cadre ouvert de lecture ou open reading frame (ORF).
+* Certaines régions de la séquence sont traduites en protéines. Ces régions sont appelées cadre ouvert de lecture ou open reading frame (ORF).
 * [Tutoriel](https://colab.research.google.com/drive/1wLQqviJUX5WVxJSFzTWoxila__I2wV2v) (10min)
 
 ![](https://user-images.githubusercontent.com/4862919/78889076-31a38980-7a8d-11ea-861c-9ab4c4026343.jpg)
