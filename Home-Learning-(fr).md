@@ -4,19 +4,19 @@
 
 ### Contexte
 
-* Beaucoup de gens ont le temps d'apprendre sur le génome du virus à la maison
+* Beaucoup de gens ont le temps d'apprendre à propos du génome du virus à la maison
 * Créer du matériel d'apprentissage à domicile pour les débutants en bioinformatique
 
-![Background](https://user-images.githubusercontent.com/4862919/78474337-132c4e00-776e-11ea-86da-6f09aaa1aef8.jpg)
+![Contexte](https://user-images.githubusercontent.com/4862919/78474337-132c4e00-776e-11ea-86da-6f09aaa1aef8.jpg)
 
-### Comment Cartographier la Propagation du COVID-19?
+### Comment Cartographier la Propagation du COVID-19 ?
 
-* Pour lancer les scripts, copiez d'abord ce tutoriel pour vous: **File > Save a copy in Drive**
+* Pour lancer les scripts, copiez d'abord ce tutoriel chez vous: **File > Save a copy in Drive**
 * [Tutoriel](https://colab.research.google.com/drive/1zBD5DzbK2Yz2-oPiFgWn8JTIfeFbs8UA) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
 
-### Qu'est-ce qu'une Séquence ARN?
+### Qu'est-ce qu'une Séquence ARN ?
 * Dans ce tutoriel, nous analyserons les séquences ARN de **4 coronavirus**:
   * SARS-Cov-2 (COVID 19) [MN908947]
   * [SARS related coronavirus [AY27411.3]](https://www.ncbi.nlm.nih.gov/nuccore/AY274119.3)
@@ -25,36 +25,36 @@
 
 ![](https://user-images.githubusercontent.com/4862919/78664676-b4e2a500-78fe-11ea-82da-ade58ad0813c.jpg)
 
-### Comment Télécharger les Séquences?
+### Comment Télécharger les Séquences ?
 
 * Comment télécharger les données de séquence ARN des coronavirus à partir des archives de données publiques.
 * [Tutoriel](https://colab.research.google.com/drive/1uiEJLvaTZ61e19YFtsG1sj0O5RwYbHBl) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
-### Comment Calculer le Contenu en GC?
+### Comment Calculer le Contenu en GC ?
 
-* La séquence ARN est constituée de 4 types de caractères (= nucléotides): A & T(U) & G & C. Quelle est la proportion de G & C?
+* La séquence ARN est constituée de 4 types de caractères (= nucléotides): A & T(U) & G & C. Quelle est la proportion de G & C ?
 * [Tutoriel](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
 
-### Comment Comparer les Longueurs de Poly-A?
+### Comment Comparer les Longueurs des Poly-A ?
 
 * Tutoriel
 
-### ATGC ou AUGC, Lequel et Pourquoi?
+### ATGC ou AUGC, Lequel et Pourquoi ?
 
 * Tutoriel
 
-### Où Sont les Gènes?
+### Où Sont les Gènes ?
 
-* A partir de la séquence, les protéines sont traduites. Ces régions de la séquences sont appelées cadre ouvert de lecture ou open reading frame (ORF).
+* Certaines régions de la séquence sont traduites en protéines. Ces régions de la séquence sont appelées cadre ouvert de lecture ou open reading frame (ORF).
 * [Tutoriel](https://colab.research.google.com/drive/1wLQqviJUX5WVxJSFzTWoxila__I2wV2v) (10min)
 
 ![](https://user-images.githubusercontent.com/4862919/78889076-31a38980-7a8d-11ea-861c-9ab4c4026343.jpg)
 
-### Comment Dessiner un Arbre Phylogénétique?
+### Comment Dessiner un Arbre Phylogénétique ?
 
 * [Tutoriel](https://colab.research.google.com/drive/1gNeF1gBOgGruXweBL77qcOm6rjp1wxvA) (10 min)
 
