@@ -7,7 +7,7 @@
 
 * [Presentation](https://docs.google.com/presentation/d/1o9iaRSMrCBSw1Ihw54rNC4hOsYgtfxYQE82mRcrWK_g/edit?usp=sharing)
 
-### For Editing (Draft Version)
+### Draft Version
 
 * Workflow
   * Anyone can comment on the draft version
