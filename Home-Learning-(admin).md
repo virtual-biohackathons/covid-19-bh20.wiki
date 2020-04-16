@@ -52,11 +52,11 @@
 
 ### Annotation Example
 
-- Mandatory
-  - Version: 01
-  - Estimated time: 5 min
-  - Author: Ryota Yamanaka
-  - License: CC0
+- Mandatory item
+  - Version: **01**
+  - Estimated time: **5 min**
+  - Author: **Ryota Yamanaka**
+  - License: **CC0**
 - Not recommended
   - Last update --> This should be automated
 
