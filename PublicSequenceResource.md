@@ -64,10 +64,13 @@ This should define the pieces and what BH groups might takes on which topic. The
 **Raw sequence up loader (coordinator Peter)**
 * Provide a way to easily and securely upload data
 * As POC a command line tool for submission (e.g. python) would be sufficient
+https://github.com/arvados/bh20-seq-resource/
 
 **(Sample) meta data (coordinator Thomas)**
 * Define a meta data model to go along with a raw sequence submission. 
 * Provide a way to validate a metadata file against the defined model (e.g. python) so it could be included/combined with the raw sequence up-loader 
+http://covid-19.genenetwork.org/
+
 ### Deliverable Blue
 **Workflows (coordinator Tazro with support Erik+Michael)**
 * Take raw data submission and its meta data and execute workflows
@@ -75,6 +78,10 @@ This should define the pieces and what BH groups might takes on which topic. The
 **Workflow Data HUB**
 ### Deliverable Orange
 * What do we need to make the data repository searchable etc?
+
+### Deliverable Pink
+https://github.com/hpobio-lab/viral-analysis/tree/master/cwl/pangenome-generate
+
 
 ## Use Cases
 1. Fasta uploader + (some minimal) metadata, fed into workflow to create a VG
