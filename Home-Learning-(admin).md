@@ -50,6 +50,15 @@
 * How to Make Multi-FASTA File
     * [English](https://colab.research.google.com/drive/15NQPk1NZs5YeyJWu6bcDOEF2STbHv_Lj)
 
+### Annotation Example
+
+- Mandatory
+  - Version: 01
+  - Estimated time: 5 min
+  - Author: Ryota Yamanaka
+  - License: CC0
+- Not recommended
+  - Last update --> This should be automated
 
 ### Working Plan
 
