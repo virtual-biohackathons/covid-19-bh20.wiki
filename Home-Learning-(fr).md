@@ -9,7 +9,7 @@
 
 ![Background](https://user-images.githubusercontent.com/4862919/78474337-132c4e00-776e-11ea-86da-6f09aaa1aef8.jpg)
 
-### How to Map COVID-19 Spread?
+### Comment Cartographier la Propagation du COVID-19?
 
 * Pour lancer les scripts, copiez d'abord ce tutoriel pour vous: **File > Save a copy in Drive**
 * [Tutoriel](https://colab.research.google.com/drive/1zBD5DzbK2Yz2-oPiFgWn8JTIfeFbs8UA) (5 min)
@@ -25,36 +25,36 @@
 
 ![](https://user-images.githubusercontent.com/4862919/78664676-b4e2a500-78fe-11ea-82da-ade58ad0813c.jpg)
 
-### Comment Télécharger les Séquences ?
+### Comment Télécharger les Séquences?
 
 * Comment télécharger les données de séquence ARN des coronavirus à partir des archives de données publiques.
 * [Tutoriel](https://colab.research.google.com/drive/1uiEJLvaTZ61e19YFtsG1sj0O5RwYbHBl) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
-### Comment Calculer le Contenu en GC ?
+### Comment Calculer le Contenu en GC?
 
 * La séquence ARN est constituée de 4 types de caractères (= nucléotides): A & T(U) & G & C. Quelle est la proportion de G & C?
 * [Tutoriel](https://colab.research.google.com/drive/1DBvKE-iPXwm8riyDySn1jchlW_gqqwp7) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
 
-### Comment Comparer les Longueurs de Poly-A ?
+### Comment Comparer les Longueurs de Poly-A?
 
 * Tutoriel
 
-### ATGC ou AUGC, lequel et pourquoi ?
+### ATGC ou AUGC, Lequel et Pourquoi?
 
 * Tutoriel
 
-### Où Sont les Gènes ?
+### Où Sont les Gènes?
 
 * A partir de la séquence, les protéines sont traduites. Ces régions de la séquences sont appelées cadre ouvert de lecture ou open reading frame (ORF).
 * [Tutoriel](https://colab.research.google.com/drive/1wLQqviJUX5WVxJSFzTWoxila__I2wV2v) (10min)
 
 ![](https://user-images.githubusercontent.com/4862919/78889076-31a38980-7a8d-11ea-861c-9ab4c4026343.jpg)
 
-### Comment Dessiner un Arbre Phylogénétique ?
+### Comment Dessiner un Arbre Phylogénétique?
 
 * [Tutoriel](https://colab.research.google.com/drive/1gNeF1gBOgGruXweBL77qcOm6rjp1wxvA) (10 min)
 
