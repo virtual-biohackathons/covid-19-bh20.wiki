@@ -3,6 +3,11 @@
 - Don't force users to upload public docker containers to the server, side-load them from the server and verify hashes
 - update `arvados-cwl-runner` to work with Python 3.8 (needs newer ruamel.yaml, I think?)
 - Can `arv keep put` accept a URL to directly load data from the server side (not downloading locally and then re-uploading)?
+- no automated install scripts/templates
+- components need official Debian packaging
+  - arvados-api-server
+  - arvados-controller
+  - libnginx-mod-http-passenger
 
 # Errors seen
 Failure to upload Docker containers
