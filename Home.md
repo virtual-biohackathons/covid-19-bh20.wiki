@@ -1,3 +1,8 @@
+# COVID19 Virtual BioHackathon 2020
+
+...has finished with a lot of collaborations and achievements!
+[The recordings of the meetings and the webinars during the vBH](https://www.youtube.com/playlist?list=PL0uaKHgcG00Z7NpEH1Cg9XhT_lD2gjJkg) are available on YouTube, and citable with the DOIs on [TogoTV](http://togotv.dbcls.jp/en/) (search by "covid19").
+
 # Welcome to the covid-19-bh20 wiki!
 
 So far, over 340 people have signed up for the
