@@ -3,6 +3,8 @@
 - Don't force users to upload public docker containers to the server, side-load them from the server and verify hashes
 - update `arvados-cwl-runner` to work with Python 3.8 (needs newer ruamel.yaml, I think?)
 - Can `arv keep put` accept a URL to directly load data from the server side (not downloading locally and then re-uploading)?
+- https://workbench.lugli.arvadosapi.com/collections/lugli-4zz18-z513nlpqm03hpca#Provenance_graph is empty and missing the workflow that produced this collection
+  - copying `lugli-xvhdp-moafm8p5e16ul55` from the comment into the search brings us to https://workbench.lugli.arvadosapi.com/container_requests/lugli-xvhdp-moafm8p5e16ul55 but there is no way to access the inputs without clicking "re-run" to make a copy
 - no automated install scripts/templates
 - components need official Debian packaging
   - arvados-api-server
