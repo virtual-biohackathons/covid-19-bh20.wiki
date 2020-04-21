@@ -10,6 +10,7 @@
   - arvados-api-server
   - arvados-controller
   - libnginx-mod-http-passenger
+- That arv:RuntimeConstraints.outputDirType.keep_output_dir was autoselected if all outputs are "streamable: True" (and that streaming "keep" writes were supported in mixed streaming setups
 
 # Errors seen
 Failure to upload Docker containers
