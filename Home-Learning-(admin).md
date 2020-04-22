@@ -32,10 +32,11 @@
 * How to Download Sequences?
     *  [English](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy)
     -- [English bak](https://colab.research.google.com/drive/1r_UyFqd75Mz0uPw0Vc3w5wgZLzVglkPx)
-    -- [French](https://colab.research.google.com/drive/1EtCzY1WRAJt21jB8lPVOu4woBvqZz338#scrollTo=DKf7HpTNFx9o)
+    -- [French](https://colab.research.google.com/drive/1EtCzY1WRAJt21jB8lPVOu4woBvqZz338)
     -- [Japanese](https://colab.research.google.com/drive/1jMFTbf0uQ-t7-SYwk9QEUO8VBHbpPEv5)
 * How to Calculate GC-Content?
     * [English](https://colab.research.google.com/drive/1TMerLE7yJpYixlYR-B9-iZG-j-mMeX8W)
+    -- [French](https://colab.research.google.com/drive/1FF6af2lpa7_2gvE3TpThveq9zw7XARRt)
     -- [Japanese](https://colab.research.google.com/drive/1Tcxee6Ts-BLHxNBIWraWAXr3Hv6z-LvX)
 * How to Compare Poly-A Length?
     * English
