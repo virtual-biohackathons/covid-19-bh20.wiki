@@ -82,6 +82,7 @@
 * [Ryota Yamanaka](https://github.com/ryotayamanaka)
 * [Tazro Ohta](https://github.com/inutano)
 * [Victoria Dominguez Del Angel](https://github.com/vdda)
+* [Olivier Sand](https://github.com/olisand)
 * [Hirotaka Suetake](https://github.com/suecharo)
 * [Makoto Ikeda](https://github.com/percipere)
 * [Tomoya Tanjo](https://github.com/tom-tan)
