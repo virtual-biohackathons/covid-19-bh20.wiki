@@ -49,6 +49,8 @@
     -- [Japanese](https://colab.research.google.com/drive/1igHI1wo1ArQ3XyRie2wGRMciCY5b0rJp)
 * How to Make Multi-FASTA File
     * [English](https://colab.research.google.com/drive/15NQPk1NZs5YeyJWu6bcDOEF2STbHv_Lj)
+* ["A Little Book of R For Bioinformatics" By Avril Coghlan](https://a-little-book-of-r-for-bioinformatics.readthedocs.io/en/latest/index.html)
+    * [Japanese](https://colab.research.google.com/drive/1JFmfxM7ewJPMz8lPrN6Ys9X5m5swTcVA)
 
 ### Annotation Example
 
