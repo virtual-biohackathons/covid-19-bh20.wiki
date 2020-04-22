@@ -28,14 +28,14 @@
 ### Comment Télécharger les Séquences ?
 
 * Comment télécharger les données de séquence ARN des coronavirus à partir des archives de données publiques.
-* [Tutoriel](https://colab.research.google.com/drive/1EtCzY1WRAJt21jB8lPVOu4woBvqZz338#scrollTo=cBboJJ2pRiff) (5 min)
+* [Tutoriel](https://colab.research.google.com/drive/1EtCzY1WRAJt21jB8lPVOu4woBvqZz338) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
 ### Comment Calculer le Contenu en GC ?
 
 * La séquence ARN est constituée de 4 types de caractères (= nucléotides): A & T(U) & G & C. Quelle est la proportion de G & C ?
-* [Tutoriel](https://colab.research.google.com/drive/1FF6af2lpa7_2gvE3TpThveq9zw7XARRt#scrollTo=-uCceCJJFg9L) (5 min)
+* [Tutoriel](https://colab.research.google.com/drive/1FF6af2lpa7_2gvE3TpThveq9zw7XARRt) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78663068-b52d7100-78fb-11ea-92c1-8e68a9377a81.jpg)
 
