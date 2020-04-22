@@ -24,6 +24,7 @@
 
 * How to Map COVID-19 Spread?
     * [English](https://colab.research.google.com/drive/1KM2tCzKjFTtbvX2dI5dkNfjgHDboYyrn)
+    -- [French](https://colab.research.google.com/drive/17szTwsAuBBtOrT8WPbdoLg60_OS6Q3FT) 
     -- [Japanese](https://colab.research.google.com/drive/1iFxRju4FmN7hkF7lAWziqjKbpOmehTzT)
 * What is RNA Sequence?
     * English
