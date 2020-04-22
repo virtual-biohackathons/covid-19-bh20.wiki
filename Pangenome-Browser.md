@@ -6,7 +6,7 @@ Before this Hackathon, the [Graph Genome Browser Consortium](http://graphgenome.
 
 ## Participants
 * Josiah Seaman (coordinator)
-* [Simon Heumos](https://github.com/subwaystation)
+* [Simon Heumos](https://github.com/subwaystation) (coordinator)
 * Joerg Hagmann
 * Ben Busby
 * Pierre Marijon
