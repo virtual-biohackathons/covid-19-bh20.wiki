@@ -24,32 +24,36 @@
 
 * How to Map COVID-19 Spread?
     * [English](https://colab.research.google.com/drive/1KM2tCzKjFTtbvX2dI5dkNfjgHDboYyrn)
-    -- [French](https://colab.research.google.com/drive/17szTwsAuBBtOrT8WPbdoLg60_OS6Q3FT) 
-    -- [Japanese](https://colab.research.google.com/drive/1iFxRju4FmN7hkF7lAWziqjKbpOmehTzT)
+    / [French](https://colab.research.google.com/drive/17szTwsAuBBtOrT8WPbdoLg60_OS6Q3FT) 
+    / [Japanese](https://colab.research.google.com/drive/1iFxRju4FmN7hkF7lAWziqjKbpOmehTzT)
 * What is RNA Sequence?
     * English
-    -- Japanese
+    / French
+    / Japanese
 * How to Download Sequences?
     *  [English](https://colab.research.google.com/drive/1a10i4kaeZONj0E47s1ioLPKHxZiWy-Hy)
-    -- [English bak](https://colab.research.google.com/drive/1r_UyFqd75Mz0uPw0Vc3w5wgZLzVglkPx)
-    -- [French](https://colab.research.google.com/drive/1EtCzY1WRAJt21jB8lPVOu4woBvqZz338)
-    -- [Japanese](https://colab.research.google.com/drive/1jMFTbf0uQ-t7-SYwk9QEUO8VBHbpPEv5)
+    / [French](https://colab.research.google.com/drive/1EtCzY1WRAJt21jB8lPVOu4woBvqZz338)
+    / [Japanese](https://colab.research.google.com/drive/1jMFTbf0uQ-t7-SYwk9QEUO8VBHbpPEv5)
 * How to Calculate GC-Content?
     * [English](https://colab.research.google.com/drive/1TMerLE7yJpYixlYR-B9-iZG-j-mMeX8W)
-    -- [French](https://colab.research.google.com/drive/1FF6af2lpa7_2gvE3TpThveq9zw7XARRt)
-    -- [Japanese](https://colab.research.google.com/drive/1Tcxee6Ts-BLHxNBIWraWAXr3Hv6z-LvX)
+    / [French](https://colab.research.google.com/drive/1FF6af2lpa7_2gvE3TpThveq9zw7XARRt)
+    / [Japanese](https://colab.research.google.com/drive/1Tcxee6Ts-BLHxNBIWraWAXr3Hv6z-LvX)
 * How to Compare Poly-A Length?
     * English
-    -- Japanese
+    / French
+    / Japanese
 * ATGC or AUGC which and why?
     * English
-    -- Japanese
+    / French
+    / Japanese
 * Where are Genes?
     * [English](https://colab.research.google.com/drive/1dIFj1Jv3PfWxZfeNLBDOcoxQQla9imDU)
-    -- Japanese
+    / French
+    / Japanese
 * How to Draw Phylogenetic Tree
     * [English](https://colab.research.google.com/drive/1Nr2D99qxH9KLj1-CRXdGvce-XlHaTAF-)
-    -- [Japanese](https://colab.research.google.com/drive/1Rm32hfQkdlNrra_Ym_06DFjj8D0lCxYg)
+    / French
+    / [Japanese](https://colab.research.google.com/drive/1Rm32hfQkdlNrra_Ym_06DFjj8D0lCxYg)
 * How to Make Multi-FASTA File
     * [English](https://colab.research.google.com/drive/15NQPk1NZs5YeyJWu6bcDOEF2STbHv_Lj)
 * A Little Book of R For Bioinformatics
