@@ -59,8 +59,7 @@
 
 ### 系統樹を作ってみよう！
 
-* [Tutorial](https://colab.research.google.com/drive/15SZYA2EPquExE_e1LtCna3I-XC0hmfG1) (約10分)
-
+* [Tutorial](https://colab.research.google.com/drive/1RIuebEJZs2f7pzT6HzhH9He4kndk9rPJ) (約10分)
 
 ## さらに一歩先へ！
 
