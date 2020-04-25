@@ -12,6 +12,7 @@
   - libnginx-mod-http-passenger
 - That arv:RuntimeConstraints.outputDirType.keep_output_dir was autoselected if all outputs are "streamable: True" (and that streaming "keep" writes were supported in mixed streaming setups
 - Better guidance on why jobs were killed: https://workbench.lugli.arvadosapi.com/container_requests/lugli-xvhdp-7jmagj6d9jwg9ds#Log
+- Separation of `crunchstat` and similar output from the stdout/stderr stream (via UI filter?)
 
 # Errors seen
 Failure to upload Docker containers
