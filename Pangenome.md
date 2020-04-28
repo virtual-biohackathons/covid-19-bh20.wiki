@@ -71,6 +71,17 @@ One target would be a Rust implementation of the [HandleGraph abstraction](https
 
 The [workflows topic group](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflows) is hoping to provide the starting point(s) for pangenome workflows; better yet the pangenome workflows might be embedded in the sequencing workflows themselves.  It isn't too difficult to go from bash to Nextflow, see e.g. [this example](https://github.com/nf-core/covid19/pull/8/files).
 
+### Pangenome tools in Galaxy
+
+Adding the missing tools (and conda dependencies) to enable the creation of a Galaxy workflow for pangenome analysis.
+
+Results:
+- seqwish: https://github.com/galaxyproject/tools-iuc/pull/2955 https://github.com/bioconda/bioconda-recipes/pull/21356/ https://github.com/bioconda/bioconda-recipes/pull/21432
+- odgi: https://github.com/galaxyproject/tools-iuc/pull/2956 https://github.com/bioconda/bioconda-recipes/pull/21343
+- minimap2: https://github.com/galaxyproject/tools-iuc/pull/2957
+- minia: https://github.com/galaxyproject/tools-iuc/pull/2960
+- vg: https://github.com/galaxyproject/tools-iuc/pull/2961 https://github.com/bioconda/bioconda-recipes/pull/21398/
+
 ### Cypher graph queries over GFA in Apache Parquet format
 
 An alternative to compressing assembly graphs in RAM on a single machine is to use distributed and partitionable data formats such as [Apache Parquet](https://parquet.apache.org/), for distributed data analysis on a cluster via [Apache Spark](https://spark.apache.org/), [Apache Arrow](https://arrow.apache.org/), [Ray](https://github.com/ray-project/ray), etc. [adam-gfa](https://github.com/heuermh/adam-gfa) provides schema for GFA 1.0/2.0 and ETL to/from Apache Parquet on Spark. [SPARK-25994](https://issues.apache.org/jira/browse/SPARK-25994) provides property graphs, [Cypher](https://neo4j.com/developer/cypher-query-language/) queries, and graph algorithms on Spark.
@@ -136,3 +147,5 @@ Update 2: This info is in version 2 of their preprint!
 * [Alex Gener](https://github.com/GenerGener) Knows: HIV virology, long read sequencing + analysis (sequence, some base modification workflows), some RNA-seq. Learning: graph genome software implementation. 
 * [Eric Dawson](https://github.com/edawson)
 * [Jonas Sibbesen](https://github.com/jonassibbesen)
+* [Björn Grüning](https://github.com/bgruening/)
+* [Nicola Soranzo](https://github.com/nsoranzo)
