@@ -52,7 +52,7 @@
 ### Where are Genes?
 
 * Some sequence regions are translated in proteins. Those regions of the sequence are called open reading frame (ORF).
-* [Tutorial](https://colab.research.google.com/drive/1wLQqviJUX5WVxJSFzTWoxila__I2wV2v) (10min)
+* [Tutorial](https://colab.research.google.com/drive/12TAWmim-YEssdVmVIHSdFxnbSCV7Izpt) (10min)
 
 ![](https://user-images.githubusercontent.com/4862919/78889076-31a38980-7a8d-11ea-861c-9ab4c4026343.jpg)
 
