@@ -58,7 +58,7 @@
 
 ### How to Draw Phylogenetic Tree
 
-* [Tutorial](https://colab.research.google.com/drive/1F87BxWk_xbcTt1THhXnqWLgf7OctdpKk) (10 min)
+* [Tutorial](https://colab.research.google.com/drive/1QphyaAO3RkqmYtYfPr7TOJe-B-gNO7Qc) (10 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78868580-630c5d00-7a6d-11ea-92f3-f16dd7060dd1.jpg)
 
