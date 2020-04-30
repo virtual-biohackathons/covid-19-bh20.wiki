@@ -14,7 +14,7 @@
 ### How to Map COVID-19 Spread?
 
 * To run the scripts, copy this tutorial for you first: **File > Save a copy in Drive**
-* [Tutorial](https://colab.research.google.com/drive/1zBD5DzbK2Yz2-oPiFgWn8JTIfeFbs8UA) (5 min)
+* [Tutorial](https://colab.research.google.com/drive/1vTdhtYk1H7KyPrpL-5NEFzstwAcglt_F) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78878771-20eb1780-7a7d-11ea-85da-71049fea984e.jpg)
 
