@@ -1,4 +1,4 @@
-**Project Website: [GraphGenome.org](graphgenome.org)**
+**Project Website: [GraphGenome.org](https://graphgenome.org)**
 ## Description
 Before this Hackathon, the [Graph Genome Browser Consortium](http://graphgenome.org/) was already working on implementing Pangenome Schematics: the first design capable of scaling to thousands of individuals in a single variation graph (a.k.a. Graph Genome). This hackathon will take the browser out of alpha stage and make it into a service useful for COVID-19 researchers. 
 
