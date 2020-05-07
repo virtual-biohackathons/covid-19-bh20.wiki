@@ -11,7 +11,7 @@
 
 * [Admin Sheet](https://docs.google.com/spreadsheets/d/1IL0F5bCVi7TGMXuKvwDSaPrsdvF5I_QwlVCawTt-L8U/edit?usp=sharing)
 
-![](https://user-images.githubusercontent.com/4862919/81287888-c1892300-908d-11ea-8f1f-711c3e487e64.jpg)
+![](https://user-images.githubusercontent.com/4862919/81291547-26e01280-9094-11ea-83a0-c4ce16560c59.jpg)
 
 * Editing
   * Anyone can comment on the draft version
