@@ -9,6 +9,8 @@
 
 ### Workflow
 
+* [Admin Sheet](https://docs.google.com/spreadsheets/d/1IL0F5bCVi7TGMXuKvwDSaPrsdvF5I_QwlVCawTt-L8U/edit?usp=sharing)
+
 ![](https://user-images.githubusercontent.com/4862919/81287888-c1892300-908d-11ea-8f1f-711c3e487e64.jpg)
 
 * Editing
