@@ -13,17 +13,6 @@
 
 ![](https://user-images.githubusercontent.com/4862919/81291547-26e01280-9094-11ea-83a0-c4ce16560c59.jpg)
 
-* Editing
-  * Anyone can comment on the draft version
-  * Editors modify the draft version in English
-  * Editors notify the update to Admin by Slack **--> to be automated!**
-  * Admin updates the published version
-* Translation
-  * Admin notify the update to Translators **--> to be automated!**
-  * Translators update the non-English versions
-  * Translators notify the update to Admin by Slack **--> to be automated!**
-  * Admin updates the published version
-
 ### Draft Version
 
 * How to Map COVID-19 Spread?
