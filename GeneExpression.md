@@ -109,3 +109,4 @@ Perhaps future collab with these folks: https://www.hackseq.com/rna
 * [Robert W Williams] (https://www.genenetwork.org)
 * [Alexander Kanitz](https://github.com/uniqueg)
 * [Jaime Alvarez Benayas](https://github.com/jaime11)
+* [Birgit Meldal](https://github.com/bmeldal)
