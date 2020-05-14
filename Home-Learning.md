@@ -30,7 +30,7 @@
 ### How to Download Sequences?
 
 * How to download the RNA sequence data of coronaviruses from public data archive.
-* [Tutorial](https://colab.research.google.com/drive/1uiEJLvaTZ61e19YFtsG1sj0O5RwYbHBl) (5 min)
+* [Tutorial](https://colab.research.google.com/drive/1P1LUYI2EU61MDIgnbXkXazLP-5DPgC-C) (5 min)
 
 ![](https://user-images.githubusercontent.com/4862919/78663059-b2328080-78fb-11ea-8b13-0f78289c9236.jpg)
 
