@@ -9,7 +9,7 @@
 
 ### Join Us!
 
-* Please join [virtual-biohackathon Slack workspace](https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-dqvramti-N7NUi2lSimsKXtHMroptXQ) and find #homelearning channel.
+* Please join [virtual-biohackathon Slack workspace](https://join.slack.com/t/virtualbiohac-xt62674/shared_invite/zt-dqvramti-N7NUi2lSimsKXtHMroptXQ) and find **#homelearning** channel.
 
 ### Workflow
 
