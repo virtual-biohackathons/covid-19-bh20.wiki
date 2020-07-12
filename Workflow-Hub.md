@@ -48,7 +48,7 @@ Desired (one or more):
 * Ambarish Kumar 
 * Robin Robertson
 * Emmy Tsang
-* Laura Rodriguez Navas
+* Laura Rodriguez-Navas
 _Anyone welcome! Add yourself above and join the [biohackathon mailing list](https://groups.google.com/forum/#!forum/virtual-biohackathon)_
 
 ## Communication
