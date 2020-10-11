@@ -131,7 +131,7 @@ Update 2: This info is in version 2 of their preprint!
 * [Simon Heumos](https://github.com/subwaystation)
 * Noah Legall (maybe, I am interested in learning on what biological questions pangenomics can answer for viruses. Would be a night time endeavor for me)
 * [Ali Ghaffaari](https://github.com/cartoonist) (maybe)
-* [Fawaz Dabbaghie](https://github.molgen.mpg.de/fdabbagh) (maybe)
+* [Fawaz Dabbaghie](https://github.molgen.mpg.de/fdabbagh)
 * Hao Chen 
 * Jouni Sirén
 * Simone Ciccolella
